@@ -1,0 +1,1243 @@
+{
+ "doc": {
+  "vw": 800,
+  "vh": 620,
+  "docScrollW": 800,
+  "docScrollH": 620,
+  "bodyScrollW": 800
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "truncated-ellipsis": 16,
+  "clipped-no-ellipsis": 8,
+  "small-target": 50,
+  "low-contrast": 1,
+  "tiny-text": 27
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "mem0ai",
+   "box": [
+    279,
+    334,
+    39,
+    16
+   ],
+   "scrollW": 41,
+   "clientW": 39
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Hindsight long-term memory provider \u2014 knowledge gr",
+   "box": [
+    279,
+    390,
+    165,
+    32
+   ],
+   "scrollW": 205,
+   "clientW": 165
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "vectorize-io",
+   "box": [
+    279,
+    458,
+    37,
+    16
+   ],
+   "scrollW": 56,
+   "clientW": 37
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "volcengine",
+   "box": [
+    279,
+    708,
+    40,
+    16
+   ],
+   "scrollW": 52,
+   "clientW": 40
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Memory that understands, not just stores: Cognee t",
+   "box": [
+    279,
+    764,
+    165,
+    32
+   ],
+   "scrollW": 221,
+   "clientW": 165
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Persistent memory provider with automatic recall, ",
+   "box": [
+    279,
+    919,
+    165,
+    32
+   ],
+   "scrollW": 214,
+   "clientW": 165
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "rohitg00",
+   "box": [
+    279,
+    1011,
+    29,
+    16
+   ],
+   "scrollW": 41,
+   "clientW": 29
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "superdesigndev",
+   "box": [
+    279,
+    1136,
+    29,
+    16
+   ],
+   "scrollW": 77,
+   "clientW": 29
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "plastic-labs",
+   "box": [
+    279,
+    1315,
+    38,
+    16
+   ],
+   "scrollW": 57,
+   "clientW": 38
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "ShawnPana",
+   "box": [
+    279,
+    1469,
+    39,
+    16
+   ],
+   "scrollW": 59,
+   "clientW": 39
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Search your own files and configured chat/mail arc",
+   "box": [
+    279,
+    1526,
+    165,
+    32
+   ],
+   "scrollW": 169,
+   "clientW": 165
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Marker-Inc-Korea",
+   "box": [
+    279,
+    1594,
+    39,
+    16
+   ],
+   "scrollW": 85,
+   "clientW": 39
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Oh My Hermes (OMH) bridge: routing hints and role ",
+   "box": [
+    279,
+    1651,
+    165,
+    32
+   ],
+   "scrollW": 240,
+   "clientW": 165
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Local-first memory layer for Hermes Agent \u2014 SQLite",
+   "box": [
+    279,
+    2179,
+    165,
+    32
+   ],
+   "scrollW": 234,
+   "clientW": 165
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "mnemosyne-oss",
+   "box": [
+    279,
+    2278,
+    39,
+    16
+   ],
+   "scrollW": 82,
+   "clientW": 39
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "rs545837",
+   "box": [
+    279,
+    2402,
+    39,
+    16
+   ],
+   "scrollW": 47,
+   "clientW": 39
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Memanto memory agent \u2014 typed long-term memory (rem",
+   "box": [
+    279,
+    2459,
+    165,
+    32
+   ],
+   "scrollW": 189,
+   "clientW": 165
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "moorcheh-ai",
+   "box": [
+    279,
+    2557,
+    43,
+    16
+   ],
+   "scrollW": 64,
+   "clientW": 43
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "abundantbeing",
+   "box": [
+    279,
+    2836,
+    39,
+    16
+   ],
+   "scrollW": 75,
+   "clientW": 39
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "solana-foundation",
+   "box": [
+    279,
+    2961,
+    50,
+    16
+   ],
+   "scrollW": 90,
+   "clientW": 50
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "solana-foundation",
+   "box": [
+    279,
+    3086,
+    50,
+    16
+   ],
+   "scrollW": 90,
+   "clientW": 50
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "BetterDB long-term memory provider \u2014 semantic reca",
+   "box": [
+    279,
+    3291,
+    165,
+    32
+   ],
+   "scrollW": 168,
+   "clientW": 165
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "betterdb-inc",
+   "box": [
+    279,
+    3413,
+    39,
+    16
+   ],
+   "scrollW": 60,
+   "clientW": 39
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Sirius Business Ltd",
+   "box": [
+    279,
+    3538,
+    43,
+    16
+   ],
+   "scrollW": 91,
+   "clientW": 43
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    51,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    126,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    158,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    195,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    227,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Plugins, 1",
+   "box": [
+    233,
+    133,
+    62,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Skills, 49",
+   "box": [
+    319,
+    133,
+    54,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Search plugins",
+   "box": [
+    270,
+    166,
+    238,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    645,
+    166,
+    72,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    305,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    430,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    555,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    679,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    804,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    959,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    346,
+    959,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    983,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    1108,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    1232,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "tooltip-trigger",
+   "box": [
+    279,
+    1286,
+    128,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    1411,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    1566,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    328,
+    1566,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    1691,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    1845,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    1970,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    2095,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    2219,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    2374,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    328,
+    2374,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    380,
+    2374,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    2499,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "Show more (1)",
+   "box": [
+    394,
+    2528,
+    26,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    2654,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    2778,
+    42,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    2933,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    3058,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    3182,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    346,
+    3182,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    3206,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    342,
+    3206,
+    68,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    3331,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    346,
+    3331,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    3355,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    342,
+    3355,
+    68,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    279,
+    3510,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "Install mem0",
+   "box": [
+    681,
+    246,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "Repository",
+   "box": [
+    479,
+    305,
+    61,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "Documentation",
+   "box": [
+    552,
+    305,
+    89,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    479,
+    614,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "div",
+   "label": "From the Hermes catalog. Browsing never ",
+   "ratio": 2.57,
+   "fontSize": 10.4,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.32)",
+   "box": [
+    459,
+    3547,
+    302,
+    49
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "mem0ai",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    334,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "vectorize-io",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    458,
+    37,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Obsidian",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    583,
+    50,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "volcengine",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    708,
+    40,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Cognee",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    862,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "rohitg00",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1011,
+    29,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "superdesigndev",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1136,
+    29,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "plastic-labs",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1315,
+    38,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "ShawnPana",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1469,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Marker-Inc-Korea",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1594,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "rlaope",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1749,
+    36,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "NVIDIA",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1873,
+    50,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "NVIDIA",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    1998,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "agentscope-ai",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    2123,
+    80,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "mnemosyne-oss",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    2278,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "rs545837",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    2402,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "moorcheh-ai",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    2557,
+    43,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "LetsFG",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    2682,
+    42,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "abundantbeing",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    2836,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "solana-foundation",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    2961,
+    50,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "solana-foundation",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    3086,
+    50,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "vshulcz",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    3235,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "betterdb-inc",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    3413,
+    39,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Sirius Business Ltd",
+   "fontSize": 10.4,
+   "box": [
+    279,
+    3538,
+    43,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "time",
+   "label": "Added 58 days ago",
+   "fontSize": 10.4,
+   "box": [
+    479,
+    646,
+    94,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "p",
+   "label": "Review the source before installing. Changes apply",
+   "fontSize": 10.4,
+   "box": [
+    479,
+    712,
+    262,
+    34
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "div",
+   "label": "From the Hermes catalog. Browsing never contacts s",
+   "fontSize": 10.4,
+   "box": [
+    459,
+    3547,
+    302,
+    49
+   ]
+  }
+ ],
+ "route": "#/capabilities",
+ "requested": [
+  800,
+  600
+ ],
+ "actual": [
+  800,
+  620,
+  800,
+  620
+ ]
+}

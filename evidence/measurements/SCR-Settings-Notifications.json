@@ -1,0 +1,154 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 11
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Enable notifications",
+   "box": [
+    1200,
+    310,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Approval needed",
+   "box": [
+    1200,
+    377,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Input needed",
+   "box": [
+    1200,
+    443,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Response ready",
+   "box": [
+    1200,
+    509,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Turn failed",
+   "box": [
+    1200,
+    575,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Mute interface sounds",
+   "box": [
+    1200,
+    746,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Background task finished",
+   "box": [
+    1200,
+    1060,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Routine results",
+   "box": [
+    1200,
+    1126,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Credit alerts",
+   "box": [
+    1200,
+    1192,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Plugin notifications",
+   "box": [
+    1200,
+    1259,
+    36,
+    20
+   ]
+  }
+ ],
+ "route": "#/settings?tab=notifications&page=alerts",
+ "window": [
+  1526,
+  820
+ ]
+}

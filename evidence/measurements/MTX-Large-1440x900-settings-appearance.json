@@ -1,0 +1,387 @@
+{
+ "doc": {
+  "vw": 1440,
+  "vh": 900,
+  "docScrollW": 1440,
+  "docScrollH": 900,
+  "bodyScrollW": 1440
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 29,
+  "low-contrast": 2
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    357,
+    83,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    374,
+    158,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    374,
+    190,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    357,
+    227,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    374,
+    259,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    433,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Redesigned interface",
+   "box": [
+    1157,
+    515,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    433,
+    750,
+    100,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Tips & guided tours",
+   "box": [
+    1157,
+    725,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1073,
+    1076,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1107,
+    1086,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Hide code diffs",
+   "box": [
+    1157,
+    1431,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Collapse thinking",
+   "box": [
+    1157,
+    1517,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Message reactions",
+   "box": [
+    1157,
+    1659,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Vibe hearts",
+   "box": [
+    1157,
+    1726,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Message bubble transparency",
+   "box": [
+    985,
+    1800,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Thread timeline",
+   "box": [
+    1157,
+    2068,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Model pricing",
+   "box": [
+    1157,
+    2134,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Welcome screen",
+   "box": [
+    1157,
+    2200,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1095,
+    2877,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1129,
+    2887,
+    64,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Minimize to tray",
+   "box": [
+    1157,
+    3230,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Tint",
+   "box": [
+    493,
+    3374,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Fade",
+   "box": [
+    493,
+    3401,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Chat Backdrop",
+   "box": [
+    1157,
+    3539,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "File Browser",
+   "box": [
+    1157,
+    3615,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Floating Composer",
+   "box": [
+    1157,
+    3691,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Reopen Last Chat on Launch",
+   "box": [
+    1157,
+    3767,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Choose a pet",
+   "box": [
+    1157,
+    3873,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use theme font",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    1107,
+    1086,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use default",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    1129,
+    2887,
+    64,
+    16
+   ]
+  }
+ ],
+ "route": "#/settings?tab=config%3Aappearance&page=general",
+ "requested": [
+  1440,
+  900
+ ],
+ "actual": [
+  1440,
+  900,
+  1440,
+  900
+ ]
+}

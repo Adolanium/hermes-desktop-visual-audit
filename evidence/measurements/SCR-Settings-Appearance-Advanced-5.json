@@ -1,0 +1,326 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 24,
+  "low-contrast": 2
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Redesigned interface",
+   "box": [
+    1200,
+    -2425,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    476,
+    -2190,
+    100,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Tips & guided tours",
+   "box": [
+    1200,
+    -2215,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1116,
+    -1864,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1150,
+    -1854,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Hide code diffs",
+   "box": [
+    1200,
+    -1509,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Collapse thinking",
+   "box": [
+    1200,
+    -1423,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Message reactions",
+   "box": [
+    1200,
+    -1281,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Vibe hearts",
+   "box": [
+    1200,
+    -1214,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Message bubble transparency",
+   "box": [
+    1028,
+    -1140,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Thread timeline",
+   "box": [
+    1200,
+    -872,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Model pricing",
+   "box": [
+    1200,
+    -806,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Welcome screen",
+   "box": [
+    1200,
+    -740,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1138,
+    -63,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1172,
+    -53,
+    64,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Minimize to tray",
+   "box": [
+    1200,
+    290,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Tint",
+   "box": [
+    536,
+    434,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Fade",
+   "box": [
+    536,
+    461,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Chat Backdrop",
+   "box": [
+    1200,
+    599,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "File Browser",
+   "box": [
+    1200,
+    675,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Floating Composer",
+   "box": [
+    1200,
+    751,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Reopen Last Chat on Launch",
+   "box": [
+    1200,
+    827,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Choose a pet",
+   "box": [
+    1200,
+    933,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use theme font",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    1150,
+    -1854,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use default",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    1172,
+    -53,
+    64,
+    16
+   ]
+  }
+ ],
+ "route": "#/settings?tab=config%3Aappearance&page=general",
+ "window": [
+  1526,
+  820
+ ]
+}

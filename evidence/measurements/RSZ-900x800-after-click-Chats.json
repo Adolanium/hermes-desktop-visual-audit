@@ -1,0 +1,88 @@
+{
+ "doc": {
+  "vw": 900,
+  "vh": 800,
+  "docScrollW": 900,
+  "docScrollH": 800,
+  "bodyScrollW": 900
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 5
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    232,
+    168,
+    261,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    497,
+    169,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    497,
+    213,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    487,
+    268,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    251,
+    324,
+    206,
+    20
+   ]
+  }
+ ],
+ "route": "#/",
+ "window": [
+  900,
+  800
+ ]
+}

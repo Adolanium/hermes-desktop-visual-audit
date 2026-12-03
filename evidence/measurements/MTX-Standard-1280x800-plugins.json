@@ -1,0 +1,918 @@
+{
+ "doc": {
+  "vw": 1280,
+  "vh": 800,
+  "docScrollW": 1280,
+  "docScrollH": 800,
+  "bodyScrollW": 1280
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 49,
+  "low-contrast": 1,
+  "tiny-text": 27
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    277,
+    83,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    294,
+    158,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    294,
+    190,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    277,
+    227,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    294,
+    259,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Search plugins",
+   "box": [
+    729,
+    130,
+    126,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    992,
+    130,
+    72,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "tooltip-trigger",
+   "box": [
+    1116,
+    132,
+    111,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    268,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    392,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    517,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    642,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    766,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    921,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    360,
+    921,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    411,
+    921,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    1046,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    1171,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "tooltip-trigger",
+   "box": [
+    353,
+    1200,
+    128,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    1325,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    1480,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    342,
+    1480,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    1605,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    1759,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    1884,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2009,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2134,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2288,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    342,
+    2288,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    394,
+    2288,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2413,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "Show more (1)",
+   "box": [
+    408,
+    2442,
+    26,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2568,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2692,
+    42,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2847,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    2972,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    3097,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    360,
+    3097,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    411,
+    3097,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    475,
+    3097,
+    68,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    3221,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    360,
+    3221,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    411,
+    3221,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    475,
+    3221,
+    68,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    293,
+    3376,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "Install mem0",
+   "box": [
+    1147,
+    208,
+    60,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "Repository",
+   "box": [
+    687,
+    267,
+    61,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "Documentation",
+   "box": [
+    760,
+    267,
+    89,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    687,
+    459,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "div",
+   "label": "From the Hermes catalog. Browsing never ",
+   "ratio": 2.57,
+   "fontSize": 10.4,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.32)",
+   "box": [
+    667,
+    3428,
+    560,
+    34
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "mem0ai",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    296,
+    232,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "vectorize-io",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    420,
+    230,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Obsidian",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    545,
+    243,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "volcengine",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    670,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Cognee",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    825,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "rohitg00",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    949,
+    223,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "superdesigndev",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    1074,
+    223,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "plastic-labs",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    1229,
+    232,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "ShawnPana",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    1383,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Marker-Inc-Korea",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    1508,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "rlaope",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    1663,
+    230,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "NVIDIA",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    1788,
+    244,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "NVIDIA",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    1912,
+    232,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "agentscope-ai",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    2037,
+    274,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "mnemosyne-oss",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    2192,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "rs545837",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    2316,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "moorcheh-ai",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    2471,
+    236,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "LetsFG",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    2596,
+    236,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "abundantbeing",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    2751,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "solana-foundation",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    2875,
+    244,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "solana-foundation",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    3000,
+    244,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "vshulcz",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    3125,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "betterdb-inc",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    3280,
+    233,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Sirius Business Ltd",
+   "fontSize": 10.4,
+   "box": [
+    293,
+    3404,
+    236,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "time",
+   "label": "Added 58 days ago",
+   "fontSize": 10.4,
+   "box": [
+    687,
+    491,
+    94,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "p",
+   "label": "Review the source before installing. Changes apply",
+   "fontSize": 10.4,
+   "box": [
+    687,
+    557,
+    520,
+    17
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "div",
+   "label": "From the Hermes catalog. Browsing never contacts s",
+   "fontSize": 10.4,
+   "box": [
+    667,
+    3428,
+    560,
+    34
+   ]
+  }
+ ],
+ "route": "#/capabilities",
+ "requested": [
+  1280,
+  800
+ ],
+ "actual": [
+  1280,
+  800,
+  1280,
+  800
+ ]
+}

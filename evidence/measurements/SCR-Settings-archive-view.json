@@ -1,0 +1,194 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 1,
+  "small-target": 10,
+  "h-scroll": 1
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "",
+   "box": [
+    589,
+    740,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    589,
+    740,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    1510,
+    740,
+    27,
+    14
+   ],
+   "over": 11
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Reply with a H2 heading",
+   "box": [
+    252,
+    325,
+    210,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    365,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -89,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "https://example.com/",
+   "box": [
+    764,
+    22,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    550,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "",
+   "box": [
+    589,
+    738,
+    882,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 882
+  }
+ ],
+ "route": "#/settings?tab=sessions&page=archived",
+ "window": [
+  1526,
+  820
+ ]
+}

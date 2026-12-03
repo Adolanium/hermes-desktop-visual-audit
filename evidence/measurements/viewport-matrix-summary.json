@@ -1,0 +1,1680 @@
+[
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "home",
+  "file": "MTX-Compact-800x600-home",
+  "counts": {
+   "clipped-vertical": 1
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "chat",
+  "file": "MTX-Compact-800x600-chat",
+  "counts": {
+   "clipped-vertical": 1,
+   "clipped-no-ellipsis": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "agents",
+  "file": "MTX-Compact-800x600-agents",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "connections",
+  "file": "MTX-Compact-800x600-connections",
+  "counts": {
+   "clipped-vertical": 1,
+   "truncated-ellipsis": 9,
+   "clipped-no-ellipsis": 4,
+   "small-target": 15
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "plugins",
+  "file": "MTX-Compact-800x600-plugins",
+  "counts": {
+   "clipped-vertical": 1,
+   "truncated-ellipsis": 16,
+   "clipped-no-ellipsis": 8,
+   "small-target": 50,
+   "low-contrast": 1,
+   "tiny-text": 27
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "library",
+  "file": "MTX-Compact-800x600-library",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 10
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "routines",
+  "file": "MTX-Compact-800x600-routines",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "settings-appearance",
+  "file": "MTX-Compact-800x600-settings-appearance",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 29,
+   "low-contrast": 2
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Compact",
+  "req": [
+   800,
+   600
+  ],
+  "actual": [
+   800,
+   620,
+   800,
+   620
+  ],
+  "screen": "agent-settings",
+  "file": "MTX-Compact-800x600-agent-settings",
+  "counts": {
+   "beyond-viewport-x": 1,
+   "clipped-vertical": 1,
+   "small-target": 12
+  },
+  "doc": {
+   "vw": 800,
+   "vh": 620,
+   "docScrollW": 800,
+   "docScrollH": 620,
+   "bodyScrollW": 800
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "home",
+  "file": "MTX-Small-1024x700-home",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "chat",
+  "file": "MTX-Small-1024x700-chat",
+  "counts": {
+   "clipped-vertical": 1,
+   "clipped-no-ellipsis": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "agents",
+  "file": "MTX-Small-1024x700-agents",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "connections",
+  "file": "MTX-Small-1024x700-connections",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 13
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "plugins",
+  "file": "MTX-Small-1024x700-plugins",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 48,
+   "low-contrast": 1,
+   "tiny-text": 27
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "library",
+  "file": "MTX-Small-1024x700-library",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "routines",
+  "file": "MTX-Small-1024x700-routines",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "settings-appearance",
+  "file": "MTX-Small-1024x700-settings-appearance",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 29,
+   "low-contrast": 2
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Small",
+  "req": [
+   1024,
+   700
+  ],
+  "actual": [
+   1024,
+   700,
+   1024,
+   700
+  ],
+  "screen": "agent-settings",
+  "file": "MTX-Small-1024x700-agent-settings",
+  "counts": {
+   "beyond-viewport-x": 1,
+   "clipped-vertical": 1,
+   "truncated-ellipsis": 1,
+   "small-target": 12
+  },
+  "doc": {
+   "vw": 1024,
+   "vh": 700,
+   "docScrollW": 1024,
+   "docScrollH": 700,
+   "bodyScrollW": 1024
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "home",
+  "file": "MTX-Standard-1280x800-home",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "chat",
+  "file": "MTX-Standard-1280x800-chat",
+  "counts": {
+   "clipped-vertical": 1,
+   "clipped-no-ellipsis": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "agents",
+  "file": "MTX-Standard-1280x800-agents",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "connections",
+  "file": "MTX-Standard-1280x800-connections",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 13
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "plugins",
+  "file": "MTX-Standard-1280x800-plugins",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 49,
+   "low-contrast": 1,
+   "tiny-text": 27
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "library",
+  "file": "MTX-Standard-1280x800-library",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "routines",
+  "file": "MTX-Standard-1280x800-routines",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "settings-appearance",
+  "file": "MTX-Standard-1280x800-settings-appearance",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 29,
+   "low-contrast": 2
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Standard",
+  "req": [
+   1280,
+   800
+  ],
+  "actual": [
+   1280,
+   800,
+   1280,
+   800
+  ],
+  "screen": "agent-settings",
+  "file": "MTX-Standard-1280x800-agent-settings",
+  "counts": {
+   "beyond-viewport-x": 1,
+   "clipped-vertical": 1,
+   "small-target": 12
+  },
+  "doc": {
+   "vw": 1280,
+   "vh": 800,
+   "docScrollW": 1280,
+   "docScrollH": 800,
+   "bodyScrollW": 1280
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "home",
+  "file": "MTX-Large-1440x900-home",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "chat",
+  "file": "MTX-Large-1440x900-chat",
+  "counts": {
+   "clipped-vertical": 1,
+   "clipped-no-ellipsis": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "agents",
+  "file": "MTX-Large-1440x900-agents",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "connections",
+  "file": "MTX-Large-1440x900-connections",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 13
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "plugins",
+  "file": "MTX-Large-1440x900-plugins",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 49,
+   "low-contrast": 1,
+   "tiny-text": 27
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "library",
+  "file": "MTX-Large-1440x900-library",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "routines",
+  "file": "MTX-Large-1440x900-routines",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "settings-appearance",
+  "file": "MTX-Large-1440x900-settings-appearance",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 29,
+   "low-contrast": 2
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Large",
+  "req": [
+   1440,
+   900
+  ],
+  "actual": [
+   1440,
+   900,
+   1440,
+   900
+  ],
+  "screen": "agent-settings",
+  "file": "MTX-Large-1440x900-agent-settings",
+  "counts": {
+   "beyond-viewport-x": 1,
+   "clipped-vertical": 1,
+   "small-target": 12
+  },
+  "doc": {
+   "vw": 1440,
+   "vh": 900,
+   "docScrollW": 1440,
+   "docScrollH": 900,
+   "bodyScrollW": 1440
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "home",
+  "file": "MTX-Wide-1680x1050-home",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "chat",
+  "file": "MTX-Wide-1680x1050-chat",
+  "counts": {
+   "clipped-vertical": 1,
+   "clipped-no-ellipsis": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "agents",
+  "file": "MTX-Wide-1680x1050-agents",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "connections",
+  "file": "MTX-Wide-1680x1050-connections",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 13
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "plugins",
+  "file": "MTX-Wide-1680x1050-plugins",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 49,
+   "low-contrast": 1,
+   "tiny-text": 27
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "library",
+  "file": "MTX-Wide-1680x1050-library",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "routines",
+  "file": "MTX-Wide-1680x1050-routines",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "settings-appearance",
+  "file": "MTX-Wide-1680x1050-settings-appearance",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 29,
+   "low-contrast": 2
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Wide",
+  "req": [
+   1680,
+   1050
+  ],
+  "actual": [
+   1680,
+   960,
+   1680,
+   960
+  ],
+  "screen": "agent-settings",
+  "file": "MTX-Wide-1680x1050-agent-settings",
+  "counts": {
+   "beyond-viewport-x": 1,
+   "clipped-vertical": 1,
+   "small-target": 12
+  },
+  "doc": {
+   "vw": 1680,
+   "vh": 960,
+   "docScrollW": 1680,
+   "docScrollH": 960,
+   "bodyScrollW": 1680
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "home",
+  "file": "MTX-Ultrawide-1920x1080-home",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "chat",
+  "file": "MTX-Ultrawide-1920x1080-chat",
+  "counts": {
+   "clipped-vertical": 1,
+   "clipped-no-ellipsis": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "agents",
+  "file": "MTX-Ultrawide-1920x1080-agents",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "connections",
+  "file": "MTX-Ultrawide-1920x1080-connections",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 13
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "plugins",
+  "file": "MTX-Ultrawide-1920x1080-plugins",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 49,
+   "low-contrast": 1,
+   "tiny-text": 27
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "library",
+  "file": "MTX-Ultrawide-1920x1080-library",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "routines",
+  "file": "MTX-Ultrawide-1920x1080-routines",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "settings-appearance",
+  "file": "MTX-Ultrawide-1920x1080-settings-appearance",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 29,
+   "low-contrast": 2
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Ultrawide",
+  "req": [
+   1920,
+   1080
+  ],
+  "actual": [
+   1920,
+   960,
+   1920,
+   960
+  ],
+  "screen": "agent-settings",
+  "file": "MTX-Ultrawide-1920x1080-agent-settings",
+  "counts": {
+   "beyond-viewport-x": 1,
+   "clipped-vertical": 1,
+   "small-target": 12
+  },
+  "doc": {
+   "vw": 1920,
+   "vh": 960,
+   "docScrollW": 1920,
+   "docScrollH": 960,
+   "bodyScrollW": 1920
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "home",
+  "file": "MTX-Tall-1100x1200-home",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "chat",
+  "file": "MTX-Tall-1100x1200-chat",
+  "counts": {
+   "clipped-vertical": 1,
+   "clipped-no-ellipsis": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "agents",
+  "file": "MTX-Tall-1100x1200-agents",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 11
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "connections",
+  "file": "MTX-Tall-1100x1200-connections",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 13
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "plugins",
+  "file": "MTX-Tall-1100x1200-plugins",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 49,
+   "low-contrast": 1,
+   "tiny-text": 27
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "library",
+  "file": "MTX-Tall-1100x1200-library",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 6
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "routines",
+  "file": "MTX-Tall-1100x1200-routines",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 5
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "settings-appearance",
+  "file": "MTX-Tall-1100x1200-settings-appearance",
+  "counts": {
+   "clipped-vertical": 1,
+   "small-target": 29,
+   "low-contrast": 2
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ },
+ {
+  "profile": "Tall",
+  "req": [
+   1100,
+   1200
+  ],
+  "actual": [
+   1100,
+   960,
+   1100,
+   960
+  ],
+  "screen": "agent-settings",
+  "file": "MTX-Tall-1100x1200-agent-settings",
+  "counts": {
+   "beyond-viewport-x": 1,
+   "clipped-vertical": 1,
+   "truncated-ellipsis": 1,
+   "small-target": 12
+  },
+  "doc": {
+   "vw": 1100,
+   "vh": 960,
+   "docScrollW": 1100,
+   "docScrollH": 960,
+   "bodyScrollW": 1100
+  }
+ }
+]

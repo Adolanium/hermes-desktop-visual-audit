@@ -1,0 +1,111 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 6,
+  "no-accessible-name": 1
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button[data-slot=row-button]",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ],
+   "html": "<button class=\"portal-section-title\" data-slot=\"row-button\" type=\"button\" aria-expanded=\"true\"><span class=\"portal-section-label\">Agents</span><svg viewBox=\"0 0"
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    325,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Open in Settings",
+   "box": [
+    1295,
+    378,
+    109,
+    20
+   ]
+  }
+ ],
+ "route": "#/profiles",
+ "window": [
+  1526,
+  820
+ ]
+}

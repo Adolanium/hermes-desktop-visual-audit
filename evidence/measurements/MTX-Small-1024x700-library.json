@@ -1,0 +1,105 @@
+{
+ "doc": {
+  "vw": 1024,
+  "vh": 700,
+  "docScrollW": 1024,
+  "docScrollH": 700,
+  "bodyScrollW": 1024
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 6
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    83,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    158,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    190,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    227,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    259,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Search library",
+   "box": [
+    726,
+    135,
+    210,
+    20
+   ]
+  }
+ ],
+ "route": "#/artifacts",
+ "requested": [
+  1024,
+  700
+ ],
+ "actual": [
+  1024,
+  700,
+  1024,
+  700
+ ]
+}

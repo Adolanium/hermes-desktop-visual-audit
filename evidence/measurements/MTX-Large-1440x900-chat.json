@@ -1,0 +1,174 @@
+{
+ "doc": {
+  "vw": 1440,
+  "vh": 900,
+  "docScrollW": 1440,
+  "docScrollH": 900,
+  "bodyScrollW": 1440
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "clipped-no-ellipsis": 1,
+  "small-target": 11
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Reading tool details \u00b7 1 tool",
+   "box": [
+    594,
+    202,
+    107,
+    16
+   ],
+   "scrollW": 153,
+   "clientW": 107
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    325,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    127,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    594,
+    202,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    594,
+    234,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    271,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    594,
+    303,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "You can stop with the cron jobs of the AI briefs.",
+   "box": [
+    1379,
+    469,
+    48,
+    7
+   ]
+  }
+ ],
+ "route": "#/local-b1c64d4c5196a3b4e95840292918992f5eb05854e6ffbfd23a23bd340c05bcad",
+ "requested": [
+  1440,
+  900
+ ],
+ "actual": [
+  1440,
+  900,
+  1440,
+  900
+ ]
+}

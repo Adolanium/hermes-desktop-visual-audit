@@ -1,0 +1,275 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 1,
+  "small-target": 16,
+  "h-scroll": 1,
+  "low-contrast": 1
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "",
+   "box": [
+    412,
+    480,
+    1848,
+    14
+   ],
+   "over": 734
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    412,
+    480,
+    1848,
+    14
+   ],
+   "over": 734
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    1400,
+    480,
+    282,
+    14
+   ],
+   "over": 156
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    400,
+    -349,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "https://example.com/",
+   "box": [
+    587,
+    -238,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    400,
+    290,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 22",
+   "box": [
+    1372,
+    480,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 10",
+   "box": [
+    1374,
+    818,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 12",
+   "box": [
+    1375,
+    1080,
+    61,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 16",
+   "box": [
+    1374,
+    1340,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 9",
+   "box": [
+    1379,
+    1600,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 24",
+   "box": [
+    1372,
+    1860,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 4",
+   "box": [
+    1379,
+    2198,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 6",
+   "box": [
+    1379,
+    2458,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "STDIO",
+   "box": [
+    514,
+    342,
+    113,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Streamable HTTP",
+   "box": [
+    629,
+    342,
+    113,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    512,
+    477,
+    101,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    512,
+    535,
+    159,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    512,
+    593,
+    91,
+    20
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "",
+   "box": [
+    412,
+    478,
+    896,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 896
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Save",
+   "ratio": 1.97,
+   "fontSize": 12,
+   "color": "rgb(242, 242, 242)",
+   "box": [
+    966,
+    716,
+    48,
+    24
+   ]
+  }
+ ],
+ "route": "#/connections",
+ "window": [
+  1526,
+  820
+ ]
+}

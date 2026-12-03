@@ -1,0 +1,134 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 1,
+  "clipped-vertical": 1,
+  "small-target": 8
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "div",
+   "label": "",
+   "box": [
+    487,
+    7,
+    1302,
+    536
+   ],
+   "over": 263
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Agents",
+   "box": [
+    292,
+    25,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Instructions",
+   "box": [
+    292,
+    248,
+    101,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Behavior",
+   "box": [
+    292,
+    435,
+    82,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Capabilities",
+   "box": [
+    292,
+    629,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Channels",
+   "box": [
+    975,
+    248,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Access",
+   "box": [
+    975,
+    442,
+    70,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Recent activity",
+   "box": [
+    975,
+    548,
+    121,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    217,
+    601,
+    77,
+    20
+   ]
+  }
+ ],
+ "route": "#/settings?agentProfile=default&connection=local",
+ "window": [
+  1526,
+  820
+ ]
+}

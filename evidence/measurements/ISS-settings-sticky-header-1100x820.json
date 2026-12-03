@@ -1,0 +1,465 @@
+{
+ "doc": {
+  "vw": 1100,
+  "vh": 820,
+  "docScrollW": 1100,
+  "docScrollH": 820,
+  "bodyScrollW": 1100
+ },
+ "counts": {
+  "beyond-viewport-x": 1,
+  "clipped-vertical": 1,
+  "small-target": 33,
+  "h-scroll": 2,
+  "low-contrast": 2
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    1093,
+    798,
+    47,
+    14
+   ],
+   "over": 40
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Reply with a H2 heading",
+   "box": [
+    252,
+    325,
+    210,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    365,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -87,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "https://example.com/",
+   "box": [
+    764,
+    24,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    600,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    359,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Redesigned interface",
+   "box": [
+    891,
+    390,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    359,
+    634,
+    100,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Tips & guided tours",
+   "box": [
+    891,
+    609,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    807,
+    1000,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    841,
+    1010,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Hide code diffs",
+   "box": [
+    891,
+    1385,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Collapse thinking",
+   "box": [
+    891,
+    1480,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Message reactions",
+   "box": [
+    891,
+    1622,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Vibe hearts",
+   "box": [
+    891,
+    1689,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Message bubble transparency",
+   "box": [
+    719,
+    1763,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Thread timeline",
+   "box": [
+    891,
+    2070,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Model pricing",
+   "box": [
+    891,
+    2136,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Welcome screen",
+   "box": [
+    891,
+    2203,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    829,
+    2879,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    863,
+    2889,
+    64,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Minimize to tray",
+   "box": [
+    891,
+    3271,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Tint",
+   "box": [
+    419,
+    3416,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Fade",
+   "box": [
+    419,
+    3443,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Chat Backdrop",
+   "box": [
+    891,
+    3581,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "File Browser",
+   "box": [
+    891,
+    3666,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Floating Composer",
+   "box": [
+    891,
+    3762,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Reopen Last Chat on Launch",
+   "box": [
+    891,
+    3848,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Choose a pet",
+   "box": [
+    891,
+    3953,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "div",
+   "label": "",
+   "box": [
+    577,
+    636,
+    480,
+    137
+   ],
+   "scrollW": 482,
+   "clientW": 478
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "",
+   "box": [
+    589,
+    796,
+    456,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 456
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use theme font",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    841,
+    1010,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use default",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    863,
+    2889,
+    64,
+    16
+   ]
+  }
+ ],
+ "route": "#/settings?tab=config%3Aappearance&page=general",
+ "window": [
+  1100,
+  820
+ ]
+}

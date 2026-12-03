@@ -1,0 +1,1921 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 29,
+  "low-contrast": 112
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    400,
+    83,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    417,
+    158,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    417,
+    190,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    400,
+    227,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    417,
+    259,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Redesigned interface",
+   "box": [
+    1200,
+    515,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    476,
+    750,
+    100,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Tips & guided tours",
+   "box": [
+    1200,
+    725,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1116,
+    1076,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1150,
+    1086,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Hide code diffs",
+   "box": [
+    1200,
+    1431,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Collapse thinking",
+   "box": [
+    1200,
+    1517,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Message reactions",
+   "box": [
+    1200,
+    1659,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Vibe hearts",
+   "box": [
+    1200,
+    1726,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Message bubble transparency",
+   "box": [
+    1028,
+    1800,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Thread timeline",
+   "box": [
+    1200,
+    2068,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Model pricing",
+   "box": [
+    1200,
+    2134,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Welcome screen",
+   "box": [
+    1200,
+    2200,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1138,
+    2877,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1172,
+    2887,
+    64,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Minimize to tray",
+   "box": [
+    1200,
+    3230,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Tint",
+   "box": [
+    536,
+    3374,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Fade",
+   "box": [
+    536,
+    3401,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Chat Backdrop",
+   "box": [
+    1200,
+    3539,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "File Browser",
+   "box": [
+    1200,
+    3615,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Floating Composer",
+   "box": [
+    1200,
+    3691,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Reopen Last Chat on Launch",
+   "box": [
+    1200,
+    3767,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Choose a pet",
+   "box": [
+    1200,
+    3873,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span[data-slot=aui_directive-text]",
+   "label": "You can stop with the cron jobs of the A",
+   "ratio": 1.18,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1010,
+    27,
+    300,
+    19
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "90%",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    869,
+    953,
+    59,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "100%",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    930,
+    953,
+    59,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "110%",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    991,
+    953,
+    59,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "125%",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1052,
+    953,
+    59,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "150%",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1113,
+    953,
+    59,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "175%",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1174,
+    953,
+    59,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use theme font",
+   "ratio": 1.03,
+   "fontSize": 12,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1150,
+    1086,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Auto",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    915,
+    1197,
+    105,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Right-to-left",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1021,
+    1197,
+    105,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Left-to-right",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1128,
+    1197,
+    105,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Simple",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1056,
+    1341,
+    87,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Technical",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1146,
+    1341,
+    87,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Ask",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1015,
+    1588,
+    71,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Always",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1089,
+    1588,
+    71,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Off",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1162,
+    1588,
+    71,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Comfortable",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1014,
+    1911,
+    108,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Compact",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1125,
+    1911,
+    108,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Wide",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1014,
+    1987,
+    108,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Full",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1125,
+    1987,
+    108,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Light",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    959,
+    2317,
+    90,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Dark",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159)",
+   "box": [
+    1051,
+    2317,
+    90,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "System",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1143,
+    2317,
+    90,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Mono",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    489,
+    2506,
+    35,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Hermes Portal",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    742,
+    2507,
+    89,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span[data-slot=badge]",
+   "label": "Default",
+   "ratio": 2.39,
+   "fontSize": 12,
+   "color": "rgb(154, 154, 154)",
+   "box": [
+    904,
+    2506,
+    54,
+    21
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Nous",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    996,
+    2506,
+    33,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "GitHub",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    489,
+    2683,
+    45,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Catppuccin",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    742,
+    2683,
+    73,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Everforest",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    996,
+    2683,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Solarized",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    489,
+    2841,
+    58,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Nous Alt",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    742,
+    2841,
+    53,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Classic Hermes",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    996,
+    2841,
+    97,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Midnight",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    489,
+    2999,
+    55,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Ember",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    742,
+    2999,
+    41,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Noir",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    996,
+    2999,
+    26,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Slate",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    489,
+    3173,
+    32,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Cyberpunk",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    742,
+    3173,
+    69,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Nous \u00b7 #ffffff",
+   "ratio": 1.11,
+   "fontSize": 13,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    996,
+    3173,
+    74,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use default",
+   "ratio": 1.03,
+   "fontSize": 12,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1172,
+    2887,
+    64,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Advanced",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1141,
+    2987,
+    92,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Never",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1162,
+    3063,
+    71,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Right",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1112,
+    3139,
+    60,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Left",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1173,
+    3139,
+    60,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Deep",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    539,
+    3425,
+    65,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Soft",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    606,
+    3425,
+    65,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Bright",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159)",
+   "box": [
+    672,
+    3425,
+    65,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Glare",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    739,
+    3425,
+    65,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Whole window",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    539,
+    3471,
+    119,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Sidebar only",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    660,
+    3471,
+    119,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Clear",
+   "ratio": 1.05,
+   "fontSize": 14,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.7)",
+   "box": [
+    1107,
+    3390,
+    62,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button",
+   "label": "Glass",
+   "ratio": 1.62,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1171,
+    3390,
+    62,
+    30
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Nukey",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    3960,
+    39,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Socksy",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    3960,
+    45,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Daemon Dumpling",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    3960,
+    117,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Cache Capy",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4029,
+    76,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Crafternauta",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4029,
+    81,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Byte Bunny",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4029,
+    71,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Cash Cuy",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4098,
+    61,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Boxcat",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4098,
+    44,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Prompt Penguin",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4098,
+    100,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Scoop",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4167,
+    40,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Kebo",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4167,
+    32,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Boba",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4167,
+    33,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Skipper",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4236,
+    48,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Captain Quack",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4236,
+    95,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Pixel Panda",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4236,
+    73,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Noir Webling",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4305,
+    79,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Homelander",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4305,
+    77,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u673a\u7532\u5c0f\u767d",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4305,
+    53,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Paper Ledger Spacer",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4374,
+    129,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Dalek\uff08\u6234\u7acb\u514b\uff09",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4374,
+    102,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Glass Index Bridge",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4374,
+    115,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Alder Catalog Foot",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4443,
+    117,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Linen Catalog Foot",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4443,
+    117,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Jill Stingray",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4443,
+    70,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u53cc\u751f\u7075\u513f",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4512,
+    53,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Hyein",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4512,
+    35,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Creamware Archive Wedge",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4512,
+    167,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u565c\u565c",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4581,
+    27,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Pearl Index Bridge",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4581,
+    112,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Cotton Index Bridge",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4581,
+    122,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Pewter Catalog Foot",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4650,
+    126,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Batmeme",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4650,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Humboldt",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4650,
+    63,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Glass Label Runner",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4719,
+    120,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Opal File Ledger",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4719,
+    99,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Alder Divider Block",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4719,
+    117,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Maple Sleeve Rest",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4788,
+    112,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Porcelain Folio Button",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4788,
+    135,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Panam",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4788,
+    45,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Paperclip",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4857,
+    59,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Walnut Divider Block",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4857,
+    129,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u8089\u5305",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4857,
+    27,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Marble Index Bridge",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4926,
+    123,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Pewter Card Cradle",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4926,
+    120,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Silver Tab Holder",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4926,
+    104,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Enamel Ledger Spacer",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    4995,
+    139,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u7ed8\u68a8\u8863",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    4995,
+    40,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Ostrom",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    4995,
+    47,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Astro Ops",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    5064,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Pewter Archive Wedge",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    5064,
+    137,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "ZhiZhi",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    5064,
+    39,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Creamware Catalog Foot",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    5133,
+    156,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "RainWorld\u9955\u992e",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    5133,
+    91,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Walnut Catalog Foot",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    5133,
+    128,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "SD Girlfriend",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    5202,
+    79,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Mai Sakurajima",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    5202,
+    98,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u51b3\uff08\u674e\u77e5\u70df\uff09",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    5202,
+    80,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Ray",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    537,
+    5271,
+    24,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u795e\u9f99\u7075\u66dc",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    789,
+    5271,
+    53,
+    18
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "OMORI Petdex",
+   "ratio": 1.06,
+   "fontSize": 13,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.64)",
+   "box": [
+    1041,
+    5271,
+    91,
+    18
+   ]
+  }
+ ],
+ "route": "#/settings?tab=config%3Aappearance&page=general",
+ "window": [
+  1526,
+  820
+ ]
+}

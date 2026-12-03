@@ -1,0 +1,184 @@
+{
+ "doc": {
+  "vw": 800,
+  "vh": 620,
+  "docScrollW": 800,
+  "docScrollH": 620,
+  "bodyScrollW": 800
+ },
+ "counts": {
+  "beyond-viewport-x": 1,
+  "clipped-vertical": 1,
+  "small-target": 12
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "div",
+   "label": "",
+   "box": [
+    209,
+    7,
+    1024,
+    536
+   ],
+   "over": 433
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    51,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    126,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    158,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    195,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    227,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Agents",
+   "box": [
+    233,
+    25,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Instructions",
+   "box": [
+    233,
+    248,
+    101,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Behavior",
+   "box": [
+    233,
+    435,
+    82,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Capabilities",
+   "box": [
+    233,
+    629,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Channels",
+   "box": [
+    233,
+    1070,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Access",
+   "box": [
+    233,
+    1264,
+    70,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Recent activity",
+   "box": [
+    233,
+    1370,
+    121,
+    16
+   ]
+  }
+ ],
+ "route": "#/settings?agentProfile=default&connection=local",
+ "requested": [
+  800,
+  600
+ ],
+ "actual": [
+  800,
+  620,
+  800,
+  620
+ ]
+}

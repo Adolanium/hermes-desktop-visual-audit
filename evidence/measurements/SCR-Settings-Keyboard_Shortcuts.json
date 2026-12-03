@@ -1,0 +1,1243 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 98,
+  "low-contrast": 5,
+  "tiny-text": 5
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1106,
+    353,
+    112,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1124,
+    589,
+    60,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    621,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    653,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    685,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    717,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    749,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1160,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1192,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1224,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1256,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1288,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1320,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1352,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1384,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1416,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1448,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1480,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1512,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1544,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1576,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1608,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1640,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1672,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1704,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1736,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1768,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1800,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    1832,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    1864,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1896,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1955,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    1987,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    2019,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1051,
+    2051,
+    133,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1025,
+    2083,
+    159,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2115,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2147,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2179,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2211,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2243,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2275,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2307,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2339,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2371,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    2403,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2435,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1141,
+    2467,
+    43,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1142,
+    2499,
+    42,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2531,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    2563,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2595,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2654,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2686,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2718,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2750,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2782,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2814,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2846,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    2878,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2910,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    2942,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3001,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3033,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3065,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3097,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3129,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3161,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3193,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3225,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3257,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3289,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    3321,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3353,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3385,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3417,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    3449,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3481,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    3513,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3545,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3577,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3609,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3641,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3673,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3705,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3737,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3769,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3801,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3833,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3865,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    3897,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1154,
+    3929,
+    30,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1136,
+    3961,
+    48,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Rebind",
+   "box": [
+    1110,
+    3993,
+    74,
+    22
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Tap to summon HUD",
+   "box": [
+    1200,
+    628,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Screenshot shortcut",
+   "box": [
+    1200,
+    739,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1080,
+    645,
+    156,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Composer",
+   "ratio": 3.93,
+   "fontSize": 10.24,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.448)",
+   "box": [
+    494,
+    569,
+    71,
+    10
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Agents",
+   "ratio": 3.93,
+   "fontSize": 10.24,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.448)",
+   "box": [
+    494,
+    1140,
+    50,
+    10
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Chat",
+   "ratio": 3.93,
+   "fontSize": 10.24,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.448)",
+   "box": [
+    494,
+    1935,
+    34,
+    10
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Navigation",
+   "ratio": 3.93,
+   "fontSize": 10.24,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.448)",
+   "box": [
+    494,
+    2634,
+    78,
+    10
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "View",
+   "ratio": 3.93,
+   "fontSize": 10.24,
+   "color": "oklab(0.937043 0.0000426769 0.0000187159 / 0.448)",
+   "box": [
+    494,
+    2981,
+    32,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "",
+   "fontSize": 10.24,
+   "box": [
+    494,
+    569,
+    71,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "",
+   "fontSize": 10.24,
+   "box": [
+    494,
+    1140,
+    50,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "",
+   "fontSize": 10.24,
+   "box": [
+    494,
+    1935,
+    34,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "",
+   "fontSize": 10.24,
+   "box": [
+    494,
+    2634,
+    78,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "",
+   "fontSize": 10.24,
+   "box": [
+    494,
+    2981,
+    32,
+    10
+   ]
+  }
+ ],
+ "route": "#/settings?tab=keybinds&page=shortcuts",
+ "window": [
+  1526,
+  820
+ ]
+}

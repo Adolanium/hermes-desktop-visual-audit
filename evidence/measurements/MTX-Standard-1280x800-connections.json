@@ -1,0 +1,182 @@
+{
+ "doc": {
+  "vw": 1280,
+  "vh": 800,
+  "docScrollW": 1280,
+  "docScrollH": 800,
+  "bodyScrollW": 1280
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 13
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    277,
+    83,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    294,
+    158,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    294,
+    190,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    277,
+    227,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    294,
+    259,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 22",
+   "box": [
+    1163,
+    480,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 10",
+   "box": [
+    1165,
+    820,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 12",
+   "box": [
+    1166,
+    1083,
+    61,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 16",
+   "box": [
+    1165,
+    1347,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 9",
+   "box": [
+    1170,
+    1607,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 24",
+   "box": [
+    1163,
+    1869,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 4",
+   "box": [
+    1170,
+    2209,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 6",
+   "box": [
+    1170,
+    2473,
+    57,
+    18
+   ]
+  }
+ ],
+ "route": "#/connections",
+ "requested": [
+  1280,
+  800
+ ],
+ "actual": [
+  1280,
+  800,
+  1280,
+  800
+ ]
+}

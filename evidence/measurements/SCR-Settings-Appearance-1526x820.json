@@ -1,0 +1,1792 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 4,
+  "clipped-no-ellipsis": 3,
+  "small-target": 36,
+  "no-accessible-name": 114,
+  "low-contrast": 2
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "legend",
+   "label": "Color",
+   "box": [
+    475,
+    309,
+    1,
+    1
+   ],
+   "scrollW": 37,
+   "clientW": 1
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "legend",
+   "label": "Color",
+   "box": [
+    475,
+    309,
+    1,
+    1
+   ],
+   "scrollH": 20,
+   "clientH": 1
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "legend",
+   "label": "Light or dark",
+   "box": [
+    1115,
+    294,
+    1,
+    1
+   ],
+   "scrollW": 85,
+   "clientW": 1
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "legend",
+   "label": "Light or dark",
+   "box": [
+    1115,
+    294,
+    1,
+    1
+   ],
+   "scrollH": 20,
+   "clientH": 1
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "legend",
+   "label": "Spacing",
+   "box": [
+    1032,
+    363,
+    1,
+    1
+   ],
+   "scrollW": 56,
+   "clientW": 1
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "legend",
+   "label": "Spacing",
+   "box": [
+    1032,
+    363,
+    1,
+    1
+   ],
+   "scrollH": 20,
+   "clientH": 1
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Blue",
+   "box": [
+    475,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Violet",
+   "box": [
+    523,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Pink",
+   "box": [
+    571,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Red",
+   "box": [
+    619,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Orange",
+   "box": [
+    667,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Yellow",
+   "box": [
+    715,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Green",
+   "box": [
+    763,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Cyan",
+   "box": [
+    811,
+    293,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "",
+   "box": [
+    1127,
+    309,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "",
+   "box": [
+    1187,
+    309,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "",
+   "box": [
+    1044,
+    378,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "",
+   "box": [
+    1156,
+    378,
+    1,
+    1
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Redesigned interface",
+   "box": [
+    1200,
+    515,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    476,
+    750,
+    100,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Tips & guided tours",
+   "box": [
+    1200,
+    725,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    869,
+    953,
+    59,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    930,
+    953,
+    59,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    991,
+    953,
+    59,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1052,
+    953,
+    59,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1113,
+    953,
+    59,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1174,
+    953,
+    59,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1116,
+    1076,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1150,
+    1086,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button[data-slot=button]",
+   "box": [
+    1150,
+    1086,
+    86,
+    16
+   ],
+   "html": "<button class=\"inline-flex shrink-0 cursor-pointer items-center justify-center rounded-[2.5px] text-xs leading-4 font-medium whitespace-nowrap shadow-none trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    915,
+    1197,
+    105,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1021,
+    1197,
+    105,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1128,
+    1197,
+    105,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1056,
+    1341,
+    87,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1146,
+    1341,
+    87,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Hide code diffs",
+   "box": [
+    1200,
+    1431,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Collapse thinking",
+   "box": [
+    1200,
+    1517,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1015,
+    1588,
+    71,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1089,
+    1588,
+    71,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1162,
+    1588,
+    71,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Message reactions",
+   "box": [
+    1200,
+    1659,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Vibe hearts",
+   "box": [
+    1200,
+    1726,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Message bubble transparency",
+   "box": [
+    1028,
+    1800,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1014,
+    1911,
+    108,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1125,
+    1911,
+    108,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    904,
+    1987,
+    108,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1014,
+    1987,
+    108,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1125,
+    1987,
+    108,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Thread timeline",
+   "box": [
+    1200,
+    2068,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Model pricing",
+   "box": [
+    1200,
+    2134,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Welcome screen",
+   "box": [
+    1200,
+    2200,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    959,
+    2317,
+    90,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1051,
+    2317,
+    90,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1143,
+    2317,
+    90,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    2405,
+    241,
+    162
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-primary bg-primary/[0.06] ring-2 ring-primary/20\" type=\"button\"><div class=\"h-20 "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    729,
+    2405,
+    241,
+    165
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    983,
+    2405,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    2582,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    729,
+    2582,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    983,
+    2582,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    2740,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    729,
+    2740,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    983,
+    2740,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    2898,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    729,
+    2898,
+    241,
+    162
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    983,
+    2898,
+    241,
+    162
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    3072,
+    241,
+    162
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    729,
+    3072,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    983,
+    3072,
+    241,
+    146
+   ],
+   "html": "<button class=\"w-full p-2 text-left rounded-lg border transition-colors border-(--ui-stroke-tertiary) bg-(--ui-bg-quinary) hover:bg-(--chrome-action-hover)\" typ"
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Show options",
+   "box": [
+    1138,
+    2877,
+    16,
+    36
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1172,
+    2887,
+    64,
+    16
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button[data-slot=button]",
+   "box": [
+    1172,
+    2887,
+    64,
+    16
+   ],
+   "html": "<button class=\"inline-flex shrink-0 cursor-pointer items-center justify-center rounded-[2.5px] text-xs leading-4 font-medium whitespace-nowrap shadow-none trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1047,
+    2987,
+    92,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1141,
+    2987,
+    92,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1015,
+    3063,
+    71,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1089,
+    3063,
+    71,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1162,
+    3063,
+    71,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1112,
+    3139,
+    60,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1173,
+    3139,
+    60,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Minimize to tray",
+   "box": [
+    1200,
+    3230,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Tint",
+   "box": [
+    536,
+    3374,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=slider]",
+   "label": "Fade",
+   "box": [
+    536,
+    3401,
+    160,
+    4
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    539,
+    3425,
+    65,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    606,
+    3425,
+    65,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    672,
+    3425,
+    65,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    739,
+    3425,
+    65,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    539,
+    3471,
+    119,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    660,
+    3471,
+    119,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1107,
+    3390,
+    62,
+    30
+   ],
+   "html": "<button aria-pressed=\"false\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:tran"
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    1171,
+    3390,
+    62,
+    30
+   ],
+   "html": "<button aria-pressed=\"true\" class=\"flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-medium transition-colors hover:trans"
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Chat Backdrop",
+   "box": [
+    1200,
+    3539,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "File Browser",
+   "box": [
+    1200,
+    3615,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Floating Composer",
+   "box": [
+    1200,
+    3691,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Reopen Last Chat on Launch",
+   "box": [
+    1200,
+    3767,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Choose a pet",
+   "box": [
+    1200,
+    3873,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    3947,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    3947,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    3947,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4016,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4016,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4016,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4085,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4085,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4085,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4154,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4154,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4154,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4223,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4223,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4223,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4292,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4292,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4292,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4361,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4361,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4361,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4430,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4430,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4430,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4499,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4499,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4499,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4568,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4568,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4568,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4637,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4637,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4637,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4706,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4706,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4706,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4775,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4775,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4775,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4844,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4844,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4844,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4913,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4913,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4913,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    4982,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    4982,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    4982,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    5051,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    5051,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    5051,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    5120,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    5120,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    5120,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    5189,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    5189,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    5189,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    476,
+    5258,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    728,
+    5258,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "no-accessible-name",
+   "el": "button",
+   "box": [
+    980,
+    5258,
+    244,
+    61
+   ],
+   "html": "<button class=\"flex w-full items-center gap-2.5 px-2.5 py-2 text-left disabled:opacity-50 rounded-lg border transition-colors border-transparent bg-transparent "
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use theme font",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    1150,
+    1086,
+    86,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Use default",
+   "ratio": 2.13,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.64)",
+   "box": [
+    1172,
+    2887,
+    64,
+    16
+   ]
+  }
+ ],
+ "route": "#/settings?tab=config%3Aappearance&page=general",
+ "window": [
+  1526,
+  820
+ ]
+}

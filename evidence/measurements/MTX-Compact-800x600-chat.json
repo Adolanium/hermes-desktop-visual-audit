@@ -1,0 +1,119 @@
+{
+ "doc": {
+  "vw": 800,
+  "vh": 620,
+  "docScrollW": 800,
+  "docScrollH": 620,
+  "bodyScrollW": 800
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "clipped-no-ellipsis": 1,
+  "small-target": 6
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Reading tool details \u00b7 1 tool",
+   "box": [
+    254,
+    126,
+    107,
+    16
+   ],
+   "scrollW": 153,
+   "clientW": 107
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    51,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    126,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    158,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    195,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    227,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "You can stop with the cron jobs of the AI briefs.",
+   "box": [
+    739,
+    329,
+    48,
+    7
+   ]
+  }
+ ],
+ "route": "#/local-b1c64d4c5196a3b4e95840292918992f5eb05854e6ffbfd23a23bd340c05bcad",
+ "requested": [
+  800,
+  600
+ ],
+ "actual": [
+  800,
+  620,
+  800,
+  620
+ ]
+}

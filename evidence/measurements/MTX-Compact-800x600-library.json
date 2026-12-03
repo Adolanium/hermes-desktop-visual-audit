@@ -1,0 +1,149 @@
+{
+ "doc": {
+  "vw": 800,
+  "vh": 620,
+  "docScrollW": 800,
+  "docScrollH": 620,
+  "bodyScrollW": 800
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 10
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    51,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    126,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    158,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    195,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    227,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "All, 0",
+   "box": [
+    225,
+    121,
+    30,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Images, 0",
+   "box": [
+    279,
+    121,
+    62,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Files, 0",
+   "box": [
+    365,
+    121,
+    43,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Links, 0",
+   "box": [
+    432,
+    121,
+    47,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Search library",
+   "box": [
+    262,
+    154,
+    210,
+    20
+   ]
+  }
+ ],
+ "route": "#/artifacts",
+ "requested": [
+  800,
+  600
+ ],
+ "actual": [
+  800,
+  620,
+  800,
+  620
+ ]
+}

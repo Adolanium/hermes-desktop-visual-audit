@@ -1,0 +1,210 @@
+[
+ {
+  "label": "Import agent\u2026",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "color(srgb 0.917647 0.917647 0.917647 / 0.18) 0px 0px 0px 1p",
+  "fv": true,
+  "box": [
+   1154,
+   29,
+   148,
+   36
+  ]
+ },
+ {
+  "label": "New agent",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "color(srgb 0.917647 0.917647 0.917647 / 0.18) 0px 0px 0px 1p",
+  "fv": true,
+  "box": [
+   1314,
+   29,
+   122,
+   36
+  ]
+ },
+ {
+  "label": "Hermes \u00b7 This device",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   308,
+   198,
+   544,
+   62
+  ]
+ },
+ {
+  "label": "Open in Settings",
+  "tag": "BUTTON",
+  "outline": "auto 1px rgb(153, 200, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   1295,
+   378,
+   109,
+   20
+  ]
+ },
+ {
+  "label": "Search",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0",
+  "fv": true,
+  "box": [
+   160,
+   58,
+   28,
+   28
+  ]
+ },
+ {
+  "label": "Chats",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   104,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Agents",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   138,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Connections",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   172,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Plugins & skills",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   206,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Library",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   240,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Routines",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   274,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Notifications",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   738,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Settings",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   12,
+   772,
+   176,
+   32
+  ]
+ },
+ {
+  "label": "Import agent\u2026",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "color(srgb 0.917647 0.917647 0.917647 / 0.18) 0px 0px 0px 1p",
+  "fv": true,
+  "box": [
+   1154,
+   29,
+   148,
+   36
+  ]
+ },
+ {
+  "label": "New agent",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "color(srgb 0.917647 0.917647 0.917647 / 0.18) 0px 0px 0px 1p",
+  "fv": true,
+  "box": [
+   1314,
+   29,
+   122,
+   36
+  ]
+ },
+ {
+  "label": "Hermes \u00b7 This device",
+  "tag": "BUTTON",
+  "outline": "solid 2px rgb(133, 133, 255)",
+  "boxShadow": "none",
+  "fv": true,
+  "box": [
+   308,
+   198,
+   544,
+   62
+  ]
+ }
+]

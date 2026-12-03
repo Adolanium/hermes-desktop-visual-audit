@@ -1,0 +1,59 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 2,
+  "clipped-no-ellipsis": 1
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Paused",
+   "box": [
+    1315,
+    218,
+    1,
+    1
+   ],
+   "scrollW": 46,
+   "clientW": 1
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Paused",
+   "box": [
+    1315,
+    218,
+    1,
+    1
+   ],
+   "scrollH": 20,
+   "clientH": 1
+  }
+ ],
+ "route": "#/cron",
+ "window": [
+  1526,
+  820
+ ]
+}

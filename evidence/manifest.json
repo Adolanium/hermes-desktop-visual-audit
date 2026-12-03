@@ -1,0 +1,677 @@
+{
+ "ISSUE-001": {
+  "original": [
+   {
+    "file": "ISSUE-001-original.png",
+    "source": "RSZ-minimum-window-home.png"
+   },
+   {
+    "file": "ISSUE-001-original-2.png",
+    "source": "MTX-Compact-800x600-home.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-001-annotated.png",
+   "ISSUE-001-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-001-closeup.png",
+    "source": "NATIVE-min-window-400x620.jpg",
+    "box": null
+   }
+  ]
+ },
+ "ISSUE-002": {
+  "original": [
+   {
+    "file": "ISSUE-002-original.png",
+    "source": "SCR-Chat-existing-top.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-002-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-002-closeup.png",
+    "source": "SCR-Chat-existing-top.png",
+    "box": [
+     570,
+     262,
+     920,
+     56
+    ]
+   }
+  ]
+ },
+ "ISSUE-003": {
+  "original": [
+   {
+    "file": "ISSUE-003-original.png",
+    "source": "PANE-right-sidebar-open.png"
+   },
+   {
+    "file": "ISSUE-003-original-2.png",
+    "source": "PANE-right-user-bubble-clicked.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-003-annotated.png",
+   "ISSUE-003-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-003-closeup.png",
+    "source": "PANE-right-user-bubble-clicked.png",
+    "box": [
+     570,
+     240,
+     540,
+     120
+    ]
+   }
+  ]
+ },
+ "ISSUE-004": {
+  "original": [
+   {
+    "file": "ISSUE-004-original.png",
+    "source": "ISS-agents-card-hover-right.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-004-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-004-closeup.png",
+    "source": "ISS-agents-card-hover-left.png",
+    "box": [
+     280,
+     170,
+     1160,
+     115
+    ]
+   }
+  ]
+ },
+ "ISSUE-005": {
+  "original": [
+   {
+    "file": "ISSUE-005-original.png",
+    "source": "SCR-Chat-toolcard-expanded.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-005-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-005-closeup.png",
+    "source": "SCR-Chat-toolcard-expanded.png",
+    "box": [
+     577,
+     140,
+     520,
+     110
+    ]
+   }
+  ]
+ },
+ "ISSUE-006": {
+  "original": [
+   {
+    "file": "ISSUE-006-original.png",
+    "source": "POP-composer-Model.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-006-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-006-closeup.png",
+    "source": "POP-composer-Model.png",
+    "box": [
+     1075,
+     370,
+     320,
+     170
+    ]
+   }
+  ]
+ },
+ "ISSUE-007": {
+  "original": [
+   {
+    "file": "ISSUE-007-original.png",
+    "source": "ISS-jump-pill-over-table-1024x700.png"
+   },
+   {
+    "file": "ISSUE-007-original-2.png",
+    "source": "PANE-right-sidebar-open.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-007-annotated.png",
+   "ISSUE-007-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-007-closeup.png",
+    "source": "ISS-jump-pill-over-table-1024x700.png",
+    "box": [
+     440,
+     440,
+     560,
+     90
+    ]
+   }
+  ]
+ },
+ "ISSUE-008": {
+  "original": [
+   {
+    "file": "ISSUE-008-original.png",
+    "source": "RSZ-900x800-home-no-chatlist.png"
+   },
+   {
+    "file": "ISSUE-008-original-2.png",
+    "source": "RSZ-900x800-after-click-Chats.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-008-annotated.png",
+   "ISSUE-008-annotated-2.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-009": {
+  "original": [
+   {
+    "file": "ISSUE-009-original.png",
+    "source": "MTX-Compact-800x600-connections.png"
+   },
+   {
+    "file": "ISSUE-009-original-2.png",
+    "source": "MTX-Compact-800x600-plugins.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-009-annotated.png",
+   "ISSUE-009-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-009-closeup.png",
+    "source": "MTX-Compact-800x600-connections.png",
+    "box": [
+     200,
+     250,
+     600,
+     320
+    ]
+   }
+  ]
+ },
+ "ISSUE-010": {
+  "original": [
+   {
+    "file": "ISSUE-010-original.png",
+    "source": "SEND-03-response-top.png"
+   },
+   {
+    "file": "ISSUE-010-original-2.png",
+    "source": "ISS-link-hover.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-010-annotated.png",
+   "ISSUE-010-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-010-closeup.png",
+    "source": "SEND-03-response-top.png",
+    "box": [
+     577,
+     280,
+     320,
+     70
+    ]
+   }
+  ]
+ },
+ "ISSUE-011": {
+  "original": [
+   {
+    "file": "ISSUE-011-original.png",
+    "source": "ISS-settings-sticky-header-1100x620.png"
+   },
+   {
+    "file": "ISSUE-011-original-2.png",
+    "source": "SCR-Settings-Appearance-Advanced-6.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-011-annotated.png",
+   "ISSUE-011-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-011-closeup.png",
+    "source": "SCR-Settings-Appearance-Advanced-6.png",
+    "box": [
+     440,
+     100,
+     860,
+     130
+    ]
+   }
+  ]
+ },
+ "ISSUE-012": {
+  "original": [
+   {
+    "file": "ISSUE-012-original.png",
+    "source": "SCR-Settings-Appearance-1526x820.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-012-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-012-closeup.png",
+    "source": "SCR-Settings-Appearance-1526x820.png",
+    "box": [
+     990,
+     280,
+     260,
+     340
+    ]
+   }
+  ]
+ },
+ "ISSUE-013": {
+  "original": [
+   {
+    "file": "ISSUE-013-original.png",
+    "source": "ISS-dialog-new-agent.png"
+   },
+   {
+    "file": "ISSUE-013-original-2.png",
+    "source": "ISS-dialog-add-mcp.png"
+   },
+   {
+    "file": "ISSUE-013-original-3.png",
+    "source": "ISS-dialog-new-routine.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-013-annotated.png",
+   "ISSUE-013-annotated-2.png",
+   "ISSUE-013-annotated-3.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-014": {
+  "original": [
+   {
+    "file": "ISSUE-014-original.png",
+    "source": "SCR-CommandPalette.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-014-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-015": {
+  "original": [
+   {
+    "file": "ISSUE-015-original.png",
+    "source": "SCR-CommandPalette.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-015-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-015-closeup.png",
+    "source": "SCR-CommandPalette.png",
+    "box": [
+     0,
+     90,
+     1040,
+     290
+    ]
+   }
+  ]
+ },
+ "ISSUE-016": {
+  "original": [
+   {
+    "file": "ISSUE-016-original.png",
+    "source": "SCR-Settings-Appearance-Advanced-6.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-016-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-016-closeup.png",
+    "source": "SCR-Settings-Appearance-Advanced-6.png",
+    "box": [
+     460,
+     240,
+     800,
+     180
+    ]
+   }
+  ]
+ },
+ "ISSUE-017": {
+  "original": [
+   {
+    "file": "ISSUE-017-original.png",
+    "source": "ISS-context-menu.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-017-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-017-closeup.png",
+    "source": "ISS-context-menu.png",
+    "box": [
+     350,
+     330,
+     270,
+     410
+    ]
+   }
+  ]
+ },
+ "ISSUE-018": {
+  "original": [
+   {
+    "file": "ISSUE-018-original.png",
+    "source": "LIGHT-plugins.png"
+   },
+   {
+    "file": "ISSUE-018-original-2.png",
+    "source": "LIGHT-account.png"
+   },
+   {
+    "file": "ISSUE-018-original-3.png",
+    "source": "SCR-Plugins_skills-1526x820.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-018-annotated.png",
+   "ISSUE-018-annotated-2.png",
+   "ISSUE-018-annotated-3.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-018-closeup.png",
+    "source": "LIGHT-plugins.png",
+    "box": [
+     780,
+     200,
+     660,
+     110
+    ]
+   }
+  ]
+ },
+ "ISSUE-019": {
+  "original": [
+   {
+    "file": "ISSUE-019-original.png",
+    "source": "KBD-tab-04.png"
+   },
+   {
+    "file": "ISSUE-019-original-2.png",
+    "source": "KBD-tab-01.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-019-annotated.png",
+   "ISSUE-019-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-019-closeup.png",
+    "source": "KBD-tab-04.png",
+    "box": [
+     1250,
+     360,
+     200,
+     56
+    ]
+   }
+  ]
+ },
+ "ISSUE-020": {
+  "original": [
+   {
+    "file": "ISSUE-020-original.jpg",
+    "source": "NATIVE-menu-View.jpg"
+   },
+   {
+    "file": "ISSUE-020-original-2.jpg",
+    "source": "NATIVE-menu-Help.jpg"
+   },
+   {
+    "file": "ISSUE-020-original-3.jpg",
+    "source": "NATIVE-menu-Hermes.jpg"
+   }
+  ],
+  "annotated": [
+   "ISSUE-020-annotated.png",
+   "ISSUE-020-annotated-2.png",
+   "ISSUE-020-annotated-3.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-021": {
+  "original": [
+   {
+    "file": "ISSUE-021-original.png",
+    "source": "BASE-01-full-window-1526x820.png"
+   },
+   {
+    "file": "ISSUE-021-original-2.png",
+    "source": "SCR-Connections-1526x820.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-021-annotated.png",
+   "ISSUE-021-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-021-closeup.png",
+    "source": "BASE-01-full-window-1526x820.png",
+    "box": [
+     215,
+     160,
+     320,
+     200
+    ]
+   }
+  ]
+ },
+ "ISSUE-022": {
+  "original": [
+   {
+    "file": "ISSUE-022-original.png",
+    "source": "SCR-Library-1526x820.png"
+   },
+   {
+    "file": "ISSUE-022-original-2.png",
+    "source": "SCR-Routines-1526x820.png"
+   },
+   {
+    "file": "ISSUE-022-original-3.png",
+    "source": "SCR-Agents-1526x820.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-022-annotated.png",
+   "ISSUE-022-annotated-2.png",
+   "ISSUE-022-annotated-3.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-023": {
+  "original": [
+   {
+    "file": "ISSUE-023-original.png",
+    "source": "ISS-quick-entry-field.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-023-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-023-closeup.png",
+    "source": "ISS-quick-entry-field.png",
+    "box": [
+     460,
+     470,
+     800,
+     90
+    ]
+   }
+  ]
+ },
+ "ISSUE-024": {
+  "original": [
+   {
+    "file": "ISSUE-024-original.png",
+    "source": "SCR-Settings-Appearance-Advanced-6.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-024-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-025": {
+  "original": [
+   {
+    "file": "ISSUE-025-original.png",
+    "source": "SEND-03-response-top.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-025-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-026": {
+  "original": [
+   {
+    "file": "ISSUE-026-original.png",
+    "source": "POP-composer-Voice.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-026-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-026-closeup.png",
+    "source": "POP-composer-Voice.png",
+    "box": [
+     230,
+     430,
+     420,
+     320
+    ]
+   }
+  ]
+ },
+ "ISSUE-027": {
+  "original": [
+   {
+    "file": "ISSUE-027-original.png",
+    "source": "SEND-04-second-response-top.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-027-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-027-closeup.png",
+    "source": "SEND-04-second-response-top.png",
+    "box": [
+     577,
+     330,
+     906,
+     50
+    ]
+   }
+  ]
+ },
+ "ISSUE-028": {
+  "original": [
+   {
+    "file": "ISSUE-028-original.png",
+    "source": "FS-fullscreen-connections.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-028-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-029": {
+  "original": [
+   {
+    "file": "ISSUE-029-original.png",
+    "source": "SCR-Settings-Appearance-1526x820.png"
+   },
+   {
+    "file": "ISSUE-029-original-2.png",
+    "source": "SCR-Settings-Appearance-Advanced-2.png"
+   },
+   {
+    "file": "ISSUE-029-original-3.png",
+    "source": "SCR-Settings-Appearance-Advanced-3.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-029-annotated.png",
+   "ISSUE-029-annotated-2.png",
+   "ISSUE-029-annotated-3.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-030": {
+  "original": [
+   {
+    "file": "ISSUE-030-original.png",
+    "source": "CMP-04-multiline-30.png"
+   },
+   {
+    "file": "ISSUE-030-original-2.png",
+    "source": "RSZ-composer30lines-800x600.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-030-annotated.png",
+   "ISSUE-030-annotated-2.png"
+  ],
+  "closeup": []
+ }
+}

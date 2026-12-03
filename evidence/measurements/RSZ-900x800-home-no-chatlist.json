@@ -1,0 +1,32 @@
+{
+ "doc": {
+  "vw": 900,
+  "vh": 800,
+  "docScrollW": 900,
+  "docScrollH": 800,
+  "bodyScrollW": 900
+ },
+ "counts": {
+  "clipped-vertical": 1
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  }
+ ],
+ "route": "#/",
+ "window": [
+  900,
+  800
+ ]
+}

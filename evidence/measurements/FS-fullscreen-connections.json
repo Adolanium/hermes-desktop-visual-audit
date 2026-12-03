@@ -1,0 +1,205 @@
+{
+ "doc": {
+  "vw": 1920,
+  "vh": 1080,
+  "docScrollW": 1920,
+  "docScrollH": 1080,
+  "bodyScrollW": 1920
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 1,
+  "small-target": 11,
+  "h-scroll": 1
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "",
+   "box": [
+    609,
+    480,
+    1848,
+    14
+   ],
+   "over": 537
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    609,
+    480,
+    1848,
+    14
+   ],
+   "over": 537
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    1906,
+    480,
+    27,
+    14
+   ],
+   "over": 13
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    597,
+    -349,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "https://example.com/",
+   "box": [
+    784,
+    -238,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    597,
+    290,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 22",
+   "box": [
+    1633,
+    480,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 10",
+   "box": [
+    1635,
+    818,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 12",
+   "box": [
+    1636,
+    1080,
+    61,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 16",
+   "box": [
+    1635,
+    1340,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 9",
+   "box": [
+    1640,
+    1600,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 24",
+   "box": [
+    1633,
+    1860,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 4",
+   "box": [
+    1640,
+    2198,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 6",
+   "box": [
+    1640,
+    2458,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "",
+   "box": [
+    609,
+    478,
+    896,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 896
+  }
+ ],
+ "route": "#/connections",
+ "window": [
+  1920,
+  1080
+ ]
+}

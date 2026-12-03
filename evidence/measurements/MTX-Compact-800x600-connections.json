@@ -1,0 +1,375 @@
+{
+ "doc": {
+  "vw": 800,
+  "vh": 620,
+  "docScrollW": 800,
+  "docScrollH": 620,
+  "bodyScrollW": 800
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "truncated-ellipsis": 9,
+  "clipped-no-ellipsis": 4,
+  "small-target": 15
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Confluence",
+   "box": [
+    577,
+    584,
+    70,
+    18
+   ],
+   "scrollW": 79,
+   "clientW": 70
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "PandaDoc",
+   "box": [
+    577,
+    664,
+    70,
+    18
+   ],
+   "scrollW": 73,
+   "clientW": 70
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Official Figma remote MCP \u2014 design context, Code C",
+   "box": [
+    329,
+    947,
+    70,
+    32
+   ],
+   "scrollW": 159,
+   "clientW": 70
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Comfy Cloud",
+   "box": [
+    577,
+    1008,
+    70,
+    18
+   ],
+   "scrollW": 91,
+   "clientW": 70
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Adobe Marketing Agent",
+   "box": [
+    329,
+    1455,
+    70,
+    18
+   ],
+   "scrollW": 163,
+   "clientW": 70
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Amplitude",
+   "box": [
+    577,
+    1719,
+    70,
+    18
+   ],
+   "scrollW": 72,
+   "clientW": 70
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Amplitude",
+   "box": [
+    329,
+    1799,
+    70,
+    18
+   ],
+   "scrollW": 72,
+   "clientW": 70
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Amplitude analytics: charts, dashboards, experimen",
+   "box": [
+    329,
+    1819,
+    70,
+    32
+   ],
+   "scrollW": 74,
+   "clientW": 70
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Cloudflare",
+   "box": [
+    329,
+    1983,
+    70,
+    18
+   ],
+   "scrollW": 72,
+   "clientW": 70
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Manage projects and deployments, and read logs",
+   "box": [
+    577,
+    2002,
+    70,
+    32
+   ],
+   "scrollW": 77,
+   "clientW": 70
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Manage projects, services, and deployments",
+   "box": [
+    329,
+    2162,
+    70,
+    32
+   ],
+   "scrollW": 74,
+   "clientW": 70
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Aws Knowledge",
+   "box": [
+    329,
+    2590,
+    96,
+    18
+   ],
+   "scrollW": 107,
+   "clientW": 96
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Microsoft Learn",
+   "box": [
+    577,
+    2670,
+    96,
+    18
+   ],
+   "scrollW": 108,
+   "clientW": 96
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    51,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    126,
+    153,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    158,
+    127,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    237,
+    195,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    254,
+    227,
+    102,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Apps, 0",
+   "box": [
+    233,
+    133,
+    48,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Messaging",
+   "box": [
+    305,
+    133,
+    72,
+    21
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 22",
+   "box": [
+    697,
+    521,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 10",
+   "box": [
+    699,
+    865,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 12",
+   "box": [
+    700,
+    1129,
+    61,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 16",
+   "box": [
+    699,
+    1392,
+    62,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 9",
+   "box": [
+    704,
+    1656,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 24",
+   "box": [
+    697,
+    1920,
+    64,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 4",
+   "box": [
+    704,
+    2264,
+    57,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "See all 6",
+   "box": [
+    704,
+    2527,
+    57,
+    18
+   ]
+  }
+ ],
+ "route": "#/connections",
+ "requested": [
+  800,
+  600
+ ],
+ "actual": [
+  800,
+  620,
+  800,
+  620
+ ]
+}

@@ -1,0 +1,3 @@
+Link check: 785 relative links checked in all .md files and index.html; 0 broken.
+[]
+Headless render check (dashcheck.py): 30/30 thumbnails loaded, every issue detail opened with all images loaded, 5/5 videos playable, filters OK, no console errors, no horizontal scroll at 1440px or 390px.

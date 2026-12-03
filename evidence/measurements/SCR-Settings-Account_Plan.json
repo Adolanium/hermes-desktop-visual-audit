@@ -1,0 +1,84 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "small-target": 2,
+  "low-contrast": 2
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input[data-slot=input]",
+   "label": "Custom credit amount",
+   "box": [
+    1132,
+    564,
+    25,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Buy",
+   "ratio": 3.31,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1178,
+    554,
+    58,
+    36
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Manage",
+   "ratio": 3.31,
+   "fontSize": 14,
+   "color": "rgb(234, 234, 234)",
+   "box": [
+    1149,
+    631,
+    87,
+    36
+   ]
+  }
+ ],
+ "route": "#/settings?tab=billing",
+ "window": [
+  1526,
+  820
+ ]
+}

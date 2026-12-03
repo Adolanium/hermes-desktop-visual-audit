@@ -1,0 +1,306 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 1,
+  "truncated-ellipsis": 2,
+  "small-target": 13,
+  "h-scroll": 1,
+  "low-contrast": 1,
+  "tiny-text": 3
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    574,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    574,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "-n1",
+   "box": [
+    1510,
+    574,
+    27,
+    14
+   ],
+   "over": 11
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Qwen3.6 35B-A3B fits this machine \u00b7 21.9 GB downlo",
+   "box": [
+    1093,
+    388,
+    291,
+    17
+   ],
+   "scrollW": 304,
+   "clientW": 291
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "DeepSeek V4.1 Flash 1017",
+   "box": [
+    1094,
+    502,
+    67,
+    20
+   ],
+   "scrollW": 163,
+   "clientW": 67
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Reply with a H2 heading",
+   "box": [
+    252,
+    325,
+    210,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    365,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -255,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "link",
+   "box": [
+    764,
+    -144,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    384,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "UI rendering test. Do not use any tools. Reply wit",
+   "box": [
+    1465,
+    425,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Second rendering test, no tools. Reply with: a mar",
+   "box": [
+    1465,
+    432,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Search models",
+   "box": [
+    1072,
+    427,
+    356,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Add to favorites",
+   "box": [
+    1070,
+    504,
+    16,
+    16
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "find /srv/www -type f \\( -name",
+   "box": [
+    589,
+    572,
+    882,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 882
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "\u2212 80 %",
+   "ratio": 4.35,
+   "fontSize": 10,
+   "color": "color(srgb 0 0.94902 0.47451 / 0.6)",
+   "box": [
+    1289,
+    504,
+    35,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "$0.03/$0.12",
+   "fontSize": 10,
+   "box": [
+    1179,
+    505,
+    57,
+    14
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "\u00b7$0.0006",
+   "fontSize": 10,
+   "box": [
+    1242,
+    505,
+    41,
+    14
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "\u221280%",
+   "fontSize": 10,
+   "box": [
+    1289,
+    504,
+    35,
+    16
+   ]
+  }
+ ],
+ "route": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+ "window": [
+  1526,
+  820
+ ]
+}
