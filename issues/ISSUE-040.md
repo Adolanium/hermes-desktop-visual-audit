@@ -1,38 +1,37 @@
-# ISSUE-040: Onboarding re-run: copy contradicts itself, a sentence has no control, Escape does nothing, and the dialog jumps between steps
+# ISSUE-040: Onboarding re-run dialog ignores Escape, jumps 20px between steps, and has a sentence about metrics with no control
 
 | Field | Value |
 |---|---|
 | Severity | **P3** |
-| Category | Content |
+| Category | Interaction |
 | Platform scope | SHARED |
 | Affected screen | Settings › Advanced › Desktop & startup › "Run onboarding again" |
 | Application version | 0.23.6+1219 (desktop bundle CFBundleShortVersion 0.0.0, Electron 44.10.2 / Chromium 152.0.7977.169) |
 | Window dimensions | 1526×820 |
 | Theme / appearance | Dark · "Mono" theme, Blue accent (default) |
-| Frequency | Always |
+| Frequency | Always (recorded on video, plus 2 earlier runs) |
 
 ## Description
 
-Settings describes the action as "Open a new setup chat that walks through the first-run steps", but the dialog says "Setup never creates a conversation." Step 1 contains the line "Sharing usage metrics is optional." with no toggle or link next to it. Escape does not close the dialog, so Skip setup / Finish setup are the only exits. Moving from step 1 to step 2 changes the dialog height and moves its top edge by 20px.
+"Run again" opens a two-step "Set up your agent" dialog. Escape does nothing: the dialog stays open and only Skip setup / Finish setup close it. Moving from step 1 to step 2 (and back) changes the dialog height and moves its top edge by 20px, so the title jumps. Step 1 contains "Sharing usage metrics is optional." with no toggle or link next to it.
 
 ## Expected behavior
 
-One accurate description; every sentence about an option has its control; Escape behaves like "Skip setup" or is explained; the dialog keeps a stable top edge.
+Escape behaves like "Skip setup" (or the dialog explains why it cannot be dismissed); the dialog keeps a stable top edge across steps; every sentence about an option has its control.
 
 ## Actual behavior
 
-Contradictory copy; orphan sentence; Escape ignored (focus is correctly trapped: Tab cycles Light → Dark → System → Skip setup → Continue); dialog top 261px → 241px.
+Escape ignored (focus is correctly trapped: Tab cycles Light → Dark → System → Skip setup → Continue). Dialog top 261px (step 1) → 241px (step 2) → 261px (Back). Orphan metrics sentence.
 
 ## Why this is a problem
 
-Users cannot tell what the action does, and the metrics sentence suggests a missing choice.
+Users expect Escape to close dialogs; the jumping title looks unpolished; the metrics sentence suggests a missing choice.
 
 ## Reproduction steps
 
 1. Settings › Advanced › Desktop & startup › Run onboarding again › Run again.
-2. Read the dialog subtitle and step 1.
-3. Press Escape.
-4. Press Continue and watch the dialog edge.
+2. Press Escape.
+3. Press Continue, then Back, and watch the dialog title.
 
 ## Measurements
 
@@ -40,11 +39,11 @@ Dialog y: 261 (step 1) → 241 (step 2). Escape: dialog count stays 1.
 
 ## Technical observations
 
-Finishing writes onboarding.step: model to config.yaml and hermes-onboarding-skipped-v1=1 to ui-preferences, even when "Finish setup" (not Skip) is pressed.
+Finishing writes onboarding.step: model to config.yaml and hermes-onboarding-skipped-v1=1 to ui-preferences, even when "Finish setup" (not Skip) is pressed. The Settings row and the dialog use the same description ("…Setup never creates a conversation."), so the copy itself is consistent.
 
 ## Suggested correction
 
-Align the settings description with the dialog, add or remove the metrics control, support Escape, and anchor the dialog to the top.
+Support Escape, anchor the dialog to a fixed top position, and add or remove the metrics control.
 
 ## Evidence
 
@@ -52,9 +51,10 @@ Align the settings description with the dialog, add or remove the metrics contro
 - Annotated: [ISSUE-040-annotated.png](../evidence/screenshots/annotated/ISSUE-040-annotated.png)
 - Original: [ISSUE-040-original-2.png](../evidence/screenshots/original/ISSUE-040-original-2.png) (copy of `S2-onboarding-step2.png`)
 - Annotated: [ISSUE-040-annotated-2.png](../evidence/screenshots/annotated/ISSUE-040-annotated-2.png)
-- Original: [ISSUE-040-original-3.png](../evidence/screenshots/original/ISSUE-040-original-3.png) (copy of `S2-onboarding-rerun-row.png`)
+- Original: [ISSUE-040-original-3.png](../evidence/screenshots/original/ISSUE-040-original-3.png) (copy of `S2-onboarding-after-escape.png`)
 - Annotated: [ISSUE-040-annotated-3.png](../evidence/screenshots/annotated/ISSUE-040-annotated-3.png)
-- Measurements: [S2-onboarding-rerun-row.json](../evidence/measurements/S2-onboarding-rerun-row.json)
+- Video: [VID-ISSUE-040-onboarding-escape-ignored-dialog-jumps.mp4](../evidence/videos/VID-ISSUE-040-onboarding-escape-ignored-dialog-jumps.mp4)
+- Measurements: [S2-onboarding-after-escape.json](../evidence/measurements/S2-onboarding-after-escape.json)
 - Measurements: [S2-onboarding-step2.json](../evidence/measurements/S2-onboarding-step2.json)
 - Measurements: [S2-onboarding-t3s.json](../evidence/measurements/S2-onboarding-t3s.json)
 

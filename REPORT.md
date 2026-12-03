@@ -7,13 +7,13 @@
 
 ## Executive summary
 
-I found **48 confirmed issues**: 0 P0, 2 P1, 12 P2, 34 P3. There are also 14 unverified observations. Everything is backed by real screenshots of the running app (287 captures), 78 annotated images, 30 close-ups, 5 videos and 246 measurement files.
+I found **47 confirmed issues**: 0 P0, 2 P1, 11 P2, 34 P3. There are also 15 unverified observations. Everything is backed by real screenshots of the running app (287 captures), 75 annotated images, 29 close-ups, 11 videos and 246 measurement files.
 
 The most serious problems are about responsiveness and trust in content. Below 640px wide the app removes every navigation control, even though the window can shrink to 400px. Below 1024px the chat list disappears behind a hidden affordance. The markdown renderer also changes assistant text: a lone `*` becomes an unclosed italic and the character is dropped, which corrupts cron expressions.
 
 The conversation view has several interaction defects. Clicking a truncated message enters edit mode, the jump pill covers content, tool labels are truncated at a fixed tiny width, and the model picker hides the model name.
 
-The second pass (ISSUE-031 to ISSUE-048) found a composer that looks disabled for ~5 s after every chat opens (P2). It also found inconsistent attachment handling, four different empty-state designs, developer-facing text in the Voice menu and the update changelog, onboarding copy that contradicts Settings, and a theme grid that reorders when you pick a theme.
+The second pass (ISSUE-032 to ISSUE-048) found inconsistent attachment handling, four different empty-state designs, developer-facing text in the Voice menu and the update changelog, onboarding copy that contradicts Settings, and a theme grid that reorders when you pick a theme. ISSUE-031 (composer dimmed for ~5 s) was withdrawn after video re-tests could not reproduce a lasting dim (see OBS-15). New videos cover ISSUE-040, ISSUE-044 and ISSUE-047.
 
 The rest is mostly consistency polish: three segmented-control styles, three dialog and button scales, inconsistent page headers, focus rings, menu sizes and naming. It also includes accessibility gaps (links indistinguishable from text, contrast failures in light mode, 10px text, sub-24px targets) and macOS menu-bar conventions.
 
@@ -25,7 +25,7 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 |---|---|
 | P0 | 0 |
 | P1 | 2 |
-| P2 | 12 |
+| P2 | 11 |
 | P3 | 34 |
 
 ### By category
@@ -38,7 +38,7 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 | Accessibility | 6 |
 | Typography | 5 |
 | Overflow | 4 |
-| Content | 4 |
+| Content | 3 |
 | Alignment | 2 |
 | Spacing | 2 |
 | Truncation | 2 |
@@ -49,7 +49,7 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 
 | Key | Count |
 |---|---|
-| SHARED | 44 |
+| SHARED | 43 |
 | MACOS | 4 |
 | WINDOWS | 0 |
 | LINUX | 0 |
@@ -60,8 +60,8 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 - Screens inspected: **26** ([inventory](inventory/screen-inventory.md))
 - Interaction states: **72** ([coverage](inventory/interaction-coverage.md))
 - Viewport configurations: **16** + a 54-frame width sweep ([matrix](inventory/viewport-matrix.md))
-- Original screenshots: **287** captures (+78 renamed per-issue copies `ISSUE-XXX-original*`)
-- Annotated screenshots: **78**; close-ups: **30**; videos: **5**; measurement files: **246**
+- Original screenshots: **287** captures (+75 renamed per-issue copies `ISSUE-XXX-original*`)
+- Annotated screenshots: **75**; close-ups: **29**; videos: **11**; measurement files: **246**
 
 ## Five most serious findings
 
@@ -105,7 +105,6 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 | [ISSUE-028](issues/ISSUE-028.md) | P3 | Spacing | MACOS | In full screen the nav keeps its 56px top inset reserved for the (hidden) traffic lights |
 | [ISSUE-029](issues/ISSUE-029.md) | P3 | Visual Consistency | SHARED | Spacing and Light/Dark are duplicated between the basic and Advanced sections, with different options |
 | [ISSUE-030](issues/ISSUE-030.md) | P3 | Responsive | SHARED | Shrinking the window with a long draft leaves the caret out of view (composer shows lines 12–22 while the caret is on line 30) |
-| [ISSUE-031](issues/ISSUE-031.md) | P2 | Interaction | SHARED | Composer looks disabled for about 5 seconds after a chat opens, although it already accepts input |
 | [ISSUE-032](issues/ISSUE-032.md) | P3 | Accessibility | SHARED | Slack and Matrix brand tiles are nearly invisible on the dark list background |
 | [ISSUE-033](issues/ISSUE-033.md) | P3 | Accessibility | SHARED | Icon-only external-link buttons next to setup fields have no accessible name, and the tooltip "Open docs" does not match where they go |
 | [ISSUE-034](issues/ISSUE-034.md) | P3 | Typography | SHARED | Skill documentation headings collapse to body size: H2/H3 are 14px, the same as paragraphs, while H1 is 40px |
@@ -114,7 +113,7 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 | [ISSUE-037](issues/ISSUE-037.md) | P3 | Visual Consistency | SHARED | Four different "no results" designs, and the Connections search field shows no focus ring |
 | [ISSUE-038](issues/ISSUE-038.md) | P3 | Responsive | MACOS | Quarter tiling cannot fit on a 1080p display: the 620px minimum height makes the window overlap the next quarter |
 | [ISSUE-039](issues/ISSUE-039.md) | P3 | Interaction | SHARED | Expanded tool output is an 80px box showing 4 of 38 lines, with raw "1|" line prefixes and no sign that it scrolls |
-| [ISSUE-040](issues/ISSUE-040.md) | P3 | Content | SHARED | Onboarding re-run: copy contradicts itself, a sentence has no control, Escape does nothing, and the dialog jumps between steps |
+| [ISSUE-040](issues/ISSUE-040.md) | P3 | Interaction | SHARED | Onboarding re-run dialog ignores Escape, jumps 20px between steps, and has a sentence about metrics with no control |
 | [ISSUE-041](issues/ISSUE-041.md) | P3 | Content | SHARED | Voice menu exposes developer configuration text and puts the disabled-reason line in its own clickable menu item |
 | [ISSUE-042](issues/ISSUE-042.md) | P3 | Content | SHARED | "What's new" lists raw commit messages (chore/refactor/perf prefixes, internal plan IDs), and the update toast floats above the modal backdrop |
 | [ISSUE-043](issues/ISSUE-043.md) | P3 | Alignment | SHARED | "Uninstall Hermes" card is narrower and offset from the other cards, and the update toast covers it |

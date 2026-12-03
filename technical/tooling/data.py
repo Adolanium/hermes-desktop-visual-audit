@@ -89,7 +89,7 @@ SCREENS+=[
 ('Update check + What\'s new dialog','#/settings?tab=about&page=updates','S2-whats-new.png','Closed with ×; Update now NOT clicked'),
 ]
 STATES+=[
-('Composer','Dimmed right after opening a chat','S2-composer-dimmed-after-open.png'),('Composer','Typing while dimmed','S2-composer-typing-while-dimmed.png'),
+('Composer','Single dimmed frame 0.5s after opening (OBS-15)','S2-composer-dimmed-after-open.png'),('Composer','Opening a chat, 15 fps recording','VID-OBS-15-composer-open-from-home.mp4'),
 ('Composer','Attachments dropped (image chip + text paths)','S2-attach-dropped.png'),('Composer','Attachment chip hover','S2-attach-chip-hover.png'),
 ('Composer','Voice menu','S2-voice-after-click.png'),('Composer','Live voice conversation (ended immediately)','S2-voice-conversation-start.png'),
 ('Conversation','Tool card running (shell)','S2-send-approval-t3s.png'),('Conversation','Tool card collapsed / hover','S2-toolcard-hover.png'),

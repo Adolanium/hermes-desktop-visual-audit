@@ -17,4 +17,8 @@ Every change below was approved by the user ("Toggle and restore display setting
 
 Not restored, by design: `~/.hermes/auth.json` changed at 13:15:53, after the app had quit, only in the Nous token refresh/expiry fields. The background gateway refreshed the login token routinely, and rolling it back would break sign-in. `secure-token-storage.json` and `honcho.json` are unchanged (SHA-1 compared, contents never read). Cache and state files (`channel_directory.json`, `gateway_state.json`, `provider_models_cache.json`) are rewritten by the app itself.
 
+## Video recording pass (approved separately)
+
+Hermes was relaunched with the debug port again to record ISSUE-040, ISSUE-044, ISSUE-047 and the OBS-15 re-tests. Frames are real CDP screenshots (~11–28 fps), each passed through the privacy guard before encoding, with an independent OCR check on every 4th frame (308 frames, 0 hits). Changes during recording were undone the same way as above: theme set back to Mono in the clip itself; onboarding's `onboarding.step` line and `hermes-onboarding-skipped-v1` key removed after quitting; the test draft cleared. One more read-only prompt ("Reply with just the word OK") was sent in the test chat for the ISSUE-047 clip. Hermes was then relaunched normally.
+
 Credential files were never copied into the audit folder. Three were briefly copied to a private scratch backup and securely deleted at once; only their hashes were kept.

@@ -1,0 +1,11 @@
+Dashboard render check (dashcheck.py, isolated headless Chrome, file:// index.html), run 2026-12-03 after the video pass.
+
+1440px: 47/47 issue thumbnails loaded; every issue detail opened with all images and videos loaded (0 problems);
+        11/11 videos load metadata (readyState 4); filters OK (P1 = 2 of 47, "markdown" = 4, MACOS = 4); no console errors;
+        no horizontal scroll (scrollWidth 1440 = viewport).
+390px:  see results below.
+        thumbs [47, []]
+        hscroll [390, 390]
+        detail problems []
+        videos [['VID-ISSUE-001-resize-sweep-nav-disappears.mp4#t=0.4', 4, 13.5, 1100], ['VID-ISSUE-003-click-truncated-bubble-enters-edit.mp4#t=0.4', 4, 6, 1100], ['VID-ISSUE-007-streaming-resize-jump-pill-overlap.mp4#t
+        console []

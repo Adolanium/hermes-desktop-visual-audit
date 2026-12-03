@@ -54,8 +54,8 @@
 | 48 | Window | macOS full screen | [FS-fullscreen-connections.png](../evidence/screenshots/original/FS-fullscreen-connections.png) |
 | 49 | Window | Minimum window 400×620 | [RSZ-minimum-window-home.png](../evidence/screenshots/original/RSZ-minimum-window-home.png) |
 | 50 | Native | Menu bar menus (Hermes, View, Help + File/Edit/Window listed) | [NATIVE-menu-View.jpg](../evidence/screenshots/original/NATIVE-menu-View.jpg) |
-| 51 | Composer | Dimmed right after opening a chat | [S2-composer-dimmed-after-open.png](../evidence/screenshots/original/S2-composer-dimmed-after-open.png) |
-| 52 | Composer | Typing while dimmed | [S2-composer-typing-while-dimmed.png](../evidence/screenshots/original/S2-composer-typing-while-dimmed.png) |
+| 51 | Composer | Single dimmed frame 0.5s after opening (OBS-15) | [S2-composer-dimmed-after-open.png](../evidence/screenshots/original/S2-composer-dimmed-after-open.png) |
+| 52 | Composer | Opening a chat, 15 fps recording | [VID-OBS-15-composer-open-from-home.mp4](../evidence/videos/VID-OBS-15-composer-open-from-home.mp4) |
 | 53 | Composer | Attachments dropped (image chip + text paths) | [S2-attach-dropped.png](../evidence/screenshots/original/S2-attach-dropped.png) |
 | 54 | Composer | Attachment chip hover | [S2-attach-chip-hover.png](../evidence/screenshots/original/S2-attach-chip-hover.png) |
 | 55 | Composer | Voice menu | [S2-voice-after-click.png](../evidence/screenshots/original/S2-voice-after-click.png) |

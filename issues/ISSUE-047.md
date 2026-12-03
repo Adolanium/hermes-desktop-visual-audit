@@ -9,7 +9,7 @@
 | Application version | 0.23.6+1219 (desktop bundle CFBundleShortVersion 0.0.0, Electron 44.10.2 / Chromium 152.0.7977.169) |
 | Window dimensions | 1526×820 |
 | Theme / appearance | Dark · "Mono" theme, Blue accent (default) |
-| Frequency | 1/1 from a restored mid position; follows correctly when already at the bottom |
+| Frequency | 2/2 from a restored mid position (second run recorded on video: pill goes 5 → 7 messages, reply lands off-screen); follows correctly when already at the bottom |
 
 ## Description
 
@@ -48,6 +48,7 @@ Force scroll-to-bottom on local send.
 
 - Original: [ISSUE-047-original.png](../evidence/screenshots/original/ISSUE-047-original.png) (copy of `S2-send-readfile-t8s.png`)
 - Annotated: [ISSUE-047-annotated.png](../evidence/screenshots/annotated/ISSUE-047-annotated.png)
+- Video: [VID-ISSUE-047-send-while-scrolled-up-stays-put.mp4](../evidence/videos/VID-ISSUE-047-send-while-scrolled-up-stays-put.mp4)
 - Measurements: [S2-send-readfile-t8s.json](../evidence/measurements/S2-send-readfile-t8s.json)
 
 ![annotated](../evidence/screenshots/annotated/ISSUE-047-annotated.png)

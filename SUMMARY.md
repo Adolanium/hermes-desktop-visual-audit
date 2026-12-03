@@ -2,9 +2,9 @@
 
 **Version 0.23.6+1219** · macOS 27.2.1 · 1920×1080 @1× · audited 2026-12-03 against the real running app (CDP + native automation).
 
-**48 confirmed issues**: P0 0 · P1 2 · P2 12 · P3 34  ·  SHARED 44 · MACOS 4
+**47 confirmed issues**: P0 0 · P1 2 · P2 11 · P3 34  ·  SHARED 43 · MACOS 4
 
-Coverage: 26 screens · 72 interaction states · 16 viewport configurations + width sweep · 287 original screenshots · 78 annotated · 30 close-ups · 5 videos.
+Coverage: 26 screens · 72 interaction states · 16 viewport configurations + width sweep · 287 original screenshots · 75 annotated · 29 close-ups · 11 videos.
 
 ## Top five
 

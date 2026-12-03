@@ -51,6 +51,7 @@ Keep a fixed order (or pin "current" as a separate label, not by sorting).
 - Annotated: [ISSUE-044-annotated.png](../evidence/screenshots/annotated/ISSUE-044-annotated.png)
 - Original: [ISSUE-044-original-2.png](../evidence/screenshots/original/ISSUE-044-original-2.png) (copy of `S2-theme-classic-hermes-settings.png`)
 - Annotated: [ISSUE-044-annotated-2.png](../evidence/screenshots/annotated/ISSUE-044-annotated-2.png)
+- Video: [VID-ISSUE-044-theme-grid-reorders-on-select.mp4](../evidence/videos/VID-ISSUE-044-theme-grid-reorders-on-select.mp4)
 - Measurements: [S2-classic-settings-theme.json](../evidence/measurements/S2-classic-settings-theme.json)
 - Measurements: [S2-theme-classic-hermes-settings.json](../evidence/measurements/S2-theme-classic-hermes-settings.json)
 

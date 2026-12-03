@@ -674,39 +674,6 @@
   ],
   "closeup": []
  },
- "ISSUE-031": {
-  "original": [
-   {
-    "file": "ISSUE-031-original.png",
-    "source": "S2-composer-dimmed-after-open.png"
-   },
-   {
-    "file": "ISSUE-031-original-2.png",
-    "source": "S2-composer-after-8s.png"
-   },
-   {
-    "file": "ISSUE-031-original-3.png",
-    "source": "S2-composer-typing-while-dimmed.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-031-annotated.png",
-   "ISSUE-031-annotated-2.png",
-   "ISSUE-031-annotated-3.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-031-closeup.png",
-    "source": "S2-composer-dimmed-after-open.png",
-    "box": [
-     550,
-     630,
-     960,
-     160
-    ]
-   }
-  ]
- },
  "ISSUE-032": {
   "original": [
    {
@@ -896,7 +863,7 @@
    },
    {
     "file": "ISSUE-040-original-3.png",
-    "source": "S2-onboarding-rerun-row.png"
+    "source": "S2-onboarding-after-escape.png"
    }
   ],
   "annotated": [

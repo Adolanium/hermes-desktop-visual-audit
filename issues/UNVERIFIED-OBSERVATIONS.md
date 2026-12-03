@@ -14,9 +14,9 @@ Evidence: [BASE-01-full-window-1526x820.png](../evidence/screenshots/original/BA
 
 Evidence: [BASE-03-global-nav.png](../evidence/screenshots/original/BASE-03-global-nav.png)
 
-## OBS-03: Composer appeared dimmed in one capture (resolved → ISSUE-031)
+## OBS-03: Composer appeared dimmed in one capture (see OBS-15)
 
-One capture (SEND-04) showed the composer greyed. Session 2 reproduced it 2/2: the composer dims for ~5s every time a chat is opened while already accepting input. Filed as ISSUE-031.
+One capture (SEND-04) showed the composer greyed. Session 2 caught it again, but video re-tests could not show a lasting dim. See OBS-15.
 
 Evidence: [SEND-04-second-response-top.png](../evidence/screenshots/original/SEND-04-second-response-top.png), [SEND-05-after-complete.png](../evidence/screenshots/original/SEND-05-after-complete.png)
 
@@ -67,6 +67,12 @@ Evidence: [S2-new-window.png](../evidence/screenshots/original/S2-new-window.png
 Advanced and Simple modes both show "Hermes · 3 chats" with two visible rows (see OBS-01). Unchanged.
 
 Evidence: [S2-advanced-chat.png](../evidence/screenshots/original/S2-advanced-chat.png)
+
+## OBS-15: Composer dim after opening a chat: withdrawn as ISSUE-031 after a video re-test
+
+Session 2 filed ISSUE-031 (P2), saying the composer looked disabled for ~5 s after a chat opens. The evidence was one dimmed capture 0.5 s after opening and one normal capture at ~5.4 s. "~5 s" was only the gap between those two samples, and the "typing while dimmed" capture was actually at full brightness. Three 15 fps recordings after a fresh launch (open from home, open then type, switch chats) show the composer at full brightness ~0.2 s after it appears, with no multi-second dim. A brief dim may still happen in some state (it was caught twice in session 2), but its duration is unproven, so it is no longer filed as an issue.
+
+Evidence: [S2-composer-dimmed-after-open.png](../evidence/screenshots/original/S2-composer-dimmed-after-open.png), [S2-composer-after-8s.png](../evidence/screenshots/original/S2-composer-after-8s.png), [VID-OBS-15-composer-open-from-home.mp4](../evidence/videos/VID-OBS-15-composer-open-from-home.mp4), [VID-OBS-15-composer-open-then-type.mp4](../evidence/videos/VID-OBS-15-composer-open-then-type.mp4), [VID-OBS-15-composer-switch-chats.mp4](../evidence/videos/VID-OBS-15-composer-switch-chats.mp4)
 
 ## OBS-07: Two settings buttons measured at 2.13:1 contrast
 
