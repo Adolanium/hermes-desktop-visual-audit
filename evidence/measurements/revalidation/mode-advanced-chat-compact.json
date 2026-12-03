@@ -1,0 +1,258 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    800,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    800,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      800,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          201,
+          55,
+          592,
+          506
+        ],
+        "height": 506,
+        "scrollHeight": 3057
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block min-w-0 truncate font-medium tracking-wide uppercase group-data-[closeable]/tab:text",
+        "desc": "",
+        "rect": [
+          225,
+          20.5,
+          144,
+          21
+        ],
+        "contentWidth": 159,
+        "client": 144,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 800
+  },
+  "trace": {
+    "tab": {
+      "box": [
+        209,
+        15,
+        176,
+        32
+      ],
+      "name": "Reply with a H2 heading",
+      "title": "Reply with a H2 heading",
+      "nodes": [
+        {
+          "text": "Reply with a H2 heading",
+          "box": [
+            225,
+            20.5,
+            144,
+            21
+          ],
+          "ink": [
+            225,
+            21.5,
+            159.2,
+            19
+          ],
+          "client": 144,
+          "scroll": 159,
+          "overflow": "hidden",
+          "textOverflow": "clip",
+          "mask": "none"
+        }
+      ]
+    },
+    "controls": [
+      [
+        "Edit message",
+        [
+          377,
+          2159,
+          380,
+          79.2
+        ]
+      ],
+      [
+        "Restore checkpoint",
+        [
+          349,
+          2210.2,
+          24,
+          24
+        ]
+      ],
+      [
+        "Thought",
+        [
+          237,
+          2268.2,
+          65.5,
+          16.8
+        ]
+      ],
+      [
+        "Ran rm /private/tmp/hermes-aud",
+        [
+          254,
+          2300,
+          349.9,
+          16
+        ]
+      ],
+      [
+        "Dismiss",
+        [
+          714,
+          2298,
+          20,
+          20
+        ]
+      ],
+      [
+        "Branch in new chat",
+        [
+          619,
+          2391.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Copy",
+        [
+          655,
+          2391.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Read aloud",
+        [
+          691,
+          2391.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Refresh",
+        [
+          727,
+          2391.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Edit message",
+        [
+          418.8,
+          2433.8,
+          338.2,
+          34.4
+        ]
+      ],
+      [
+        "Restore checkpoint",
+        [
+          390.8,
+          2440.2,
+          24,
+          24
+        ]
+      ],
+      [
+        "Branch in new chat",
+        [
+          619,
+          2520.6,
+          30,
+          30
+        ]
+      ],
+      [
+        "Copy",
+        [
+          655,
+          2520.6,
+          30,
+          30
+        ]
+      ],
+      [
+        "Read aloud",
+        [
+          691,
+          2520.6,
+          30,
+          30
+        ]
+      ],
+      [
+        "Refresh",
+        [
+          727,
+          2520.6,
+          30,
+          30
+        ]
+      ],
+      [
+        "adolan",
+        [
+          509.8,
+          588,
+          71.2,
+          20
+        ]
+      ],
+      [
+        "Smart",
+        [
+          699,
+          588,
+          66,
+          20
+        ]
+      ],
+      [
+        "Collapse status bar",
+        [
+          774,
+          588,
+          20,
+          20
+        ]
+      ]
+    ]
+  }
+}

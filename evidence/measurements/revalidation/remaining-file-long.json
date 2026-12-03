@@ -1,0 +1,132 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block truncate text-[0.62rem] leading-3.5 text-muted-foreground/65",
+        "desc": "",
+        "rect": [
+          777,
+          356,
+          168,
+          16.8
+        ],
+        "contentWidth": 883,
+        "client": 168,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "textarea",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          729,
+          506.8,
+          1,
+          1
+        ],
+        "contentWidth": 2418,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "draft": "/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/short-note.txt /Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/long-note-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-end.txt ",
+    "editor": [
+      730,
+      395.8203125,
+      600,
+      111.953125
+    ],
+    "lineTops": [
+      397,
+      419,
+      442,
+      464,
+      486
+    ],
+    "chipRect": null,
+    "buttons": [
+      [
+        "Preview audit-swatch_0723b6.png",
+        [
+          730,
+          332.2265625,
+          224,
+          47.59375
+        ]
+      ],
+      [
+        "Remove audit-swatch_0723b6.png",
+        [
+          944,
+          328.2265625,
+          14,
+          14
+        ]
+      ]
+    ],
+    "events": [
+      [
+        "drop",
+        true,
+        [
+          "audit-swatch.png"
+        ]
+      ],
+      [
+        "drop",
+        true,
+        [
+          "short-note.txt"
+        ]
+      ],
+      [
+        "drop",
+        true,
+        [
+          "long-note-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-end.txt"
+        ]
+      ]
+    ]
+  },
+  "copies": [
+    {
+      "file": "audit-swatch_0723b6.png",
+      "sha256": "e0b102a973d5f0c34e7a1d52e4261ae5a34541d0c31110a177b1e2ee1041f9d9"
+    },
+    {
+      "file": "audit-swatch_c6db7a.png",
+      "sha256": "e0b102a973d5f0c34e7a1d52e4261ae5a34541d0c31110a177b1e2ee1041f9d9"
+    }
+  ]
+}

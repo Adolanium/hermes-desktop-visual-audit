@@ -1,0 +1,88 @@
+{
+  "hash": "#/local-c1f88015a39f2ee43c7d974902d3722c1533202bfefae4c2194f093db94ff0a5",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          51,
+          978,
+          744
+        ],
+        "height": 744,
+        "scrollHeight": 2183
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "scrollTop": 415,
+    "scrollHeight": 2183,
+    "clientHeight": 744,
+    "viewport": [
+      541,
+      51,
+      978,
+      744
+    ],
+    "editorTop": 685,
+    "jump": {
+      "text": "2 messages",
+      "hidden": "false",
+      "bounds": [
+        972.7890625,
+        591,
+        114.421875,
+        32
+      ]
+    },
+    "nodes": [
+      {
+        "text": "AUDIT-SCROLL-SEND",
+        "bounds": [
+          1326.53125,
+          1484.921875,
+          146.46875,
+          19
+        ],
+        "overlapsVisibleTranscript": false
+      },
+      {
+        "text": "AUDIT-SCROLL-REPLY acknowledged.",
+        "bounds": [
+          577,
+          1548.3125,
+          906,
+          22.390625
+        ],
+        "overlapsVisibleTranscript": false
+      }
+    ]
+  }
+}

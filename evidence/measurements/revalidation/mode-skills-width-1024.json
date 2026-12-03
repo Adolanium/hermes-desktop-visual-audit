@@ -1,0 +1,97 @@
+{
+  "hash": "#/capabilities?tab=skills",
+  "outer": [
+    1024,
+    700,
+    0,
+    30
+  ],
+  "inner": [
+    1024,
+    700,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1024,
+      700
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          816,
+          652
+        ],
+        "height": 652,
+        "scrollHeight": 4102
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          233,
+          25,
+          736,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "apple-notes",
+        "rect": [
+          575.3,
+          221.6,
+          381.7,
+          28
+        ],
+        "font": "18px"
+      },
+      {
+        "title": "Apple Notes",
+        "rect": [
+          575.3,
+          568.6,
+          389.7,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Prerequisites",
+        "rect": [
+          575.3,
+          686.1,
+          389.7,
+          19.6
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1024
+  },
+  "sample": {
+    "placeholder": "Try “autonomous-ai-agents”",
+    "ink": 185.0392303466797,
+    "available": 126,
+    "rect": [
+      762,
+      146.59375,
+      126,
+      20
+    ],
+    "overflow": "clip"
+  }
+}

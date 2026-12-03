@@ -1,0 +1,65 @@
+{
+  "hash": "#/settings?tab=sessions&page=archived",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          191,
+          1318,
+          622
+        ],
+        "height": 622,
+        "scrollHeight": 1612
+      }
+    ],
+    "headings": [
+      {
+        "title": "Chats & History",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Archive",
+        "rect": [
+          476,
+          239.8,
+          51.3,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  }
+}

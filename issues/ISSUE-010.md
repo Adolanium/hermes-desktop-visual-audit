@@ -1,5 +1,13 @@
 # ISSUE-010: Links in assistant messages look exactly like body text until hovered
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The visible link and its parent both used rgb(234,234,234). The resting link had no underline.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-010-annotated.png) · [link-appearance](../evidence/screenshots/original/R3-link-appearance.png) · [link-appearance measurements](../evidence/measurements/revalidation/link-appearance.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

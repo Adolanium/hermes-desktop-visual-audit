@@ -1,0 +1,122 @@
+{
+  "hash": "#/command-center?section=system",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto [scrollbar-gutter:stable]",
+        "rect": [
+          33,
+          323.5,
+          756.5,
+          295.5
+        ],
+        "height": 296,
+        "scrollHeight": 5855
+      }
+    ],
+    "headings": [
+      {
+        "title": "System",
+        "rect": [
+          32,
+          96,
+          336,
+          48
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "flex h-7 cursor-pointer items-center gap-1.5 px-1 text-[length:var(--conversation-caption-",
+        "rect": [
+          492.2,
+          286,
+          58.9,
+          28
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "flex h-7 cursor-pointer items-center gap-1.5 px-1 text-[length:var(--conversation-caption-",
+        "rect": [
+          563.1,
+          286,
+          39.3,
+          28
+        ]
+      },
+      {
+        "typ": "input",
+        "desc": "Search log lines...",
+        "cls": "h-7 min-w-0 max-w-full flex-1 bg-transparent text-xs text-foreground [field-sizing:content",
+        "rect": [
+          636.5,
+          285.5,
+          152,
+          28
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Top of log",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          707.5,
+          329.5,
+          24,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Bottom of log",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          733.5,
+          329.5,
+          24,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Copy",
+        "cls": "inline-flex items-center py-0.5 text-[0.75rem] text-muted-foreground hover:bg-accent hover",
+        "rect": [
+          759.5,
+          329.5,
+          20,
+          20
+        ]
+      }
+    ],
+    "clipped": [],
+    "documentWidth": 400
+  }
+}

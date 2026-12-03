@@ -1,0 +1,87 @@
+{
+  "hash": "#/cron",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          7,
+          978,
+          788
+        ],
+        "height": 788,
+        "scrollHeight": 2962
+      },
+      {
+        "typ": "pre",
+        "cls": "max-h-20 max-w-full overflow-auto bg-transparent px-2 py-1.5 text-(--ui-text-secondary) fo",
+        "rect": [
+          584,
+          338.6,
+          892,
+          80
+        ],
+        "height": 80,
+        "scrollHeight": 704
+      }
+    ],
+    "headings": [
+      {
+        "title": "Daily AI & Tech Brief\nPAUSED",
+        "rect": [
+          284,
+          51,
+          938.8,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Instruction",
+        "rect": [
+          317,
+          152,
+          70.5,
+          19.6
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Run history",
+        "rect": [
+          284,
+          434.1,
+          1152,
+          19.6
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  }
+}

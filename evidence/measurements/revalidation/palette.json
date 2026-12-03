@@ -1,0 +1,71 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "overflow-y-auto overflow-x-hidden pointer-events-none dt-portal-scrollbar max-h-[min(20rem",
+        "rect": [
+          492,
+          57,
+          542,
+          320
+        ],
+        "height": 320,
+        "scrollHeight": 2205
+      }
+    ],
+    "headings": [
+      {
+        "title": "Command palette",
+        "rect": [
+          491,
+          12,
+          1,
+          1
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "h2",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          491,
+          12,
+          1,
+          1
+        ],
+        "contentWidth": 111,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

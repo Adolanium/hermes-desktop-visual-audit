@@ -1,0 +1,269 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          55,
+          978,
+          706
+        ],
+        "height": 706,
+        "scrollHeight": 2962
+      }
+    ],
+    "headings": [
+      {
+        "title": "Rendering Check",
+        "rect": [
+          577,
+          213.4,
+          906,
+          20.9
+        ],
+        "font": "16.1px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block min-w-0 truncate font-medium tracking-wide uppercase group-data-[closeable]/tab:text",
+        "desc": "",
+        "rect": [
+          565,
+          20.5,
+          144,
+          21
+        ],
+        "contentWidth": 159,
+        "client": 144,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "trace": {
+    "tab": {
+      "box": [
+        549,
+        15,
+        176,
+        32
+      ],
+      "name": "Reply with a H2 heading",
+      "title": "Reply with a H2 heading",
+      "nodes": [
+        {
+          "text": "Reply with a H2 heading",
+          "box": [
+            565,
+            20.5,
+            144,
+            21
+          ],
+          "ink": [
+            565,
+            21.5,
+            159.2,
+            19
+          ],
+          "client": 144,
+          "scroll": 159,
+          "overflow": "hidden",
+          "textOverflow": "clip",
+          "mask": "none"
+        }
+      ]
+    },
+    "controls": [
+      [
+        "Edit message",
+        [
+          939.4,
+          2382,
+          543.6,
+          79.2
+        ]
+      ],
+      [
+        "Restore checkpoint",
+        [
+          911.4,
+          2433.2,
+          24,
+          24
+        ]
+      ],
+      [
+        "Thought",
+        [
+          577,
+          2491.2,
+          65.5,
+          16.8
+        ]
+      ],
+      [
+        "Ran rm /private/tmp/hermes-aud",
+        [
+          594,
+          2523,
+          349.9,
+          16
+        ]
+      ],
+      [
+        "Dismiss",
+        [
+          1440,
+          2521,
+          20,
+          20
+        ]
+      ],
+      [
+        "Branch in new chat",
+        [
+          1345,
+          2592.4,
+          30,
+          30
+        ]
+      ],
+      [
+        "Copy",
+        [
+          1381,
+          2592.4,
+          30,
+          30
+        ]
+      ],
+      [
+        "Read aloud",
+        [
+          1417,
+          2592.4,
+          30,
+          30
+        ]
+      ],
+      [
+        "Refresh",
+        [
+          1453,
+          2592.4,
+          30,
+          30
+        ]
+      ],
+      [
+        "Edit message",
+        [
+          1144.8,
+          2634.4,
+          338.2,
+          34.4
+        ]
+      ],
+      [
+        "Restore checkpoint",
+        [
+          1116.8,
+          2640.8,
+          24,
+          24
+        ]
+      ],
+      [
+        "Branch in new chat",
+        [
+          1345,
+          2721.1,
+          30,
+          30
+        ]
+      ],
+      [
+        "Copy",
+        [
+          1381,
+          2721.1,
+          30,
+          30
+        ]
+      ],
+      [
+        "Read aloud",
+        [
+          1417,
+          2721.1,
+          30,
+          30
+        ]
+      ],
+      [
+        "Refresh",
+        [
+          1453,
+          2721.1,
+          30,
+          30
+        ]
+      ],
+      [
+        "adolan",
+        [
+          1235.8,
+          788,
+          71.2,
+          20
+        ]
+      ],
+      [
+        "Smart",
+        [
+          1425,
+          788,
+          66,
+          20
+        ]
+      ],
+      [
+        "Collapse status bar",
+        [
+          1500,
+          788,
+          20,
+          20
+        ]
+      ]
+    ]
+  }
+}

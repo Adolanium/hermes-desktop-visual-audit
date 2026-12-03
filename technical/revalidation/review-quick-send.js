@@ -1,0 +1,2 @@
+if(!await ev("document.visibilityState==='visible'&&!document.querySelector('input').disabled"))throw Error('Quick entry unavailable');
+await hit('input',null);await call('Input.insertText',{text:'Garden note from Quick Entry'});await cap('review-quick-draft',{target:await ev("document.querySelector('select').selectedOptions[0].text")});await key('Enter');await sleep(400);return await ev('document.visibilityState');

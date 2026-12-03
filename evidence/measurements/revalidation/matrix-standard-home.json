@@ -1,0 +1,35 @@
+{
+  "hash": "#/",
+  "outer": [
+    1280,
+    800,
+    0,
+    30
+  ],
+  "inner": [
+    1280,
+    800,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1280,
+      800
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1280
+  },
+  "requested": [
+    1280,
+    800
+  ]
+}

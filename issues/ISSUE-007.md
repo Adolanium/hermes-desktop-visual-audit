@@ -1,5 +1,13 @@
 # ISSUE-007: The floating "N messages" / "Scroll to bottom" pill overlaps transcript content (table cells, code blocks)
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The jump button covered the bottom rows of the table at 1024 × 700. This pass used a completed transcript.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-007-annotated.png) · [jump-pill-table](../evidence/screenshots/original/R3-jump-pill-table.png) · [jump-pill-table measurements](../evidence/measurements/revalidation/jump-pill-table.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

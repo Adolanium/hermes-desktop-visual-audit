@@ -1,5 +1,13 @@
 # ISSUE-022: Page headers are inconsistent: Library has no subtitle and lower tabs, Settings title starts 90px lower, and primary CTAs differ in style
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Library lacks the description shown on Plugins. Settings and ordinary route headings still start at different vertical offsets.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-022-annotated.png) · [library](../evidence/screenshots/original/R3-library.png) · [library measurements](../evidence/measurements/revalidation/library.json) · [plugins](../evidence/screenshots/original/R3-plugins.png) · [plugins measurements](../evidence/measurements/revalidation/plugins.json) · [appearance](../evidence/screenshots/original/R3-appearance.png) · [appearance measurements](../evidence/measurements/revalidation/appearance.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

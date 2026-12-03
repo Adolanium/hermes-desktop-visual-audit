@@ -1,5 +1,7 @@
 # CDP observations & methodology
 
+**Build 0.23.6+1294** · [Later-build CDP and native inspection](revalidation/environment.md). The observations below cover build 0.23.6+1219.
+
 ## Availability
 
 - At the start, Hermes was running **without** a debugging port. With the user's approval, the same installed bundle was quit and relaunched with `--remote-debugging-port=9222 --remote-debugging-address=127.0.0.1`. No files were modified.

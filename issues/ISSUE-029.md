@@ -1,5 +1,13 @@
 # ISSUE-029: Spacing and Light/Dark are duplicated between the basic and Advanced sections, with different options
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Light/Dark and spacing labels occur in both the basic and expanded Appearance controls.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-029-annotated.png) · [appearance](../evidence/screenshots/original/R3-appearance.png) · [appearance measurements](../evidence/measurements/revalidation/appearance.json) · [advanced-appearance-controls](../evidence/screenshots/original/R3-advanced-appearance-controls.png) · [advanced-appearance-controls measurements](../evidence/measurements/revalidation/advanced-appearance-controls.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

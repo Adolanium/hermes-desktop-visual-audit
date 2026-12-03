@@ -1,5 +1,7 @@
 # Screen inventory
 
+**Build 0.23.6+1294** · [Open the current record](current-screens.md). The original inventory below covers build 0.23.6+1219.
+
 26 distinct screens/pages were opened and inspected in the running app. Overlays, popovers and dialogs are listed in interaction-coverage.md.
 
 | # | Screen | Route | Representative evidence | Coverage |

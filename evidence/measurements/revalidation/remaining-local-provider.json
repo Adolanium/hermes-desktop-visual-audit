@@ -1,0 +1,27 @@
+{
+  "binding": "127.0.0.1",
+  "testModel": "mock-model",
+  "requests": [
+    {
+      "path": "/v1/chat/completions",
+      "model": "mock-model",
+      "stream": true,
+      "longFixture": true,
+      "time": 1796323257.76309
+    },
+    {
+      "path": "/v1/chat/completions",
+      "model": "mock-model",
+      "stream": true,
+      "longFixture": false,
+      "time": 1796323281.4659042
+    },
+    {
+      "path": "/v1/chat/completions",
+      "model": "mock-model",
+      "stream": true,
+      "longFixture": false,
+      "time": 1796323283.39656
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "File" : [
+    "New Window",
+    "Open Folder…",
+    "",
+    "Close"
+  ],
+  "Help" : [
+    "",
+    "Check for Updates…"
+  ],
+  "Hermes" : [
+    "About Hermes",
+    "Check for Updates…",
+    "",
+    "Services",
+    "",
+    "Hide Hermes",
+    "Hide Others",
+    "Show All",
+    "",
+    "Quit Hermes",
+    "Quit and Keep Windows"
+  ],
+  "View" : [
+    "Reload",
+    "Force Reload",
+    "Toggle Developer Tools",
+    "",
+    "Actual Size",
+    "Zoom In",
+    "Zoom Out",
+    "",
+    "Toggle Full Screen"
+  ],
+  "Window" : [
+    "Minimize",
+    "Minimize All",
+    "Zoom",
+    "Zoom All",
+    "Fill",
+    "Center",
+    "",
+    "Move & Resize",
+    "Full Screen Tile",
+    "",
+    "Move to Roman’s iPad Pro",
+    "",
+    "Bring All to Front",
+    "Arrange in Front",
+    "Remove Window from Set",
+    "",
+    "Hermes"
+  ]
+}

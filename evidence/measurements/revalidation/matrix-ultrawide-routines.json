@@ -1,0 +1,72 @@
+{
+  "hash": "#/cron",
+  "outer": [
+    1920,
+    960,
+    0,
+    30
+  ],
+  "inner": [
+    1920,
+    960,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1920,
+      960
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Routines",
+        "rect": [
+          417,
+          25,
+          1132.9,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Paused",
+        "rect": [
+          421,
+          147.8,
+          51,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1576.1,
+          218.3,
+          1,
+          1
+        ],
+        "contentWidth": 46,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1920
+  },
+  "requested": [
+    1920,
+    1080
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "hash": "#/command-center",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Chats",
+        "rect": [
+          32,
+          96,
+          336,
+          48
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 400
+  }
+}

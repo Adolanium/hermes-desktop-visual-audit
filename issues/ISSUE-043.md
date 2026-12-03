@@ -1,5 +1,13 @@
 # ISSUE-043: "Uninstall Hermes" card is narrower and offset from the other cards, and the update toast covers it
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · About & Updates showed an 824 px Advanced row, 760 px Version section and 672 px uninstall card. The Update ready toast covered 69 × 48 px of the card, including 52 × 35 px of the Uninstall Everything button.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-043-annotated.png) · [remaining-update-uninstall](../evidence/screenshots/original/R3-remaining-update-uninstall.png) · [remaining-update-uninstall measurements](../evidence/measurements/revalidation/remaining-update-uninstall.json) · [remaining-update-card-toast](../evidence/screenshots/original/R3-remaining-update-card-toast.png) · [remaining-update-card-toast measurements](../evidence/measurements/revalidation/remaining-update-card-toast.json) · [Current recording](../evidence/videos/ISSUE-042-043-update-recheck.mp4) · [Card widths and overlap](../evidence/measurements/revalidation/remaining-update-uninstall.json) · [Six-issue follow-up](../inventory/remaining-issue-validation.md) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

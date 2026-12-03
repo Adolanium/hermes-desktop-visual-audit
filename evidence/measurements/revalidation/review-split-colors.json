@@ -1,0 +1,563 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          163.3,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 163,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "pane": [
+      1186.4,
+      55,
+      332.6,
+      758
+    ],
+    "tree": [
+      {
+        "text": ".nvmrc",
+        "box": [
+          1190.4,
+          145.5,
+          324.6,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "true",
+        "path": ".nvmrc",
+        "controls": [
+          [
+            "Stage",
+            [
+              1475,
+              149.5,
+              16,
+              16
+            ]
+          ],
+          [
+            "Revert",
+            [
+              1493,
+              149.5,
+              16,
+              16
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "activate.fish\n−111",
+        "box": [
+          1190.4,
+          169.5,
+          324.6,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "activate.fish",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "review-samples",
+        "box": [
+          1190.4,
+          193.5,
+          324.6,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "review-samples",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "SOUL.md\n+5\n−1",
+        "box": [
+          1190.4,
+          217.5,
+          324.6,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "SOUL.md",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "",
+        "box": [
+          1481.2,
+          750.2,
+          29.8,
+          24
+        ],
+        "role": null,
+        "tabIndex": 0,
+        "sel": null,
+        "path": "",
+        "controls": []
+      }
+    ],
+    "diff": [
+      1186.4,
+      334.2,
+      332.6,
+      370.5
+    ],
+    "file": ".nvmrc\n+1\n−1",
+    "reviewPanel": {
+      "bounds": [
+        1190.4,
+        367.2,
+        324.6,
+        333.5
+      ],
+      "scrolls": [
+        [
+          [
+            1190.4,
+            367.2,
+            324.6,
+            333.5
+          ],
+          325,
+          325,
+          333,
+          333
+        ]
+      ],
+      "lines": [
+        {
+          "text": "26",
+          "kind": "del",
+          "rect": [
+            1190.4,
+            367.2,
+            324.6,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0.905882 0.368627 0.470588 / 0.12)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "30",
+          "kind": "add",
+          "rect": [
+            1190.4,
+            387.2,
+            324.6,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "context",
+          "rect": [
+            1190.4,
+            407.2,
+            324.6,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        }
+      ],
+      "text": "26\n30\n "
+    },
+    "previewPanel": {
+      "bounds": [
+        834.4,
+        83,
+        352,
+        730
+      ],
+      "scrolls": [
+        [
+          [
+            834.4,
+            83,
+            352,
+            730
+          ],
+          352,
+          352,
+          730,
+          730
+        ]
+      ],
+      "lines": [
+        {
+          "text": "# Garden turn",
+          "kind": "add",
+          "rect": [
+            870.4,
+            83,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "add",
+          "rect": [
+            870.4,
+            103,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "Water the seedlings.",
+          "kind": "add",
+          "rect": [
+            870.4,
+            123,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "context",
+          "rect": [
+            870.4,
+            143,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        }
+      ],
+      "text": "1\n2\n3\n4\n# Garden turn\n \nWater the seedlings.\n "
+    },
+    "footer": [
+      [
+        "TEXTAREA",
+        "Message (⌘↵ to commit)",
+        [
+          1194.4,
+          712.7,
+          316.6,
+          26
+        ]
+      ],
+      [
+        "BUTTON",
+        "Commit",
+        [
+          1194.4,
+          750.2,
+          286.8,
+          24
+        ]
+      ]
+    ],
+    "controls": [
+      [
+        "View as list",
+        false,
+        [
+          1375,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Stage all",
+        false,
+        [
+          1401,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Revert all",
+        false,
+        [
+          1427,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Refresh tree",
+        false,
+        [
+          1453,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Close",
+        false,
+        [
+          1479,
+          79,
+          20,
+          20
+        ]
+      ],
+      [
+        "Uncommitted",
+        false,
+        [
+          1196.4,
+          113,
+          122.5,
+          20.5
+        ]
+      ],
+      [
+        "Branch",
+        false,
+        [
+          1320.9,
+          113,
+          88.8,
+          20.5
+        ]
+      ],
+      [
+        "Last turn",
+        false,
+        [
+          1411.7,
+          113,
+          97.3,
+          20.5
+        ]
+      ],
+      [
+        "Stage",
+        false,
+        [
+          1475,
+          149.5,
+          16,
+          16
+        ]
+      ],
+      [
+        "Revert",
+        false,
+        [
+          1493,
+          149.5,
+          16,
+          16
+        ]
+      ],
+      [
+        "Stage",
+        false,
+        [
+          1465,
+          341.2,
+          20,
+          20
+        ]
+      ],
+      [
+        "Close",
+        false,
+        [
+          1489,
+          341.2,
+          20,
+          20
+        ]
+      ],
+      [
+        "Generate commit message",
+        false,
+        [
+          1478,
+          713.7,
+          32,
+          24
+        ]
+      ],
+      [
+        "Commit",
+        true,
+        [
+          1194.4,
+          750.2,
+          286.8,
+          24
+        ]
+      ],
+      [
+        "More actions",
+        true,
+        [
+          1481.2,
+          750.2,
+          29.8,
+          24
+        ]
+      ],
+      [
+        "Ask the agent to open PR",
+        false,
+        [
+          1194.4,
+          780.2,
+          316.6,
+          24.8
+        ]
+      ],
+      [
+        "Create PR",
+        true,
+        [
+          1483,
+          778.6,
+          28,
+          28
+        ]
+      ]
+    ],
+    "focus": [
+      "BODY",
+      "Hermes Agent\nChats\nAgents\nConnections\n"
+    ]
+  }
+}

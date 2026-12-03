@@ -1,0 +1,113 @@
+{
+  "hash": "#/profiles",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "grid min-h-0 grid-cols-[minmax(0,1fr)] gap-[var(--dialog-body-gap,0.75rem)] overflow-y-aut",
+        "rect": [
+          540,
+          62.5,
+          446,
+          695
+        ],
+        "height": 695,
+        "scrollHeight": 888
+      },
+      {
+        "typ": "div",
+        "cls": "portal-orb-grid",
+        "rect": [
+          579,
+          361.7,
+          360,
+          184
+        ],
+        "height": 182,
+        "scrollHeight": 1394
+      }
+    ],
+    "headings": [
+      {
+        "title": "Agents",
+        "rect": [
+          284,
+          25,
+          853.8,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Your agents",
+        "rect": [
+          288,
+          147.8,
+          80.8,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "All agents",
+        "rect": [
+          288,
+          312.8,
+          67.1,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "New agent",
+        "rect": [
+          564,
+          86.5,
+          390,
+          33
+        ],
+        "font": "30px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          963.5,
+          84,
+          1,
+          1
+        ],
+        "contentWidth": 32,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

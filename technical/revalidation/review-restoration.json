@@ -1,0 +1,10 @@
+{
+  "hashesMatch": true,
+  "sessionsAndMessagesMatch": true,
+  "composerImagesMatch": true,
+  "normalLaunchMatches": true,
+  "windowMatches": true,
+  "debugListenerClosed": true,
+  "providerListenerClosed": true,
+  "disposableDataRemoved": true
+}

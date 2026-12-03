@@ -1,0 +1,230 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          163.3,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 163,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "pane": [
+      1186.4,
+      55,
+      332.6,
+      758
+    ],
+    "tree": [],
+    "diff": null,
+    "reviewPanel": null,
+    "previewPanel": {
+      "bounds": [
+        834.4,
+        83,
+        352,
+        730
+      ],
+      "scrolls": [
+        [
+          [
+            834.4,
+            83,
+            352,
+            730
+          ],
+          352,
+          352,
+          730,
+          730
+        ]
+      ],
+      "lines": [
+        {
+          "text": "# Garden turn",
+          "kind": "add",
+          "rect": [
+            870.4,
+            83,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "add",
+          "rect": [
+            870.4,
+            103,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "Water the seedlings.",
+          "kind": "add",
+          "rect": [
+            870.4,
+            123,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "context",
+          "rect": [
+            870.4,
+            143,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        }
+      ],
+      "text": "1\n2\n3\n4\n# Garden turn\n \nWater the seedlings.\n "
+    },
+    "footer": [],
+    "controls": [
+      [
+        "View as list",
+        true,
+        [
+          1375,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Stage all",
+        true,
+        [
+          1401,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Revert all",
+        true,
+        [
+          1427,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Refresh tree",
+        false,
+        [
+          1453,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Close",
+        false,
+        [
+          1479,
+          79,
+          20,
+          20
+        ]
+      ],
+      [
+        "Uncommitted",
+        false,
+        [
+          1196.4,
+          113,
+          122.5,
+          20.5
+        ]
+      ],
+      [
+        "Branch",
+        false,
+        [
+          1320.9,
+          113,
+          88.8,
+          20.5
+        ]
+      ],
+      [
+        "Last turn",
+        false,
+        [
+          1411.7,
+          113,
+          97.3,
+          20.5
+        ]
+      ]
+    ],
+    "focus": [
+      "BUTTON",
+      "Branch"
+    ]
+  }
+}

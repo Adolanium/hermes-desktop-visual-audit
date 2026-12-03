@@ -1,0 +1,52 @@
+{
+  "hash": "#/settings?tab=about&page=updates",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "About & Updates",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Version",
+        "rect": [
+          476,
+          239.8,
+          50.9,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  }
+}

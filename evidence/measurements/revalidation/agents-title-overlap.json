@@ -1,0 +1,101 @@
+{
+  "hash": "#/profiles",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Agents",
+        "rect": [
+          16,
+          61,
+          368,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Your agents",
+        "rect": [
+          20,
+          252.6,
+          80.8,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "All agents",
+        "rect": [
+          20,
+          401.6,
+          67.1,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "agent-directory-card-meta",
+        "desc": "",
+        "rect": [
+          32,
+          479.6,
+          210.9,
+          16
+        ],
+        "contentWidth": 263,
+        "client": 211,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 400
+  },
+  "collision": {
+    "title": {
+      "x": 16,
+      "y": 53,
+      "width": 73.125,
+      "height": 60,
+      "top": 53,
+      "right": 89.125,
+      "bottom": 113,
+      "left": 16
+    },
+    "toggle": {
+      "x": 8,
+      "y": 53,
+      "width": 30,
+      "height": 30,
+      "top": 53,
+      "right": 38,
+      "bottom": 83,
+      "left": 8
+    },
+    "hit": "Show sidebar"
+  }
+}

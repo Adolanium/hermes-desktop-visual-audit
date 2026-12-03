@@ -1,0 +1,83 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          0,
+          34,
+          400,
+          548
+        ],
+        "height": 548,
+        "scrollHeight": 3066
+      },
+      {
+        "typ": "pre",
+        "cls": "max-h-20 max-w-full overflow-auto bg-transparent px-2 py-1.5 text-(--ui-text-secondary) fo",
+        "rect": [
+          43,
+          -32,
+          318,
+          80
+        ],
+        "height": 80,
+        "scrollHeight": 849
+      }
+    ],
+    "headings": [],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "inline-flex h-full items-center gap-1 rounded-none px-1.5 text-[0.6875rem] transition-colo",
+        "rect": [
+          325.6,
+          600,
+          125.3,
+          20
+        ]
+      }
+    ],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block min-w-0 max-w-full overflow-hidden whitespace-nowrap text-[length:var(--conversation",
+        "desc": "",
+        "rect": [
+          56,
+          258.6,
+          262,
+          19.8
+        ],
+        "contentWidth": 308,
+        "client": 262,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 400
+  }
+}

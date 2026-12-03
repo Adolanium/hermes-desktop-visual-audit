@@ -1,0 +1,604 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          51,
+          598,
+          744
+        ],
+        "height": 744,
+        "scrollHeight": 1737
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          205.7,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 206,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "p",
+        "cls": "",
+        "desc": "",
+        "rect": [
+          200,
+          6,
+          1,
+          19.6
+        ],
+        "contentWidth": 422,
+        "client": 1,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "pane": [
+      1139,
+      55,
+      380,
+      758
+    ],
+    "tree": [
+      {
+        "text": "model_tools.py\n+111\n−1",
+        "box": [
+          1143,
+          145.5,
+          372,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "model_tools.py",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "run_agent.py",
+        "box": [
+          1143,
+          169.5,
+          372,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "true",
+        "path": "run_agent.py",
+        "controls": [
+          [
+            "Stage",
+            [
+              1475,
+              173.5,
+              16,
+              16
+            ]
+          ],
+          [
+            "Revert",
+            [
+              1493,
+              173.5,
+              16,
+              16
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "terminal_tool.py\n+244",
+        "box": [
+          1143,
+          193.5,
+          372,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "terminal_tool.py",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      }
+    ],
+    "diff": [
+      1139,
+      363.2,
+      380,
+      428.4
+    ],
+    "file": "run_agent.py\n+2\n−2",
+    "reviewPanel": {
+      "bounds": [
+        1143,
+        396.2,
+        372,
+        391.4
+      ],
+      "scrolls": [
+        [
+          [
+            1143,
+            396.2,
+            372,
+            391.4
+          ],
+          645,
+          372,
+          383,
+          383
+        ]
+      ],
+      "lines": [
+        {
+          "text": "        if api_key:",
+          "kind": "context",
+          "rect": [
+            1143,
+            396.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "            client_kwargs[\"api_key\"] = api_key",
+          "kind": "context",
+          "rect": [
+            1143,
+            416.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "        else:",
+          "kind": "context",
+          "rect": [
+            1143,
+            436.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "            client_kwargs[\"api_key\"] = os.getenv(\"OPENAI_API_KEY\", \"dummy-key\")",
+          "kind": "del",
+          "rect": [
+            1143,
+            456.2,
+            551,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0.905882 0.368627 0.470588 / 0.12)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "            client_kwargs[\"api_key\"] = os.getenv(\"ANTHROPIC_API_KEY\", \"dummy-key\")",
+          "kind": "add",
+          "rect": [
+            1143,
+            476.2,
+            571.1,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "        ",
+          "kind": "context",
+          "rect": [
+            1143,
+            496.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "        try:",
+          "kind": "context",
+          "rect": [
+            1143,
+            516.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "            self.client = OpenAI(**client_kwargs)",
+          "kind": "context",
+          "rect": [
+            1143,
+            536.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "context",
+          "rect": [
+            1143,
+            556.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "    # Example conversation",
+          "kind": "context",
+          "rect": [
+            1143,
+            576.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "    user_query = (",
+          "kind": "context",
+          "rect": [
+            1143,
+            596.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "        \"Tell me about the latest developments in Python 3.12 and what new features \"",
+          "kind": "context",
+          "rect": [
+            1143,
+            616.2,
+            591.2,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "        \"developers should know about. Please search for current information.\"",
+          "kind": "del",
+          "rect": [
+            1143,
+            636.2,
+            544.2,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0.905882 0.368627 0.470588 / 0.12)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "        \"developers should know about. Please search for current information and try it out.\"",
+          "kind": "add",
+          "rect": [
+            1143,
+            656.2,
+            645,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "    )",
+          "kind": "context",
+          "rect": [
+            1143,
+            676.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "    ",
+          "kind": "context",
+          "rect": [
+            1143,
+            696.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "    print(f\"\\n📝 User Query: {user_query}\")",
+          "kind": "context",
+          "rect": [
+            1143,
+            716.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "context",
+          "rect": [
+            1143,
+            736.2,
+            372,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        }
+      ],
+      "text": "        if api_key:\n            client_kwargs[\"api_key\"] = api_key\n        else:\n            client_kwargs[\"api_key\"] = os.getenv(\"OPENAI_API_KEY\", \"dummy-key\")\n            client_kwargs[\"api_key\"] = os.getenv(\"ANTHROPIC_API_KEY\", \"dummy-key\")\n        \n        try:\n            self.client = OpenAI(**client_kwargs)\n \n    # Example conversation\n    user_query = (\n        \"Tell me about the latest developments in Python 3.12 and what new features \"\n        \"developers should know about. Please search for current information.\"\n        \"developers s"
+    },
+    "previewPanel": null,
+    "footer": [],
+    "controls": [
+      [
+        "View as tree",
+        false,
+        [
+          1375,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Stage all",
+        true,
+        [
+          1401,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Revert all",
+        true,
+        [
+          1427,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Refresh tree",
+        false,
+        [
+          1453,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Close",
+        false,
+        [
+          1479,
+          79,
+          20,
+          20
+        ]
+      ],
+      [
+        "Uncommitted",
+        false,
+        [
+          1149,
+          113,
+          138.3,
+          20.5
+        ]
+      ],
+      [
+        "Branch",
+        false,
+        [
+          1289.3,
+          113,
+          104.6,
+          20.5
+        ]
+      ],
+      [
+        "Last turn",
+        false,
+        [
+          1395.9,
+          113,
+          113.1,
+          20.5
+        ]
+      ],
+      [
+        "Stage",
+        false,
+        [
+          1475,
+          173.5,
+          16,
+          16
+        ]
+      ],
+      [
+        "Revert",
+        false,
+        [
+          1493,
+          173.5,
+          16,
+          16
+        ]
+      ],
+      [
+        "Close",
+        false,
+        [
+          1489,
+          370.2,
+          20,
+          20
+        ]
+      ]
+    ],
+    "focus": [
+      "BODY",
+      "Hermes Agent\nChats\nAgents\nConnections\n"
+    ]
+  }
+}

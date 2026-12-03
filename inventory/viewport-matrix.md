@@ -1,5 +1,7 @@
 # Viewport matrix
 
+**Build 0.23.6+1294** · [Open the current record](current-viewports.md). The original inventory below covers build 0.23.6+1219.
+
 16 viewport configurations were tested, plus a 54-frame width sweep from 1526px down to 400px (video VID-ISSUE-001).
 
 | Profile | Requested | Actual (renderer) | Note | Evidence |

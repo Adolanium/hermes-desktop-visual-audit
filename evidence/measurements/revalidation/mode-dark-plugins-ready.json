@@ -1,0 +1,119 @@
+{
+  "hash": "#/capabilities",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          772
+        ],
+        "height": 772,
+        "scrollHeight": 3487
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "mem0",
+        "rect": [
+          797.7,
+          204.8,
+          550.7,
+          28
+        ],
+        "font": "18px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "measured": [
+    {
+      "label": "Repository",
+      "rect": [
+        797.7,
+        266.8,
+        60.6,
+        16
+      ],
+      "font": "12px",
+      "color": "rgb(234, 234, 234)",
+      "background": [
+        14,
+        14,
+        14
+      ],
+      "ratio": 16.05
+    },
+    {
+      "label": "Documentation",
+      "rect": [
+        870.3,
+        266.8,
+        88.6,
+        16
+      ],
+      "font": "12px",
+      "color": "rgb(234, 234, 234)",
+      "background": [
+        14,
+        14,
+        14
+      ],
+      "ratio": 16.05
+    },
+    {
+      "label": "Review the source",
+      "rect": [
+        797.7,
+        537.4,
+        618.3,
+        16.9
+      ],
+      "font": "10.4px",
+      "color": "color(srgb 0.917647 0.917647 0.917647 / 0.6)",
+      "background": [
+        14,
+        14,
+        14
+      ],
+      "ratio": 6.16
+    }
+  ],
+  "ancestors": []
+}

@@ -1,0 +1,83 @@
+{
+  "hash": "#/connections",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Connections",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "focus": [
+    [
+      "rgb(22, 22, 22) none 3px",
+      "none",
+      "rgb(22, 22, 22)",
+      [
+        844.40625,
+        122.796875,
+        271,
+        34
+      ]
+    ],
+    [
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.8) none 3px",
+      "none",
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.26)",
+      [
+        806.40625,
+        121.796875,
+        352,
+        36
+      ]
+    ],
+    [
+      "rgb(22, 22, 22) none 3px",
+      "none",
+      "rgb(225, 225, 227)",
+      [
+        443.421875,
+        121.796875,
+        984.578125,
+        36
+      ]
+    ]
+  ],
+  "empty": [
+    "No connections match",
+    "Nothing matches “zzqx-audit-unmatched”. Try another search or clear your filters.",
+    "Clear all"
+  ],
+  "keyboard": true
+}

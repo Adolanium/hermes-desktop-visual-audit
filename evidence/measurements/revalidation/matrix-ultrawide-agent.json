@@ -1,0 +1,145 @@
+{
+  "hash": "#/settings?agentProfile=default&connection=local",
+  "outer": [
+    1920,
+    960,
+    0,
+    30
+  ],
+  "inner": [
+    1920,
+    960,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1920,
+      960
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "agent-page-scroll",
+        "rect": [
+          201,
+          7,
+          1712,
+          946
+        ],
+        "height": 946,
+        "scrollHeight": 1063
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          497,
+          81,
+          89.3,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Instructions",
+        "rect": [
+          425,
+          247.6,
+          734.6,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Behavior",
+        "rect": [
+          425,
+          435.3,
+          734.6,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Capabilities",
+        "rect": [
+          425,
+          629.3,
+          734.6,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Routines",
+        "rect": [
+          425,
+          911.3,
+          734.6,
+          15.4
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Channels",
+        "rect": [
+          1183.6,
+          247.6,
+          505.4,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Access",
+        "rect": [
+          1183.6,
+          441.6,
+          505.4,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Recent activity",
+        "rect": [
+          1183.6,
+          547.6,
+          505.4,
+          16
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          601.3,
+          102.5,
+          1,
+          1
+        ],
+        "contentWidth": 82,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1920
+  },
+  "requested": [
+    1920,
+    1080
+  ]
+}

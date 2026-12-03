@@ -1,0 +1,44 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "dt-portal-scrollbar rounded-lg border border-(--ui-stroke-secondary) bg-[color-mix(in_srgb",
+        "rect": [
+          1110,
+          24,
+          224,
+          324
+        ],
+        "height": 324,
+        "scrollHeight": 331
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  }
+}

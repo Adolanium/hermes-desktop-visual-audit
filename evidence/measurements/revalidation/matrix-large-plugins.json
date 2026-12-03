@@ -1,0 +1,69 @@
+{
+  "hash": "#/capabilities",
+  "outer": [
+    1440,
+    900,
+    0,
+    30
+  ],
+  "inner": [
+    1440,
+    900,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1232,
+          886
+        ],
+        "height": 886,
+        "scrollHeight": 3487
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          241,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "mem0",
+        "rect": [
+          754.7,
+          204.8,
+          550.7,
+          28
+        ],
+        "font": "18px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1440
+  },
+  "requested": [
+    1440,
+    900
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "hash": "#/connections",
+  "outer": [
+    1680,
+    960,
+    0,
+    30
+  ],
+  "inner": [
+    1680,
+    960,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1680,
+      960
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1472,
+          946
+        ],
+        "height": 946,
+        "scrollHeight": 2104
+      }
+    ],
+    "headings": [
+      {
+        "title": "Connections",
+        "rect": [
+          361,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Suggested for you",
+        "rect": [
+          361,
+          219.7,
+          124.4,
+          18.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Work & productivity",
+        "rect": [
+          361,
+          479.7,
+          137.4,
+          18.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Design & content",
+        "rect": [
+          361,
+          817.7,
+          118.3,
+          18.2
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1680
+  },
+  "requested": [
+    1680,
+    1050
+  ]
+}

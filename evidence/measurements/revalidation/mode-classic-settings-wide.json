@@ -1,0 +1,205 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "aside",
+        "cls": "flex min-h-0 flex-col gap-0.5 overflow-y-auto bg-(--ui-sidebar-surface-background) px-2.5 ",
+        "rect": [
+          49,
+          49,
+          208,
+          722
+        ],
+        "height": 722,
+        "scrollHeight": 870
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          92,
+          423.3,
+          114,
+          19.5
+        ],
+        "contentWidth": 121,
+        "client": 114,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          92,
+          695.3,
+          114,
+          19.5
+        ],
+        "contentWidth": 120,
+        "client": 114,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "metrics": {
+    "dialog": [
+      "DIV",
+      null,
+      [
+        48,
+        48,
+        1430,
+        724
+      ]
+    ],
+    "headings": [],
+    "labels": [
+      [
+        "General",
+        [
+          110,
+          153.3,
+          120,
+          19.5
+        ],
+        120,
+        120,
+        "ellipsis"
+      ],
+      [
+        "Passwords & Logins",
+        [
+          92,
+          423.3,
+          114,
+          19.5
+        ],
+        114,
+        121,
+        "ellipsis"
+      ],
+      [
+        "Memory & Context",
+        [
+          92,
+          453.3,
+          114,
+          19.5
+        ],
+        114,
+        114,
+        "ellipsis"
+      ],
+      [
+        "Keyboard Shortcuts",
+        [
+          92,
+          695.3,
+          114,
+          19.5
+        ],
+        114,
+        120,
+        "ellipsis"
+      ],
+      [
+        "Settings",
+        [
+          328,
+          71,
+          46.8,
+          16
+        ],
+        47,
+        47,
+        "clip"
+      ],
+      [
+        "General",
+        [
+          492.3,
+          71,
+          43.9,
+          16
+        ],
+        44,
+        44,
+        "ellipsis"
+      ],
+      [
+        "Redesigned interface",
+        [
+          328,
+          111,
+          131.8,
+          19.5
+        ],
+        132,
+        132,
+        "clip"
+      ]
+    ],
+    "controls": [
+      [
+        "Close settings",
+        [
+          1441,
+          57,
+          24,
+          24
+        ],
+        null
+      ],
+      [
+        "Redesigned interface",
+        [
+          1370,
+          120.8,
+          36,
+          20
+        ],
+        "switch"
+      ],
+      [
+        "Switch language",
+        [
+          1278,
+          182.3,
+          128,
+          24
+        ],
+        null
+      ]
+    ]
+  }
+}

@@ -1,5 +1,13 @@
 # ISSUE-025: Markdown H2 is only 16.1px against 14px body text, so headings barely stand out
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The Rendering Check H2 measured 16.1 px in the stored audit conversation.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-025-annotated.png) · [conversation-top](../evidence/screenshots/original/R3-conversation-top.png) · [conversation-top measurements](../evidence/measurements/revalidation/conversation-top.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

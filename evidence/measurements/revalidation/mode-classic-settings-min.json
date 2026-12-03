@@ -1,0 +1,150 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          45,
+          115.3,
+          310,
+          459.7
+        ],
+        "height": 460,
+        "scrollHeight": 986
+      }
+    ],
+    "headings": [],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "inline-flex h-full items-center gap-1 rounded-none px-1.5 text-[0.6875rem] transition-colo",
+        "rect": [
+          325.6,
+          600,
+          125.3,
+          20
+        ]
+      }
+    ],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "metrics": {
+    "dialog": [
+      "DIV",
+      null,
+      [
+        44,
+        44,
+        312,
+        532
+      ]
+    ],
+    "headings": [],
+    "labels": [
+      [
+        "General",
+        [
+          81,
+          54.5,
+          44.9,
+          18
+        ],
+        45,
+        45,
+        "ellipsis"
+      ],
+      [
+        "Settings",
+        [
+          65,
+          87.3,
+          46.8,
+          16
+        ],
+        47,
+        47,
+        "clip"
+      ],
+      [
+        "General",
+        [
+          229.3,
+          87.3,
+          43.9,
+          16
+        ],
+        44,
+        44,
+        "ellipsis"
+      ],
+      [
+        "Redesigned interface",
+        [
+          65,
+          127.3,
+          131.8,
+          19.5
+        ],
+        132,
+        132,
+        "clip"
+      ]
+    ],
+    "controls": [
+      [
+        "Close settings",
+        [
+          319,
+          53,
+          24,
+          24
+        ],
+        null
+      ],
+      [
+        "Redesigned interface",
+        [
+          65,
+          210.8,
+          36,
+          20
+        ],
+        "switch"
+      ],
+      [
+        "Switch language",
+        [
+          65,
+          322.3,
+          128,
+          24
+        ],
+        null
+      ]
+    ]
+  }
+}

@@ -1,158 +1,88 @@
-# Hermes Agent Desktop: Visual & UX Audit Report
+# Hermes Desktop visual and UX audit
 
-- App version: **0.23.6+1219**, Electron 44.10.2 / Chromium 152.0.7977.169
-- Platform: macOS 27.2.1 (build 26B131), Apple Silicon (arm64); Single display 1920×1080 at 120 Hz, scale factor 1× (no Retina/HiDPI available) 2× rendering checked via CDP device-scale emulation only (S2-hidpi2x-*), not on a physical Retina display.
-- Method: the real installed app driven through Chrome DevTools Protocol plus native macOS automation (computer use). No source or binary was changed. Settings were changed only where the user approved it, and each was restored (Light mode; in session 2: classic interface, Advanced mode, theme, accent, text size and spacing).
-- Date: 2026-12-03 (two passes: the initial audit, then a second pass on the previously untested areas)
+**Build 0.23.6+1294 · macOS 27.2.1 · 3 December 2026**
 
-## Executive summary
+The live passes on build 0.23.6+1294 confirmed 66 issues, including 19 newly filed findings. Of the 47 earlier reports, 47 reproduced at least one filed defect. The native full-screen command now appears once, and the live release notes use different wording from the earlier feed.
 
-I found **47 confirmed issues**: 0 P0, 2 P1, 11 P2, 34 P3. There are also 15 unverified observations. Everything is backed by real screenshots of the running app (287 captures), 75 annotated images, 29 close-ups, 11 videos and 246 measurement files.
+[Code review and diff findings](inventory/code-review-audit.md) · [Six-issue follow-up](inventory/remaining-issue-validation.md) · [Appearance-mode findings](inventory/appearance-mode-audit.md) · [Dashboard](index.html) · [Validation ledger](inventory/existing-issue-validation.md) · [Screens](inventory/current-screens.md) · [Interaction states](inventory/current-interactions.md) · [Viewports](inventory/current-viewports.md)
 
-The most serious problems are about responsiveness and trust in content. Below 640px wide the app removes every navigation control, even though the window can shrink to 400px. Below 1024px the chat list disappears behind a hidden affordance. The markdown renderer also changes assistant text: a lone `*` becomes an unclosed italic and the character is dropped, which corrupts cron expressions.
+## Current findings
 
-The conversation view has several interaction defects. Clicking a truncated message enters edit mode, the jump pill covers content, tool labels are truncated at a fixed tiny width, and the model picker hides the model name.
+**Severity** · P0 0 · P1 3 · P2 27 · P3 36
 
-The second pass (ISSUE-032 to ISSUE-048) found inconsistent attachment handling, four different empty-state designs, developer-facing text in the Voice menu and the update changelog, onboarding copy that contradicts Settings, and a theme grid that reorders when you pick a theme. ISSUE-031 (composer dimmed for ~5 s) was withdrawn after video re-tests could not reproduce a lasting dim (see OBS-15). New videos cover ISSUE-040, ISSUE-044 and ISSUE-047.
+**Category** · Responsive 9 · Alignment 3 · Sizing 2 · Overflow 6 · Content 7 · Other 2 · Accessibility 12 · Interaction 9 · Typography 5 · Spacing 2 · Visual Consistency 7 · Truncation 2
 
-The rest is mostly consistency polish: three segmented-control styles, three dialog and button scales, inconsistent page headers, focus rings, menu sizes and naming. It also includes accessibility gaps (links indistinguishable from text, contrast failures in light mode, 10px text, sub-24px targets) and macOS menu-bar conventions.
+**Platform scope** · SHARED 62 · MACOS 4. Windows and Linux were not visually tested.
 
-## Totals
+## Five highest-priority examples
 
-### By severity
+1. [ISSUE-049](issues/ISSUE-049.md) · New Agent and Add MCP dialogs lose three quarters of their surface below 640 px
+2. [ISSUE-002](issues/ISSUE-002.md) · A completed reply drops an asterisk from a cron schedule and italicizes the rest of the paragraph
+3. [ISSUE-001](issues/ISSUE-001.md) · Chats loses its primary navigation at the supported 400 px minimum width
+4. [ISSUE-052](issues/ISSUE-052.md) · Log filters and search are clipped beyond the Command Center window
+5. [ISSUE-056](issues/ISSUE-056.md) · The terminal split leaves only 40 px for composing a message
 
-| Key | Count |
-|---|---|
-| P0 | 0 |
-| P1 | 2 |
-| P2 | 11 |
-| P3 | 34 |
+## Coverage and evidence
 
-### By category
+**64 screens · 163 interaction states · 22 screenshot-documented viewport sizes · 407 original captures · 81 annotated images · 19 issue close-ups · 22 videos**.
 
-| Key | Count |
-|---|---|
-| Interaction | 8 |
-| Visual Consistency | 7 |
-| Responsive | 6 |
-| Accessibility | 6 |
-| Typography | 5 |
-| Overflow | 4 |
-| Content | 3 |
-| Alignment | 2 |
-| Spacing | 2 |
-| Truncation | 2 |
-| Sizing | 1 |
-| Other | 1 |
+The current annotations include 47 later-build reproductions and 34 images for 19 newly filed findings. The complete two-build package now contains 694 source captures, 156 annotations and 33 MP4 files. Original capture counts exclude issue-named copies and recording frames. The viewport count excludes intermediate video-only sweep sizes.
 
-### By platform scope
+## Code review and diff follow-up
 
-| Key | Count |
-|---|---|
-| SHARED | 43 |
-| MACOS | 4 |
-| WINDOWS | 0 |
-| LINUX | 0 |
-| UNKNOWN | 0 |
+Seven new findings cover file navigation, change markers, untracked folders, layout, denied-command wording, turn attribution and missing hunk ranges. Quick Entry, a live subagent, approval and gateway recovery were also exercised. [Full results and evidence](inventory/code-review-audit.md)
 
-## Coverage
+## Six earlier rechecks
 
-- Screens inspected: **26** ([inventory](inventory/screen-inventory.md))
-- Interaction states: **72** ([coverage](inventory/interaction-coverage.md))
-- Viewport configurations: **16** + a 54-frame width sweep ([matrix](inventory/viewport-matrix.md))
-- Original screenshots: **287** captures (+75 renamed per-issue copies `ISSUE-XXX-original*`)
-- Annotated screenshots: **75**; close-ups: **29**; videos: **11**; measurement files: **246**
+Native menus, Finder file drops, onboarding, both update screens and sending from a reopened chat were exercised. Every report retained a reproducible defect. The native full-screen duplication and earlier release-note prefixes did not recur. [Results, controls and restoration](inventory/remaining-issue-validation.md)
 
-## Five most serious findings
+## Light, Classic and Advanced follow-up
 
-1. **ISSUE-001 (P1, Responsive)**: All navigation disappears below 640px window width; the window can still be resized down to 400px. Users who tile windows narrowly (Split View, Stage Manager, small laptop halves) lose all wayfinding; the app looks broken/empty and there is no visible recovery.
-2. **ISSUE-002 (P1, Typography)**: Markdown renderer turns a lone "*" before punctuation into an unterminated <em>: a character is dropped and the rest of the paragraph is italicised. It silently changes content. A user who copies the schedule gets an invalid 4-field cron expression, and the visual emphasis suggests meaning that is not there. Cron expressions, globs (*.js) and math are common in agent output.
-3. **ISSUE-003 (P2, Interaction)**: Clicking a truncated user message to read it puts the message into edit mode instead of expanding it. Reading a long prompt is a common action; turning it into editing risks accidental re-sends and branch creation, and causes a layout jump.
-4. **ISSUE-007 (P2, Responsive)**: The floating "N messages" / "Scroll to bottom" pill overlaps transcript content (table cells, code blocks). It hides message content, especially in data-heavy answers (tables, code) users are trying to read while new output streams in.
-5. **ISSUE-008 (P2, Responsive)**: Below 1024px the chat list disappears and the only way back is clicking the already-selected "Chats" item. Users lose their conversation list on common small-laptop widths (e.g. half of a 1920px display = 960px) with no visible recovery.
+The mode-specific pass added four P2 reports. Classic Settings exposes three unnamed configuration controls and lets keyboard focus move behind its backdrop. The Classic status bar clips its build indicator at minimum width, and Memory Graph date labels have low visible contrast in both appearances. Eight earlier findings reproduced. [Mode report and evidence](inventory/appearance-mode-audit.md)
 
-## All issues
+## New findings
 
-| ID | Sev | Category | Scope | Title |
-|---|---|---|---|---|
-| [ISSUE-001](issues/ISSUE-001.md) | P1 | Responsive | SHARED | All navigation disappears below 640px window width; the window can still be resized down to 400px |
-| [ISSUE-002](issues/ISSUE-002.md) | P1 | Typography | SHARED | Markdown renderer turns a lone "*" before punctuation into an unterminated <em>: a character is dropped and the rest of the paragraph is italicised |
-| [ISSUE-003](issues/ISSUE-003.md) | P2 | Interaction | SHARED | Clicking a truncated user message to read it puts the message into edit mode instead of expanding it |
-| [ISSUE-004](issues/ISSUE-004.md) | P2 | Alignment | SHARED | Agent card sits in one column of a two-column grid inside a full-width panel: chevron floats mid-panel and the right half is dead space |
-| [ISSUE-005](issues/ISSUE-005.md) | P2 | Overflow | SHARED | Tool activity label truncated to 107px ("Reading tool deta…") although the card has ~650px of free space |
-| [ISSUE-006](issues/ISSUE-006.md) | P2 | Overflow | SHARED | Model picker truncates the selected model name to 67px ("DeepSe…") while price and discount badges take the space |
-| [ISSUE-007](issues/ISSUE-007.md) | P2 | Responsive | SHARED | The floating "N messages" / "Scroll to bottom" pill overlaps transcript content (table cells, code blocks) |
-| [ISSUE-008](issues/ISSUE-008.md) | P2 | Responsive | SHARED | Below 1024px the chat list disappears and the only way back is clicking the already-selected "Chats" item |
-| [ISSUE-009](issues/ISSUE-009.md) | P2 | Responsive | SHARED | Connections and Plugins keep two-column layouts at compact widths, truncating names and descriptions to one or two words |
-| [ISSUE-010](issues/ISSUE-010.md) | P2 | Accessibility | SHARED | Links in assistant messages look exactly like body text until hovered |
-| [ISSUE-011](issues/ISSUE-011.md) | P2 | Spacing | SHARED | Settings header is fixed at 191px (31% of a 620px window) with a ~110px empty band, and content is hard-clipped under it |
-| [ISSUE-012](issues/ISSUE-012.md) | P2 | Visual Consistency | SHARED | Three segmented controls on one screen use three different visual styles |
-| [ISSUE-013](issues/ISSUE-013.md) | P3 | Visual Consistency | SHARED | Creation dialogs use three layouts and three button sizes (44px, 24px and 36px primary buttons) |
-| [ISSUE-014](issues/ISSUE-014.md) | P3 | Sizing | SHARED | Command palette list is capped at 320px (≈9 of 62 rows) regardless of window height; search text is smaller than the items |
-| [ISSUE-015](issues/ISSUE-015.md) | P3 | Visual Consistency | SHARED | Command palette uses different names and icons for the same destinations (and reuses the plug icon for a different page) |
-| [ISSUE-016](issues/ISSUE-016.md) | P3 | Typography | SHARED | Orphaned section description rendered without its heading above "Choose a pet" |
-| [ISSUE-017](issues/ISSUE-017.md) | P3 | Typography | SHARED | Right-click menu renders submenu items ("Appearance", "Move to project") at 12px in 24px rows; the same items are 14px/32px in the "…" menu |
-| [ISSUE-018](issues/ISSUE-018.md) | P2 | Accessibility | SHARED | Several text elements fail WCAG contrast and many labels are 10–10.4px |
-| [ISSUE-019](issues/ISSUE-019.md) | P3 | Accessibility | SHARED | Inconsistent focus indicator (browser default ring on text buttons) and Tab order that visits the page before the left navigation |
-| [ISSUE-020](issues/ISSUE-020.md) | P3 | Other | MACOS | Native menus: duplicate "Toggle Full Screen", duplicate "Check for Updates…", empty Help menu, no Settings… (⌘,) in the app menu |
-| [ISSUE-021](issues/ISSUE-021.md) | P3 | Accessibility | SHARED | Many interactive targets are below 24×24px (18px "+" buttons, 20px chat rows, 24px "Connect" buttons) |
-| [ISSUE-022](issues/ISSUE-022.md) | P3 | Visual Consistency | SHARED | Page headers are inconsistent: Library has no subtitle and lower tabs, Settings title starts 90px lower, and primary CTAs differ in style |
-| [ISSUE-023](issues/ISSUE-023.md) | P3 | Overflow | SHARED | Quick Entry shortcut field shows a raw Electron accelerator ("CommandOrControl+Shift+Space") cut off in a 193px input |
-| [ISSUE-024](issues/ISSUE-024.md) | P3 | Interaction | SHARED | Nested scroll areas inside the scrolling Settings page (theme gallery max-h 384px, pet picker 288px) |
-| [ISSUE-025](issues/ISSUE-025.md) | P3 | Typography | SHARED | Markdown H2 is only 16.1px against 14px body text, so headings barely stand out |
-| [ISSUE-026](issues/ISSUE-026.md) | P3 | Interaction | SHARED | Voice menu exposes config keys ("set OPENAI_API_KEY or voice.gpt_live.api_key") and opens leftward over the sidebar while the adjacent "+" menu opens rightward |
-| [ISSUE-027](issues/ISSUE-027.md) | P3 | Overflow | MACOS | Long code lines scroll horizontally with no visible scrollbar or fade, so the cut-off looks like the end of the line |
-| [ISSUE-028](issues/ISSUE-028.md) | P3 | Spacing | MACOS | In full screen the nav keeps its 56px top inset reserved for the (hidden) traffic lights |
-| [ISSUE-029](issues/ISSUE-029.md) | P3 | Visual Consistency | SHARED | Spacing and Light/Dark are duplicated between the basic and Advanced sections, with different options |
-| [ISSUE-030](issues/ISSUE-030.md) | P3 | Responsive | SHARED | Shrinking the window with a long draft leaves the caret out of view (composer shows lines 12–22 while the caret is on line 30) |
-| [ISSUE-032](issues/ISSUE-032.md) | P3 | Accessibility | SHARED | Slack and Matrix brand tiles are nearly invisible on the dark list background |
-| [ISSUE-033](issues/ISSUE-033.md) | P3 | Accessibility | SHARED | Icon-only external-link buttons next to setup fields have no accessible name, and the tooltip "Open docs" does not match where they go |
-| [ISSUE-034](issues/ISSUE-034.md) | P3 | Typography | SHARED | Skill documentation headings collapse to body size: H2/H3 are 14px, the same as paragraphs, while H1 is 40px |
-| [ISSUE-035](issues/ISSUE-035.md) | P3 | Content | SHARED | Skill detail repeats its intro paragraph, and the skills search placeholder is cut off |
-| [ISSUE-036](issues/ISSUE-036.md) | P3 | Interaction | SHARED | Attachments behave inconsistently: images become a chip showing an internal storage path, text files are pasted as raw absolute paths |
-| [ISSUE-037](issues/ISSUE-037.md) | P3 | Visual Consistency | SHARED | Four different "no results" designs, and the Connections search field shows no focus ring |
-| [ISSUE-038](issues/ISSUE-038.md) | P3 | Responsive | MACOS | Quarter tiling cannot fit on a 1080p display: the 620px minimum height makes the window overlap the next quarter |
-| [ISSUE-039](issues/ISSUE-039.md) | P3 | Interaction | SHARED | Expanded tool output is an 80px box showing 4 of 38 lines, with raw "1|" line prefixes and no sign that it scrolls |
-| [ISSUE-040](issues/ISSUE-040.md) | P3 | Interaction | SHARED | Onboarding re-run dialog ignores Escape, jumps 20px between steps, and has a sentence about metrics with no control |
-| [ISSUE-041](issues/ISSUE-041.md) | P3 | Content | SHARED | Voice menu exposes developer configuration text and puts the disabled-reason line in its own clickable menu item |
-| [ISSUE-042](issues/ISSUE-042.md) | P3 | Content | SHARED | "What's new" lists raw commit messages (chore/refactor/perf prefixes, internal plan IDs), and the update toast floats above the modal backdrop |
-| [ISSUE-043](issues/ISSUE-043.md) | P3 | Alignment | SHARED | "Uninstall Hermes" card is narrower and offset from the other cards, and the update toast covers it |
-| [ISSUE-044](issues/ISSUE-044.md) | P3 | Interaction | SHARED | Selecting a theme moves it to the first slot, so the grid reorders under the pointer and the previous theme jumps away |
-| [ISSUE-045](issues/ISSUE-045.md) | P3 | Visual Consistency | SHARED | Theme previews promise their own accent (e.g. gold), but the separate accent setting overrides it, so the applied theme does not match its card |
-| [ISSUE-046](issues/ISSUE-046.md) | P3 | Truncation | SHARED | Chat tab titles are clipped mid-letter with no ellipsis ("Reply with a H2 headi") |
-| [ISSUE-047](issues/ISSUE-047.md) | P3 | Interaction | SHARED | Reopened chat restores an old scroll position, and sending a message does not scroll to it: your own message and the reply stay off-screen behind a "3 messages" pill |
-| [ISSUE-048](issues/ISSUE-048.md) | P3 | Truncation | SHARED | Classic Settings sidebar truncates its own labels ("Passwords & Log…", "Keyboard Shortc…") while the content area has room |
+| Finding | Severity | Screen | Measured failure |
+|---|---|---|---|
+| [ISSUE-049](issues/ISSUE-049.md) | P1 | Agents › New agent · Connections › Add MCP server | At 400 × 620, only its lower-right 200 × 310 px quadrant is visible in the upper-left corner. |
+| [ISSUE-050](issues/ISSUE-050.md) | P2 | Agents, Routines and Memory Graph · collapsed navigation | Agents and Routines both paint their leading glyphs across the reveal button. Library places its button on a separate line. |
+| [ISSUE-051](issues/ISSUE-051.md) | P2 | Conversation › composer toolbar with both sidebars open | The workspace button measures 8 × 24 px. At normal width the same control shows a folder icon and the active directory name. |
+| [ISSUE-052](issues/ISSUE-052.md) | P2 | Command Center › System › Recent logs | At minimum width the user sees the Recent logs heading and clipped lines. The log-search field starts 236 px beyond the right edge. |
+| [ISSUE-053](issues/ISSUE-053.md) | P3 | Command Center › Chats › search | The known action Keyboard shortcuts returns no matching results. A chat-title fragment returns the expected chat. The same action appears in global Search. |
+| [ISSUE-054](issues/ISSUE-054.md) | P2 | Command Center › Usage › Daily tokens | November 28 and November 30 are adjacent. Their centers are the same distance apart as November 30 and December 1. |
+| [ISSUE-055](issues/ISSUE-055.md) | P2 | Memory Graph › populated graph canvas | Tab visits playback, the timeline, import/export, close and the global navigation. It returns to playback without visiting a single node. |
+| [ISSUE-056](issues/ISSUE-056.md) | P2 | Chats › integrated Terminal › compact split view | The message editor is 40 px wide. The placeholder, toolbar and Send label are clipped, while an idle shell occupies most of the window. |
+| [ISSUE-057](issues/ISSUE-057.md) | P2 | Classic Settings › compact title bar | All three controls are focusable unnamed buttons at rest. Hover adds an accessible description for each. The adjacent Close settings button has a name at rest. |
+| [ISSUE-058](issues/ISSUE-058.md) | P2 | Classic chat › Advanced status bar | At 400 px the build label loses the build number and the (+2) suffix. The same footer shows the entire label at 800 px. |
+| [ISSUE-059](issues/ISSUE-059.md) | P2 | Classic Settings › keyboard navigation | After the Settings search control, Tab focused Scroll tabs left behind the backdrop. A separate run reached the underlying chat tab, new-session button, backend, workspace, approval mode and version. |
+| [ISSUE-060](issues/ISSUE-060.md) | P2 | Memory Graph › dated rings | The maximum contrast between any two rendered pixels in each tested Light label was 1.73:1. The corresponding Dark label crops topped out at 1.57:1 and 1.59:1. |
+| [ISSUE-061](issues/ISSUE-061.md) | P2 | Review · changed-file tree | The file rows are outside sequential focus. The accessibility tree exposes the sampled .nvmrc row as a group. The next six Tab presses reached the commit field, Generate commit message, the agent PR action and then main navigation. |
+| [ISSUE-062](issues/ISSUE-062.md) | P2 | Review · selected file diff | For the one-line replacement, the diff shows 26 followed by 30. Neither line includes a sign, a change-type label or generated leading content. The header supplies aggregate counts. |
+| [ISSUE-063](issues/ISSUE-063.md) | P2 | Review · untracked directories | Both list and tree views showed plots as a single entry and displayed “No diff to show.” Staging the folder exposed autumn.txt and spring.txt. Selecting spring.txt then displayed its added line. |
+| [ISSUE-064](issues/ISSUE-064.md) | P2 | Chats · file preview and Review side by side | At 1100 px, only 25 px of the 280 px Review pane remained on screen. Stage all, Refresh tree and Close were outside the viewport. Closing Preview exposed a usable Review pane at the same width. |
+| [ISSUE-065](issues/ISSUE-065.md) | P2 | Chat · tool approval and completed tool card | The title said “Ran chmod 777 audit-permission.txt.” Its expanded output reported exit −1 and “BLOCKED: Command denied by user.” The disposable file still had mode 0600. |
+| [ISSUE-066](issues/ISSUE-066.md) | P2 | Review · Last turn scope | The local model returned one text reply and requested no tools. Last turn still listed requirements.txt and showed the exact +1/−2 change captured before the turn. |
+| [ISSUE-067](issues/ISSUE-067.md) | P3 | Review · multi-hunk diff | The fixture has two seven-line Git hunks starting at lines 8 and 79. The end of the first block and the beginning of the second appear one blank row apart. |
 
-See also [unverified observations](issues/UNVERIFIED-OBSERVATIONS.md).
+## Validation and interpretation
 
-## Confirmed non-defects (checked, working as expected)
+All 47 prior reports received an evidence check and an individual later-build disposition. The 75 original aliases matched their source files. The 11 earlier videos decoded. The later-build ledger corrects the field/asterisk count in ISSUE-002 and the target-size example in ISSUE-021. ISSUE-031 remains withdrawn.
 
-- Composer grows with content and caps at 288px with internal scroll; long unbroken strings wrap (CMP-01…05).
-- Code blocks have working Copy buttons on hover (SEND-06).
-- Light/Dark switching is instant, with no flash of unstyled content (VID-REF-theme-switch).
-- Streaming renders progressively without layout jumps in the transcript itself (VID-REF-streaming-response).
-- The Import agent native open panel is correctly centred over the window (NATIVE-import-agent-open-panel-fullscreen.jpg).
-- Settings and Agent settings reflow to one column at compact widths.
-- No document-level horizontal scrolling at any tested size (docScrollW == viewport width in all 63 matrix captures).
+Observed dimensions are CSS pixels at 1× unless marked otherwise. Resizing used the installed Electron BrowserWindow. macOS AX confirmed full-screen state and triggered quarter tiling. DOM geometry and genuine renderer captures were compared for each new finding. For the chart, the adjacent bars’ own date titles establish the missing calendar interval. For Memory Graph, a full keyboard cycle and the AX tree corroborate the hover screenshot.
 
-## Technical notes
+[47-row validation ledger](inventory/existing-issue-validation.md) · [Current environment](technical/revalidation/environment.md) · [Restoration](technical/revalidation/restoration.md)
 
-- [Application environment](technical/application-environment.md)
-- [CDP observations & methodology](technical/cdp-observations.md)
-- [Design-system observations](technical/design-system-observations.md)
-- [Platform scope](technical/platform-scope.md)
-- Console log captured during the session: [console-log.jsonl](technical/console-log.jsonl). It contains 102 font-preload warnings (Oswald and Mona Sans preloaded without a matching `crossorigin`, so they load twice), 1 aria-hidden/focus warning, and no JS exceptions or failed requests. Session 2 log: [console-log-session2.jsonl](technical/console-log-session2.jsonl).
-- Privacy guard: every session-2 capture went through a redaction guard. Email addresses and the account owner's name are found via DOM rects and on-device OCR and blacked out before saving, and logs are text-scrubbed. See [redaction-log.txt](technical/redaction-log.txt). The guard deliberately over-redacts (e.g. a generic mail-provider host hint on the Email connector page).
+## Untested and partial coverage
 
-## Untested areas
+- **Appearance coverage** · Verified Mono Light and Dark, Classic Hermes, Classic and redesigned interfaces, Simple and Advanced modes, and Blue and Green accents. Other accent and theme combinations were not exhaustively tested.
+- **Live generation and approvals** · Paid or external model calls, live microphone and voice-provider sessions remain untested. The installed gateway handled local streamed replies, file writes, a real child agent, clarification and approval rejection. The administrator password prompt was cancelled.
+- **Settings and external effects** · The update check, notes and toast were exercised against the production channel. Installation, uninstall, purchases, OAuth and external provider saves were outside this pass. Onboarding was completed in a disposable profile.
+- **Attachments and review** · Verified populated Review, Uncommitted, Branch and Last turn, multi-hunk diffs, tracked and untracked files, tree/list, staging and unstaging, file Preview/Source/Diff and a disposable edit/save. Commit, push, pull-request publication and confirmed revert were not executed.
+- **Native and hardware coverage** · Verified Quick Entry with a temporary shortcut, current-chat delivery, native menus and quarter tiling. The original shortcut did not summon a window in this run. Gateway interruption and recovery were tested in isolation. Full OS network loss, a second monitor, physical HiDPI, Windows and Linux remain unverified.
+- **Platform and instrumentation** · SHARED is an inference from the renderer implementation visible through CDP. Event observation was sampled. No continuous full-session network or console assertion is made.
 
-See [untested-areas.md](inventory/untested-areas.md). After the second pass, what is still untested: the approval prompt UI, actual install / OAuth / update / purchase / uninstall actions, the microphone permission prompt (already granted), Quick Entry, memory graph / terminal / file browser / diff UI, OS-level offline, physical Retina and multi-monitor, and Windows/Linux.
+## Earlier audit
 
-## Remaining uncertainty
+[Earlier full report](REPORT-1219.md) · [Earlier dashboard](audit-1219.html)
 
-- SHARED issues are inferred to affect Windows and Linux but were verified on macOS only.
-- No physical Retina display was available. 2× was checked only through CDP device-scale emulation (clean), not on real hardware.
-- Wide, Ultrawide and Tall heights were clamped to 960px by the display. Behaviour at true 1050–1200px heights is extrapolated.
-- Some measurements come from automated detectors (contrast, truncation, target size). Each filed instance was checked visually, but detector totals include below-the-fold content.
-- Content-dependent issues (ISSUE-002, ISSUE-007) depend on specific message content. They were reproduced with real messages, not synthetic DOM.
-- The user data seen (3 chats, 1 routine, 1 agent) is small, so behaviour with hundreds of chats or agents (list virtualisation, long names) was not tested.
+[Package verification](technical/revalidation/package-verification.md)

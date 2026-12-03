@@ -1,5 +1,13 @@
 # ISSUE-015: Command palette uses different names and icons for the same destinations (and reuses the plug icon for a different page)
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The palette still calls Plugins & skills “Capabilities” and lists Messaging alongside Connections.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-015-annotated.png) · [palette](../evidence/screenshots/original/R3-palette.png) · [palette measurements](../evidence/measurements/revalidation/palette.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

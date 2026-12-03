@@ -1,5 +1,7 @@
 # Design-system observations
 
+**Build 0.23.6+1294** · [Later-build measurements and findings](../REPORT.md). The observations below cover build 0.23.6+1219.
+
 These come from computed styles of the running app. They describe how the system behaves; where something is a matter of taste rather than a defect, it is labelled as such.
 
 ## Theming

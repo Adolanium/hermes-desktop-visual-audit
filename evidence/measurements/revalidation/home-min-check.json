@@ -1,0 +1,41 @@
+{
+  "hash": "#/",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "visible": [
+    "Show right sidebar",
+    "Approval mode: Smart",
+    "Model · Nous Portal: deepseek/deepseek-v4.1-flash-1017",
+    "Effort: High",
+    "Add context",
+    "Message",
+    "Voice",
+    "Send"
+  ]
+}

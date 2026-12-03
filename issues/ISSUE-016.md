@@ -1,5 +1,13 @@
 # ISSUE-016: Orphaned section description rendered without its heading above "Choose a pet"
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The pet adoption explanation appears without a section title before the Choose a pet control.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-016-annotated.png) · [pet-section](../evidence/screenshots/original/R3-pet-section.png) · [pet-section measurements](../evidence/measurements/revalidation/pet-section.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

@@ -1,0 +1,119 @@
+{
+  "hash": "#/settings?tab=config%3Aadvanced&page=desktop",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          217,
+          1318,
+          596
+        ],
+        "height": 596,
+        "scrollHeight": 1022
+      }
+    ],
+    "headings": [
+      {
+        "title": "Desktop & startup",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Configuration",
+        "rect": [
+          476,
+          796.7,
+          93.5,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Set up your agent",
+        "rect": [
+          468,
+          285.2,
+          590,
+          33
+        ],
+        "font": "30px"
+      },
+      {
+        "title": "Appearance",
+        "rect": [
+          468,
+          369.8,
+          590,
+          21
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "input",
+        "cls": "desktop-input-chrome w-full min-w-0 rounded-[2.5px] border text-xs leading-4 text-foregrou",
+        "desc": "Quick Entry shortcut",
+        "rect": [
+          1043,
+          621.1,
+          193,
+          36
+        ],
+        "contentWidth": 249,
+        "client": 191,
+        "overflow": "clip",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "dialogs": 1,
+    "box": [
+      443,
+      260.203125,
+      640,
+      299.59375
+    ],
+    "text": "Set up your agent\n\nA few optional preferences, then your normal chat. Setup never creates a conversation.\n\nAppearance\nLight\nDark\nSystem\n\nSharing usage metrics is optional.\n\nSkip setup\nContinue",
+    "controls": [
+      "Light",
+      "Dark",
+      "System",
+      "Skip setup",
+      "Continue"
+    ],
+    "focus": "Light"
+  }
+}

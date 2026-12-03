@@ -1,0 +1,52 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Notifications & updates",
+        "rect": [
+          221,
+          561,
+          318,
+          18.9
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Hermes got a new look",
+        "rect": [
+          261,
+          603.9,
+          173.2,
+          21
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  }
+}

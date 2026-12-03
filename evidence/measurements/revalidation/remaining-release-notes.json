@@ -1,0 +1,86 @@
+{
+  "hash": "#/settings?tab=about&page=updates",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "About & Updates",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Version",
+        "rect": [
+          476,
+          239.8,
+          50.9,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "New update available",
+        "rect": [
+          476,
+          133.6,
+          574,
+          33
+        ],
+        "font": "30px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1059.5,
+          123.1,
+          1,
+          1
+        ],
+        "contentWidth": 32,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "dlg": "New update available\n\nA new version of Hermes is ready to install.\n\nDashboard sign-in warns when it can let in more than one person: everyone acts as the owner\n01\nOnly an admin can turn on /yolo, and never in a shared chat or thread (salvage #109500)\n02\nA rate-limited key sits out by the kind of limit: 30s for a throttle, its stated reset for a spent allowance (salvage #131360)\n03\nQuoted flags like rm '-rf' and kill -9 '-1' get the approval prompt and hardline block again (salvage #131540)\n04\nDesktop: a reopened chat's context meter is a bar from the start, not a token count\n05\nUpdate now\nMaybe later\nSee all changes\nClose",
+  "toasts": [
+    [
+      "DIV",
+      "<div id=\"DndLiveRegion-0\" role=\"status\" aria-live=\"assertive\" aria-atomic=\"true\" style=\"position: fixed; top: 0px; left: 0px; width: 1px; height: 1px; margin: -1px; ",
+      ""
+    ]
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          201,
+          7,
+          1318,
+          788
+        ],
+        "height": 788,
+        "scrollHeight": 2962
+      },
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          191,
+          1318,
+          622
+        ],
+        "height": 622,
+        "scrollHeight": 4129
+      },
+      {
+        "typ": "div",
+        "cls": "mt-3 max-h-96 overflow-y-auto pr-1",
+        "rect": [
+          476,
+          574.9,
+          760,
+          384
+        ],
+        "height": 384,
+        "scrollHeight": 830
+      }
+    ],
+    "headings": [
+      {
+        "title": "",
+        "rect": [
+          400,
+          203.4,
+          920,
+          20.9
+        ],
+        "font": "16.1px"
+      },
+      {
+        "title": "Appearance",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Layout",
+        "rect": [
+          476,
+          28.4,
+          760,
+          23.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "This device",
+        "rect": [
+          476,
+          437.1,
+          760,
+          23.2
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          475,
+          309.3,
+          1,
+          1
+        ],
+        "contentWidth": 37,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1114.6,
+          293.8,
+          1,
+          1
+        ],
+        "contentWidth": 85,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1032.1,
+          362.8,
+          1,
+          1
+        ],
+        "contentWidth": 56,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "details": [
+    "Spacing",
+    "Comfortable",
+    "Compact",
+    "Comfortable",
+    "Light",
+    "Dark",
+    "GitHub Light Default and Dark Default",
+    "Fixed-contrast light and dark",
+    "Matte glass: the desktop shows through as a smooth blur while text stays sharp. Tuned separately for light and dark."
+  ]
+}

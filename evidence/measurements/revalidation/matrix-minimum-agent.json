@@ -1,0 +1,110 @@
+{
+  "hash": "#/settings?agentProfile=default&connection=local",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "agent-page-scroll",
+        "rect": [
+          0,
+          45,
+          400,
+          575
+        ],
+        "height": 575,
+        "scrollHeight": 1848
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          96,
+          117,
+          89.3,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Instructions",
+        "rect": [
+          24,
+          335.6,
+          352,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Behavior",
+        "rect": [
+          24,
+          523.3,
+          352,
+          16
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          200.3,
+          138.5,
+          1,
+          1
+        ],
+        "contentWidth": 82,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "max-w-[50%] truncate text-(--ui-text-tertiary)",
+        "desc": "",
+        "rect": [
+          174,
+          564.5,
+          161,
+          19.6
+        ],
+        "contentWidth": 225,
+        "client": 161,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 400
+  },
+  "requested": [
+    400,
+    480
+  ]
+}

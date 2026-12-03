@@ -1,0 +1,86 @@
+"""Append the live Review and approval findings to the existing dashboard data."""
+from pathlib import Path
+import json
+t=Path(__file__).resolve().parent
+new=[]
+def add(n,sev,cat,title,screen,dims,desc,expected,actual,impact,steps,measurement,observation,fix,images,receipts,video=True):
+    new.append([n,sev,cat,title,screen,dims,desc,expected,actual,impact,steps,measurement,observation,fix,images,receipts,video])
+add(61,'P2','Accessibility','Keyboard navigation skips every changed file in Review','Review · changed-file tree','1526 × 820',
+    'The changed-file rows respond to a pointer. Tab passes directly from the last scope button to the commit-message field.',
+    'Keyboard users should be able to select a changed file and open its diff.',
+    'The file rows are outside sequential focus. The accessibility tree exposes the sampled .nvmrc row as a group. The next six Tab presses reached the commit field, Generate commit message, the agent PR action and then main navigation.',
+    'Keyboard users can reach the controls for committing the changes before they can inspect a single file.',
+    ['Open a disposable chat in a changed Git workspace and open Review with ⌘G.','Move focus to Last turn in the scope row, leave the pointer outside the tree, then press Tab.','Compare the resulting focus with clicking a filename.'],
+    'The sampled file row was 24 px tall and had tabIndex −1. Clicking .nvmrc opened its +1/−1 diff. The focus jump also reproduced in a second workspace.',
+    'The live accessibility query returned a group for .nvmrc. The DOM trace records focus after each actual Tab press.',
+    'Give the changed-file list a keyboard selection model and open the selected file with Enter.',
+    [['review-keyboard-first-tab',[1143,706,1514,745],'The first Tab after the scope row lands in the commit-message field'],['review-tree-pointer',[1184,334,1516,428],'A pointer opens the replacement lines for the selected file']],
+    ['review-keyboard-first-tab','review-tree-keyboard','review-tree-pointer'])
+add(62,'P2','Accessibility','Review uses color alone to identify added and removed lines','Review · selected file diff','1526 × 820',
+    'The line-by-line change type disappears when the colored fills and overview strip cannot be distinguished.',
+    'Each changed line should have a visible change marker and an accessible addition or deletion label.',
+    'For the one-line replacement, the diff shows 26 followed by 30. Neither line includes a sign, a change-type label or generated leading content. The header supplies aggregate counts.',
+    'A reader who cannot distinguish the fills has to infer which value was removed and which replaced it.',
+    ['Open the uncommitted diff for .nvmrc after replacing 26 with 30.','Compare the file-level +1/−1 counts with the signs and labels on the actual rows.','Select the multi-hunk file and compare another set of added and removed rows.'],
+    'Both colored rows measured 20 px high. Their text was exactly 26 and 30. Both aria-label values were empty and neither row had generated before or after content.',
+    'The live DOM and screenshots record the red and green row backgrounds and matching strip. Git independently identifies 26 as deleted and 30 as added.',
+    'Render a stable + or − in a gutter and expose addition or deletion to assistive technology.',
+    [['review-diff-color-detail',[1188,337,1516,414],'The header has counts, but each colored data row contains only its value']],
+    ['review-diff-color-detail','review-diff-color-hunks'])
+add(63,'P2','Interaction','Review hides the contents of an untracked folder until it is staged','Review · untracked directories','1526 × 820',
+    'A new folder is presented as one selectable file. Opening it gives an empty diff and no way to inspect its contents within Review.',
+    'Untracked folders should expand into their individual files before staging, with added content available for inspection.',
+    'Both list and tree views showed plots as a single entry and displayed “No diff to show.” Staging the folder exposed autumn.txt and spring.txt. Selecting spring.txt then displayed its added line.',
+    'Reviewers have to change the index or leave the Review pane to inspect new files.',
+    ['In an ordinary Git workspace, add two new text files under a previously untracked folder.','Select the folder in the uncommitted list and tree.','Stage that disposable folder and open one of the resulting individual rows.'],
+    'Git listed two untracked files while Review showed one row and zero diff lines. After staging both files, Review displayed both names with +1 each. A separate four-file folder reproduced the empty pre-stage view.',
+    'The paired receipts include the actual Git porcelain output and a directory listing. The two-file control used an ordinary index without sparse checkout.',
+    'Enumerate untracked children for Review and show new-file content before staging.',
+    [['review-ordinary-tree',[1138,329,1516,495],'The untracked folder is selected and its detail reads No diff to show'],['review-ordinary-individual',[1139,330,1517,414],'After staging, spring.txt opens with its added content']],
+    ['review-ordinary-list','review-ordinary-tree','review-ordinary-staged','review-ordinary-individual','review-untracked-directory-tree'])
+add(64,'P2','Responsive','An open file preview pushes most of Review outside the window','Chats · file preview and Review side by side','1526 × 820, 1250 × 720 and 1100 × 720',
+    'Shrinking a chat with both file Preview and Review open moves the Review pane past the right edge. The shell offers no horizontal page scroll to reach the hidden controls.',
+    'Keep Review reachable by resizing the panes or offering an explicit way to switch between them at this width.',
+    'At 1100 px, only 25 px of the 280 px Review pane remained on screen. Stage all, Refresh tree and Close were outside the viewport. Closing Preview exposed a usable Review pane at the same width.',
+    'On a laptop-sized window the user loses the file diff and its actions while the pane is still open.',
+    ['Open a file preview in chat, then open a populated Review pane with ⌘G.','Resize the window from 1526 px to 1250 px and then 1100 px wide.','Close the preview and compare Review at 1100 px again.'],
+    'At 1100 px the pane spanned x = 1075–1355. At 1250 px it started at x = 1108 and ended at 1388. At 1100 px without Preview it fit between x = 749.9 and 1093. The document width stayed 1100 px.',
+    'Hit tests at the offscreen button centers failed. The same controls were hittable at full width. Existing ISSUE-051 concerns the workspace picker inside the composer.',
+    'Constrain adjacent pane widths to available space or switch one pane into a tab before its header actions leave the viewport.',
+    [['review-two-panes-1100',[1067,54,1099,655],'Only the leftmost 25 px of the Review pane fit in the window'],['review-review-alone-1100',[749,54,1094,149],'With Preview closed, the Review controls fit at the very same width']],
+    ['review-two-panes-wide','review-two-panes-1250','review-two-panes-1100','review-review-alone-1100'])
+add(65,'P2','Content','A rejected command is recorded as “Ran” in the collapsed transcript','Chat · tool approval and completed tool card','1526 × 820',
+    'After Reject, the persistent tool-card title implies that the proposed command executed.',
+    'The collapsed result should identify a rejected command without requiring the user to expand it.',
+    'The title said “Ran chmod 777 audit-permission.txt.” Its expanded output reported exit −1 and “BLOCKED: Command denied by user.” The disposable file still had mode 0600.',
+    'The transcript gives the user a false account of whether an operation they refused took effect.',
+    ['Ask the local fixture to propose a permission change on its inert test file.','Reject the approval request and read the resulting collapsed tool card.','Expand it and compare the status with the observed file permissions.'],
+    'The file had mode 0600 before and after rejection. The same row displayed the Ran title and a denial in its expanded body.',
+    'The installed gateway produced the denial and the renderer supplied the Ran title. The loopback provider only proposed the command and returned a fixed final reply.',
+    'Use the tool result to distinguish rejected, failed and executed actions in the collapsed title.',
+    [['review-denial-detail',[579,406,1104,566],'The Ran title and the explicit rejection appear in the same expanded card'],['review-denied-collapsed',[580,459,852,495],'The collapsed card shows only the Ran summary']],
+    ['review-approval-wide','review-denied-collapsed','review-denial-detail','review-local-requests'])
+add(66,'P2','Content','Last turn attributes pre-existing changes to a reply-only turn','Review · Last turn scope','1526 × 820',
+    'Last turn displays a working-tree edit that was already visible before the user sent the message.',
+    'The scope should show the changes attributable to the selected turn, or name the comparison it actually represents.',
+    'The local model returned one text reply and requested no tools. Last turn still listed requirements.txt and showed the exact +1/−2 change captured before the turn.',
+    'Someone checking what an agent changed can mistake their own uncommitted work for the agent’s result.',
+    ['Modify requirements.txt before the turn and inspect its Uncommitted diff.','Send a text-only prompt to the fixture and let it finish without tool calls.','Select Last turn and reopen requirements.txt.'],
+    'The pre-turn and post-turn file contents, SHA-256 and modification time matched. The file contained the marker garden-marked-before-this-turn in both captures. The turn receipt contains one reply and zero tool calls.',
+    'The working directory was the same ordinary Git fixture in both captures. The test establishes what the scope displayed for this controlled turn.',
+    'Track a working-tree baseline at turn start or narrow the scope to changes associated with that turn.',
+    [['review-lastturn-after',[1139,361,1516,496],'The reply-only turn still shows the earlier +1/−2 change'],['review-lastturn-before',[1139,331,1516,461],'The same marker was already visible before sending']],
+    ['review-lastturn-before','review-lastturn-after'])
+add(67,'P3','Content','Separated diff hunks have no line ranges or omitted-line count','Review · multi-hunk diff','1526 × 820',
+    'Two changes far apart in one source file are displayed as runs of context separated by one blank row. The rendered review supplies no source coordinates for either block.',
+    'Show a hunk range or an omitted-line count at each discontinuity so a reader can locate the changes.',
+    'The fixture has two seven-line Git hunks starting at lines 8 and 79. The end of the first block and the beginning of the second appear one blank row apart.',
+    'A reviewer cannot determine from the pane whether the changes are adjacent or dozens of lines apart.',
+    ['Change lines 11 and 82 of the same file while retaining the intervening source.','Open that file in Review and scroll through the transition between hunks.','Compare the rendered boundary with the two ranges returned by Git.'],
+    'Git reported ranges 8–14 and 79–85, omitting 64 intervening source lines. The renderer placed a 20 px blank row between the two blocks and displayed no range label.',
+    'The live DOM records the adjacent context rows and their y coordinates. The fixture receipt preserves both original Git hunk headers.',
+    'Render a range or a labeled 64-lines-omitted separator at the boundary.',
+    [['review-hunks-top',[1188,501,1515,575],'One blank row stands between source lines 14 and 79']],
+    ['review-hunks-top','review-hunks-bottom','review-git-hunks'],False)
+dest=t/'new-findings.json'
+rows=json.loads(dest.read_text());ids={r[0] for r in new};dest.write_text(json.dumps([r for r in rows if r[0] not in ids]+new,ensure_ascii=False,indent=2)+'\n')

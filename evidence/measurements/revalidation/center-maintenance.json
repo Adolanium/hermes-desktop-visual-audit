@@ -1,0 +1,55 @@
+{
+  "hash": "#/command-center?section=maintenance",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto pb-2",
+        "rect": [
+          646,
+          217,
+          768,
+          596
+        ],
+        "height": 588,
+        "scrollHeight": 666
+      }
+    ],
+    "headings": [
+      {
+        "title": "Maintenance",
+        "rect": [
+          646,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  }
+}

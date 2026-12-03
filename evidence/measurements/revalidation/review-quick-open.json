@@ -1,0 +1,37 @@
+{
+  "hash": "#/",
+  "outer": [
+    640,
+    168,
+    640,
+    241
+  ],
+  "inner": [
+    640,
+    168,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      640,
+      168
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 640
+  },
+  "fields": {
+    "placeholder": "Not connected — open Hermes to reconnect",
+    "disabled": true,
+    "selectDisabled": true,
+    "body": "›\nSend to\nCurrent chat\nNew session"
+  }
+}

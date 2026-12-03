@@ -1,0 +1,88 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          1281.3,
+          336.3,
+          95.3,
+          42
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Routines\n›",
+        "rect": [
+          1155,
+          427.2,
+          348,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Items",
+        "rect": [
+          1155,
+          525.5,
+          348,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Prompt snippets",
+        "rect": [
+          564,
+          251.7,
+          398,
+          33
+        ],
+        "font": "30px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          963.5,
+          249.2,
+          1,
+          1
+        ],
+        "contentWidth": 32,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

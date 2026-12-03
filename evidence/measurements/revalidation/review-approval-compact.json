@@ -1,0 +1,82 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          0,
+          89,
+          400,
+          513
+        ],
+        "height": 513,
+        "scrollHeight": 1035
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "controls": [
+    [
+      "BUTTON",
+      "",
+      "Running chmod 777 audit-permission.txt",
+      28,
+      260,
+      248,
+      16
+    ],
+    [
+      "BUTTON",
+      "",
+      "Reject",
+      95,
+      359,
+      61,
+      36
+    ],
+    [
+      "BUTTON",
+      "",
+      "Run ↵",
+      291,
+      359,
+      66,
+      36
+    ],
+    [
+      "BUTTON",
+      "",
+      "AUDIT-ASK-GATE Run the read-only version check in the disposable wor",
+      346,
+      348,
+      48,
+      7
+    ]
+  ]
+}

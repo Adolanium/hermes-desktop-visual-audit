@@ -1,5 +1,13 @@
 # ISSUE-041: Voice menu exposes developer configuration text and puts the disabled-reason line in its own clickable menu item
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · A disabled GPT-Live radio is followed by a separate non-disabled menuitem containing the explanation and config keys.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-041-annotated.png) · [voice-roles](../evidence/screenshots/original/R3-voice-roles.png) · [voice-roles measurements](../evidence/measurements/revalidation/voice-roles.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

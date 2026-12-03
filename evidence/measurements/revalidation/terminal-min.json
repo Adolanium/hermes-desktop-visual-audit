@@ -1,0 +1,62 @@
+{
+  "hash": "#/",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "",
+        "desc": "",
+        "rect": [
+          39,
+          437.8,
+          18,
+          16.8
+        ],
+        "contentWidth": 26,
+        "client": 18,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 truncate",
+        "desc": "",
+        "rect": [
+          28,
+          576.6,
+          11,
+          16.8
+        ],
+        "contentWidth": 29,
+        "client": 11,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 400
+  }
+}

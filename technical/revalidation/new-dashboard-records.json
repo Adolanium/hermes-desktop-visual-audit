@@ -1,0 +1,1169 @@
+[
+  {
+    "id": "ISSUE-049",
+    "sev": "P1",
+    "cat": "Responsive",
+    "scope": "SHARED",
+    "screen": "Agents \u203a New agent \u00b7 Connections \u203a Add MCP server",
+    "dims": "400 \u00d7 620; transition tested at 640 and 639 \u00d7 620",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "New Agent and Add MCP dialogs lose three quarters of their surface below 640 px",
+    "desc": "The compact layout expands the dialog to the viewport size, then shifts it upward and left by half its dimensions. Its title and form fields leave the window.",
+    "exp": "The entire sheet should be reachable at the supported minimum window size.",
+    "act": "At 400 \u00d7 620, only its lower-right 200 \u00d7 310 px quadrant is visible in the upper-left corner.",
+    "why": "A user cannot see or operate the ordinary creation form with the pointer.",
+    "steps": [
+      "Open Agents and select New agent.",
+      "With the dialog open, resize the window from 640 to 639 px wide.",
+      "Repeat in Connections with Add MCP server. Use Escape to cancel."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "At 640 \u00d7 620 the New Agent dialog is at (96, 46.5) and measures 448 \u00d7 527. At 639 \u00d7 620 its origin is (\u2212319.5, \u2212310) and at 400 \u00d7 620 it is (\u2212200, \u2212310).",
+    "tech": "The compact fixed dialog sets top and left to zero while retaining translate: \u221250% \u221250%. The independently styled New Routine sheet stays inside the viewport. A later disposable session reproduced left-edge clipping on the administrator-password dialog at 400 \u00d7 620. Send and Cancel each started at x = \u2212176 px.",
+    "fix": "Clear the centering translation when the sheet switches to edge anchoring. Keep the form body scrollable and the footer reachable.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-049-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-049-original.png",
+          "source": "R3-dialog-clipping-confirmed.png"
+        },
+        {
+          "file": "ISSUE-049-original-2.png",
+          "source": "R3-add-mcp-min.png"
+        },
+        {
+          "file": "ISSUE-049-original-3.png",
+          "source": "R3-review-password-compact.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-049-annotated.png",
+        "ISSUE-049-annotated-2.png",
+        "ISSUE-049-annotated-3.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-049-closeup.png",
+          "source": "R3-dialog-clipping-confirmed.png",
+          "box": [
+            0,
+            0,
+            221,
+            341
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/dialog-clipping-confirmed.json",
+      "revalidation/add-mcp-min.json",
+      "revalidation/review-password-compact.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-050",
+    "sev": "P2",
+    "cat": "Alignment",
+    "scope": "SHARED",
+    "screen": "Agents, Routines and Memory Graph \u00b7 collapsed navigation",
+    "dims": "400 \u00d7 620",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "The sidebar button covers the first letters of page headings",
+    "desc": "At compact widths the floating Show sidebar button occupies the same space as the page title. The first letter appears inside the button.",
+    "exp": "The title and the control that opens navigation should occupy separate space.",
+    "act": "Agents and Routines both paint their leading glyphs across the reveal button. Library places its button on a separate line.",
+    "why": "The header is difficult to read and the overlapping symbol obscures what opens the sidebar.",
+    "steps": [
+      "Open Agents in the main navigation.",
+      "Reduce the window to 400 px wide and inspect the first letter of Agents.",
+      "Open the sidebar and choose Routines to see the same collision."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "On Agents, the button occupies x=8\u201338, y=53\u201383. The title text range starts at (16, 53), giving a 22 \u00d7 30 px intersection of bounding boxes.",
+    "tech": "Hit testing at (23, 70) returns Show sidebar. The screenshot shows painted glyphs crossing the control. The button opens navigation on this route.",
+    "fix": "Reserve an inline button slot in the compact header or offset the heading by the button width and gap.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-050-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-050-original.png",
+          "source": "R3-agents-title-overlap.png"
+        },
+        {
+          "file": "ISSUE-050-original-2.png",
+          "source": "R3-routines-title-overlap.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-050-annotated.png",
+        "ISSUE-050-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-050-closeup.png",
+          "source": "R3-agents-title-overlap.png",
+          "box": [
+            0,
+            20,
+            117,
+            142
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/agents-title-overlap.json",
+      "revalidation/routines-title-overlap.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-051",
+    "sev": "P2",
+    "cat": "Sizing",
+    "scope": "SHARED",
+    "screen": "Conversation \u203a composer toolbar with both sidebars open",
+    "dims": "1024 \u00d7 700",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "The workspace picker collapses to an 8 px button in a three-pane chat",
+    "desc": "The composer keeps its workspace, approval, model and reasoning controls on one cramped row. The workspace button loses its name and most of its icon.",
+    "exp": "A compact toolbar should keep the project control identifiable and clickable, using another row or an overflow menu if needed.",
+    "act": "The workspace button measures 8 \u00d7 24 px. At normal width the same control shows a folder icon and the active directory name.",
+    "why": "The active working directory is difficult to verify before sending a request.",
+    "steps": [
+      "Open an existing chat with a workspace.",
+      "Open the right sidebar and resize the window to 1024 \u00d7 700.",
+      "Inspect the first control in the composer and compare it with the same chat at 1526 px wide."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The workspace button is at x=501 with width 8 and scrollWidth 19. The composer surface is 193.3 px wide.",
+    "tech": "The workspace button allows flex shrink. Its content overflows its box inside a clipped composer surface. This occurs with the model picker closed.",
+    "fix": "Give the workspace affordance a usable minimum width and reflow or group secondary controls as the chat column narrows.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-051-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-051-original.png",
+          "source": "R3-workspace-button-clipped.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-051-annotated.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-051-closeup.png",
+          "source": "R3-workspace-button-clipped.png",
+          "box": [
+            477,
+            494,
+            535,
+            588
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/workspace-button-clipped.json",
+      "revalidation/conversation-pane-1024.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-052",
+    "sev": "P2",
+    "cat": "Overflow",
+    "scope": "SHARED",
+    "screen": "Command Center \u203a System \u203a Recent logs",
+    "dims": "400 \u00d7 620",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "Log filters and search are clipped beyond the Command Center window",
+    "desc": "The log grid allows a child to grow beyond its track. The filter bar follows the wide log content past the window edge.",
+    "exp": "Filter controls should wrap within the visible panel. Long log lines can scroll inside the log viewer.",
+    "act": "At minimum width the user sees the Recent logs heading and clipped lines. The log-search field starts 236 px beyond the right edge.",
+    "why": "Users lose pointer access to the controls needed to locate a specific log entry.",
+    "steps": [
+      "Open the command palette and choose System under Command Center, or choose Usage and switch to System.",
+      "Resize the window to 400 \u00d7 620 and inspect Recent logs.",
+      "Widen the window and compare the filter row."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The grid track measures 336 px, its log child 758 px, and the main container 400 px with scrollWidth 790. The search input begins at x=636.",
+    "tech": "The main container uses overflow:hidden. The horizontal overflow includes the toolbar on the same grid item as the log.",
+    "fix": "Allow the grid child to shrink, constrain the log body separately and wrap the filter and search controls.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-052-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-052-original.png",
+          "source": "R3-system-log-filters.png"
+        },
+        {
+          "file": "ISSUE-052-original-2.png",
+          "source": "R3-center-system.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-052-annotated.png",
+        "ISSUE-052-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-052-closeup.png",
+          "source": "R3-system-log-filters.png",
+          "box": [
+            9,
+            252,
+            400,
+            357
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/system-log-filters.json",
+      "revalidation/center-system.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-053",
+    "sev": "P3",
+    "cat": "Content",
+    "scope": "SHARED",
+    "screen": "Command Center \u203a Chats \u203a search",
+    "dims": "400 \u00d7 620 and 1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "The Command Center chat filter promises views and actions it cannot find",
+    "desc": "The field uses the global command palette\u2019s placeholder even though its results are limited to chat records.",
+    "exp": "The placeholder should describe the searchable records, or the field should provide the views and actions it advertises.",
+    "act": "The known action Keyboard shortcuts returns no matching results. A chat-title fragment returns the expected chat. The same action appears in global Search.",
+    "why": "Users can conclude that an available command is missing or try the wrong search repeatedly.",
+    "steps": [
+      "Open Command Center \u203a Chats and read the empty search field.",
+      "Enter Keyboard shortcuts, then replace it with a fragment of an existing chat title.",
+      "Repeat Keyboard shortcuts in the global command palette."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The 336 px compact field displays \u201cSearch chats, views, and actions\u201d. The settled action query yields zero results. The chat-title positive control yields one.",
+    "tech": "The mismatch occurs in the inline list filter. Both comparison queries were entered through the UI.",
+    "fix": "Use a chat-specific placeholder such as \u201cSearch chats\u201d or expose command results here.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-053-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-053-original.png",
+          "source": "R3-center-search-promise.png"
+        },
+        {
+          "file": "ISSUE-053-original-2.png",
+          "source": "R3-center-search-action.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-053-annotated.png",
+        "ISSUE-053-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-053-closeup.png",
+          "source": "R3-center-search-promise.png",
+          "box": [
+            10,
+            127,
+            392,
+            231
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/center-search-promise.json",
+      "revalidation/center-search-match.json",
+      "revalidation/global-search-action.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-054",
+    "sev": "P2",
+    "cat": "Other",
+    "scope": "SHARED",
+    "screen": "Command Center \u203a Usage \u203a Daily tokens",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "The daily token chart compresses a missing calendar day without marking the gap",
+    "desc": "The chart gives every recorded date an equal-width bar and labels only its endpoints. A skipped date takes up no space, so elapsed time is distorted.",
+    "exp": "Daily positions should preserve calendar spacing or each plotted bar should identify its date on a categorical axis.",
+    "act": "November 28 and November 30 are adjacent. Their centers are the same distance apart as November 30 and December 1.",
+    "why": "The largest bar can be attributed to the wrong day when the reader follows the date axis.",
+    "steps": [
+      "Open Command Center \u203a Usage with activity on nonconsecutive days.",
+      "Inspect the endpoints and compare adjacent bar dates.",
+      "Switch between 7d and 30d with the same activity range."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The five bar start positions are 646, 799.8, 953.6, 1107.4 and 1261.2 px. Their dates are Nov 28, Nov 30, Dec 1, Dec 2 and Dec 3.",
+    "tech": "The native title on each rendered bar supplies its date and totals. The UI provides no indication of whether Nov 29 is zero or missing data.",
+    "fix": "Use calendar-day buckets, represent missing data explicitly, or label each categorical bar.",
+    "ev": [],
+    "close": [],
+    "video": [],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-054-original.png",
+          "source": "R3-usage-missing-day.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-054-annotated.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-054-closeup.png",
+          "source": "R3-usage-missing-day.png",
+          "box": [
+            623,
+            250,
+            1440,
+            475
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/usage-missing-day.json",
+      "revalidation/usage-week.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-055",
+    "sev": "P2",
+    "cat": "Accessibility",
+    "scope": "SHARED",
+    "screen": "Memory Graph \u203a populated graph canvas",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "Memory Graph node labels are available on hover and absent from keyboard navigation",
+    "desc": "Pointing at the white skill node reveals its name and its relationship to a memory. There is no equivalent node focus target or accessible list in the graph.",
+    "exp": "Keyboard and assistive-technology users should be able to discover the same nodes, labels and relationships.",
+    "act": "Tab visits playback, the timeline, import/export, close and the global navigation. It returns to playback without visiting a single node.",
+    "why": "A keyboard-only user can operate the timeline while missing the information the graph exists to show.",
+    "steps": [
+      "Open the command palette and choose Memory Graph with existing graph data.",
+      "Point at a visible node and observe the label.",
+      "Move the pointer away and press Tab through a complete cycle."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "An 18-step trace includes a complete 13-stop cycle. The canvas has no individual node controls in the renderer accessibility tree.",
+    "tech": "The pointed node and connected label are drawn on the canvas. The graph exposes a semantic timeline slider and real buttons, which provides a control case for the accessibility-tree inspection.",
+    "fix": "Expose a keyboard-operable node list or a navigable graph with accessible names and relationship descriptions.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-055-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-055-original.png",
+          "source": "R3-graph-pointer-label.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-055-annotated.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-055-closeup.png",
+          "source": "R3-graph-pointer-label.png",
+          "box": [
+            561,
+            389,
+            839,
+            597
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/graph-focus-path.json",
+      "revalidation/graph-pointer-label.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-056",
+    "sev": "P2",
+    "cat": "Responsive",
+    "scope": "SHARED",
+    "screen": "Chats \u203a integrated Terminal \u203a compact split view",
+    "dims": "400 \u00d7 620",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "The terminal split leaves only 40 px for composing a message",
+    "desc": "The terminal stays beside the chat at the minimum window width. The chat becomes a narrow strip even with the conversation list hidden.",
+    "exp": "At small widths the terminal should open as a separate view or overlay and preserve a useful editing width.",
+    "act": "The message editor is 40 px wide. The placeholder, toolbar and Send label are clipped, while an idle shell occupies most of the window.",
+    "why": "A user working with both surfaces cannot read or compose a normal line of text in the chat.",
+    "steps": [
+      "Open Chats and choose Toggle terminal in the command palette. Dismiss the palette.",
+      "Resize the window to 400 \u00d7 620.",
+      "Hide the terminal and compare the available editing area."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The composer dock is 66 px wide and the editor is 40 px wide at x=24. The terminal text surface alone measures 272 px.",
+    "tech": "The reduced space affects the entire chat. The earlier workspace-button finding concerns toolbar allocation within a three-pane conversation. No command was entered in the terminal.",
+    "fix": "Set a minimum useful width for the chat and switch terminal presentation before that width is crossed.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-056-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-056-original.png",
+          "source": "R3-terminal-composer-collapse.png"
+        },
+        {
+          "file": "ISSUE-056-original-2.png",
+          "source": "R3-terminal-closed-min.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-056-annotated.png",
+        "ISSUE-056-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-056-closeup.png",
+          "source": "R3-terminal-composer-collapse.png",
+          "box": [
+            0,
+            393,
+            100,
+            620
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/terminal-composer-collapse.json",
+      "revalidation/terminal-closed-min.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-057",
+    "sev": "P2",
+    "cat": "Accessibility",
+    "scope": "SHARED",
+    "screen": "Classic Settings \u203a compact title bar",
+    "dims": "400 \u00d7 620",
+    "theme": "Mono \u00b7 Light \u00b7 Blue \u00b7 Classic shell \u00b7 Advanced",
+    "title": "Classic Settings exposes three unnamed configuration buttons",
+    "desc": "The three configuration icons gain tooltips on hover. At rest, none has an accessible name in the renderer accessibility tree.",
+    "exp": "Export, Import and Reset should expose their names before hover and whenever keyboard or assistive technology reaches them.",
+    "act": "All three controls are focusable unnamed buttons at rest. Hover adds an accessible description for each. The adjacent Close settings button has a name at rest.",
+    "why": "Someone navigating a list of buttons cannot distinguish export from import or reset.",
+    "steps": [
+      "Use the Classic interface by turning off Redesigned interface in Appearance.",
+      "At 400 \u00d7 620, open Settings and move the pointer into the body.",
+      "Inspect the title-bar buttons in the accessibility tree. Hover the export, import and reset icons in turn."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The three 24 \u00d7 24 px buttons start at x=227, 255 and 283 near y=52. Their names are empty. The hovered descriptions read Export config, Import config and Reset to defaults.",
+    "tech": "CDP queried the AX node at each button center. The tooltip adds describedby on hover, while the button name remains empty. No configuration action was activated.",
+    "fix": "Give each icon button a stable accessible name using its existing action label.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-057-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-057-original.png",
+          "source": "R3-mode-classic-toolbar-rest.png"
+        },
+        {
+          "file": "ISSUE-057-original-2.png",
+          "source": "R3-mode-classic-toolbar-295.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-057-annotated.png",
+        "ISSUE-057-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-057-closeup.png",
+          "source": "R3-mode-classic-toolbar-rest.png",
+          "box": [
+            204,
+            19,
+            331,
+            111
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/mode-classic-toolbar-rest.json",
+      "revalidation/mode-classic-toolbar-239.json",
+      "revalidation/mode-classic-toolbar-267.json",
+      "revalidation/mode-classic-toolbar-295.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-058",
+    "sev": "P2",
+    "cat": "Overflow",
+    "scope": "SHARED",
+    "screen": "Classic chat \u203a Advanced status bar",
+    "dims": "800 \u00d7 620 and 400 \u00d7 620",
+    "theme": "Mono \u00b7 Light \u00b7 Blue \u00b7 Classic shell \u00b7 Advanced",
+    "title": "Classic status bar cuts off the build number and its trailing indicator",
+    "desc": "The right-hand status group keeps the full-width version button inside a container that clips its trailing text.",
+    "exp": "The build label and its trailing indicator should remain readable or be represented by a clearly accessible compact control.",
+    "act": "At 400 px the build label loses the build number and the (+2) suffix. The same footer shows the entire label at 800 px.",
+    "why": "The user cannot read the running build or the trailing status indicator at the narrow supported window size.",
+    "steps": [
+      "Switch to Advanced interface mode and turn off Redesigned interface.",
+      "Open an existing chat and display the full status bar.",
+      "Resize from 800 \u00d7 620 to 400 \u00d7 620 and compare the bottom-right version button."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The 125.3 px version button spans x=325.6\u2013450.9. Its clipping parent ends at x=396. About 55 px of the button extend past that edge.",
+    "tech": "The group has overflow-x: clip, clientWidth 222 and scrollWidth 277. The document itself has no horizontal scrollbar.",
+    "fix": "Use a compact status arrangement with an accessible overflow control or shorten lower-priority fields before clipping the version.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-058-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-058-original.png",
+          "source": "R3-mode-classic-footer-min.png"
+        },
+        {
+          "file": "ISSUE-058-original-2.png",
+          "source": "R3-mode-classic-footer-wide.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-058-annotated.png",
+        "ISSUE-058-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-058-closeup.png",
+          "source": "R3-mode-classic-footer-min.png",
+          "box": [
+            299,
+            566,
+            400,
+            620
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/mode-classic-footer-min.json",
+      "revalidation/mode-classic-footer-wide.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-059",
+    "sev": "P2",
+    "cat": "Accessibility",
+    "scope": "SHARED",
+    "screen": "Classic Settings \u203a keyboard navigation",
+    "dims": "400 \u00d7 620",
+    "theme": "Mono \u00b7 Light \u00b7 Blue \u00b7 Classic shell \u00b7 Advanced",
+    "title": "Keyboard focus leaves Classic Settings and moves behind its backdrop",
+    "desc": "Classic Settings visually covers the chat. Tabbing through the settings controls moves focus into the covered chat tab strip and footer.",
+    "exp": "Keep keyboard focus in Settings and its search control until the user closes the overlay.",
+    "act": "After the Settings search control, Tab focused Scroll tabs left behind the backdrop. A separate run reached the underlying chat tab, new-session button, backend, workspace, approval mode and version.",
+    "why": "The visible focus indicator is lost and keyboard actions can target the wrong part of the app.",
+    "steps": [
+      "Open an existing chat in Classic with Advanced enabled and resize to 400 \u00d7 620.",
+      "Open Settings using its gear and repeatedly press Tab without closing Settings.",
+      "Continue past the floating Settings search. Inspect which control has focus and whether its center is covered."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The first confirmed background focus target was a 24 \u00d7 24 px chat tab-strip button at (122, 5). Its center hit the overlay. A separate 24-key sequence also reached seven covered background controls.",
+    "tech": "The test used real Tab events and read document.activeElement and elementFromPoint. No dialog or aria-modal element was present in the observed open Settings state.",
+    "fix": "Use dialog semantics, make the covered application inert, and wrap focus across Settings and its search control.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-059-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-059-original.png",
+          "source": "R3-mode-classic-focus-escape.png"
+        },
+        {
+          "file": "ISSUE-059-original-2.png",
+          "source": "R3-mode-classic-tab-9.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-059-annotated.png",
+        "ISSUE-059-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-059-closeup.png",
+          "source": "R3-mode-classic-focus-escape.png",
+          "box": [
+            99,
+            0,
+            172,
+            64
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/mode-classic-focus-escape.json",
+      "revalidation/mode-classic-focus-path.json",
+      "revalidation/mode-classic-tab-9.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-060",
+    "sev": "P2",
+    "cat": "Accessibility",
+    "scope": "SHARED",
+    "screen": "Memory Graph \u203a dated rings",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Light and Dark \u00b7 Blue \u00b7 Advanced",
+    "title": "Memory Graph date labels have less than 1.8:1 visible contrast in both appearances",
+    "desc": "The dates that identify the graph rings are painted in very faint text. The outer two dates almost blend into their backgrounds in Light and Dark.",
+    "exp": "Ring dates should remain legible at the default zoom in either appearance.",
+    "act": "The maximum contrast between any two rendered pixels in each tested Light label was 1.73:1. The corresponding Dark label crops topped out at 1.57:1 and 1.59:1.",
+    "why": "Users need these labels to connect the positions of memories with calendar dates. The date for the selected timeline position does not identify each ring.",
+    "steps": [
+      "Select Mono and Light in Settings \u203a Appearance.",
+      "Open Memory Graph with dated history and inspect the Dec 1 and Dec 2 ring labels at native scale.",
+      "Switch to Dark and repeat at the same dimensions."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "In the 1526 \u00d7 820 source, the two text crops occupy x=830\u2013890 at y=238\u2013252 and 307\u2013320. Light pixels ranged from RGB 196,196,196 to 254,254,254. A second Light run returned the same result.",
+    "tech": "Measurements use the darkest and lightest pixels inside the native screenshot text crops. This bounds the visible contrast of the rasterized labels and includes antialiasing. The graph is painted on a canvas. ISSUE-055 separately covers keyboard access to the nodes.",
+    "fix": "Increase the text opacity or use a stronger theme-aware foreground for the date labels. Check the rendered result against each label backing.",
+    "ev": [],
+    "close": [],
+    "video": [],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-060-original.png",
+          "source": "R3-mode-light-graph-ring-labels.png"
+        },
+        {
+          "file": "ISSUE-060-original-2.png",
+          "source": "R3-mode-dark-graph-ring-labels.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-060-annotated.png",
+        "ISSUE-060-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-060-closeup.png",
+          "source": "R3-mode-light-graph-ring-labels.png",
+          "box": [
+            803,
+            205,
+            918,
+            354
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/mode-light-graph-ring-labels.json",
+      "revalidation/mode-light-graph-advanced.json",
+      "revalidation/mode-dark-graph-ring-labels.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-061",
+    "sev": "P2",
+    "cat": "Accessibility",
+    "scope": "SHARED",
+    "screen": "Review \u00b7 changed-file tree",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "Keyboard navigation skips every changed file in Review",
+    "desc": "The changed-file rows respond to a pointer. Tab passes directly from the last scope button to the commit-message field.",
+    "exp": "Keyboard users should be able to select a changed file and open its diff.",
+    "act": "The file rows are outside sequential focus. The accessibility tree exposes the sampled .nvmrc row as a group. The next six Tab presses reached the commit field, Generate commit message, the agent PR action and then main navigation.",
+    "why": "Keyboard users can reach the controls for committing the changes before they can inspect a single file.",
+    "steps": [
+      "Open a disposable chat in a changed Git workspace and open Review with \u2318G.",
+      "Move focus to Last turn in the scope row, leave the pointer outside the tree, then press Tab.",
+      "Compare the resulting focus with clicking a filename."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The sampled file row was 24 px tall and had tabIndex \u22121. Clicking .nvmrc opened its +1/\u22121 diff. The focus jump also reproduced in a second workspace.",
+    "tech": "The live accessibility query returned a group for .nvmrc. The DOM trace records focus after each actual Tab press.",
+    "fix": "Give the changed-file list a keyboard selection model and open the selected file with Enter.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-061-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-061-original.png",
+          "source": "R3-review-keyboard-first-tab.png"
+        },
+        {
+          "file": "ISSUE-061-original-2.png",
+          "source": "R3-review-tree-pointer.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-061-annotated.png",
+        "ISSUE-061-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-061-closeup.png",
+          "source": "R3-review-keyboard-first-tab.png",
+          "box": [
+            1123,
+            676,
+            1526,
+            777
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/review-keyboard-first-tab.json",
+      "revalidation/review-tree-keyboard.json",
+      "revalidation/review-tree-pointer.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-062",
+    "sev": "P2",
+    "cat": "Accessibility",
+    "scope": "SHARED",
+    "screen": "Review \u00b7 selected file diff",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "Review uses color alone to identify added and removed lines",
+    "desc": "The line-by-line change type disappears when the colored fills and overview strip cannot be distinguished.",
+    "exp": "Each changed line should have a visible change marker and an accessible addition or deletion label.",
+    "act": "For the one-line replacement, the diff shows 26 followed by 30. Neither line includes a sign, a change-type label or generated leading content. The header supplies aggregate counts.",
+    "why": "A reader who cannot distinguish the fills has to infer which value was removed and which replaced it.",
+    "steps": [
+      "Open the uncommitted diff for .nvmrc after replacing 26 with 30.",
+      "Compare the file-level +1/\u22121 counts with the signs and labels on the actual rows.",
+      "Select the multi-hunk file and compare another set of added and removed rows."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "Both colored rows measured 20 px high. Their text was exactly 26 and 30. Both aria-label values were empty and neither row had generated before or after content.",
+    "tech": "The live DOM and screenshots record the red and green row backgrounds and matching strip. Git independently identifies 26 as deleted and 30 as added.",
+    "fix": "Render a stable + or \u2212 in a gutter and expose addition or deletion to assistive technology.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-062-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-062-original.png",
+          "source": "R3-review-diff-color-detail.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-062-annotated.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-062-closeup.png",
+          "source": "R3-review-diff-color-detail.png",
+          "box": [
+            1168,
+            307,
+            1526,
+            446
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/review-diff-color-detail.json",
+      "revalidation/review-diff-color-hunks.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-063",
+    "sev": "P2",
+    "cat": "Interaction",
+    "scope": "SHARED",
+    "screen": "Review \u00b7 untracked directories",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "Review hides the contents of an untracked folder until it is staged",
+    "desc": "A new folder is presented as one selectable file. Opening it gives an empty diff and no way to inspect its contents within Review.",
+    "exp": "Untracked folders should expand into their individual files before staging, with added content available for inspection.",
+    "act": "Both list and tree views showed plots as a single entry and displayed \u201cNo diff to show.\u201d Staging the folder exposed autumn.txt and spring.txt. Selecting spring.txt then displayed its added line.",
+    "why": "Reviewers have to change the index or leave the Review pane to inspect new files.",
+    "steps": [
+      "In an ordinary Git workspace, add two new text files under a previously untracked folder.",
+      "Select the folder in the uncommitted list and tree.",
+      "Stage that disposable folder and open one of the resulting individual rows."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "Git listed two untracked files while Review showed one row and zero diff lines. After staging both files, Review displayed both names with +1 each. A separate four-file folder reproduced the empty pre-stage view.",
+    "tech": "The paired receipts include the actual Git porcelain output and a directory listing. The two-file control used an ordinary index without sparse checkout.",
+    "fix": "Enumerate untracked children for Review and show new-file content before staging.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-063-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-063-original.png",
+          "source": "R3-review-ordinary-tree.png"
+        },
+        {
+          "file": "ISSUE-063-original-2.png",
+          "source": "R3-review-ordinary-individual.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-063-annotated.png",
+        "ISSUE-063-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-063-closeup.png",
+          "source": "R3-review-ordinary-tree.png",
+          "box": [
+            1118,
+            299,
+            1526,
+            527
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/review-ordinary-list.json",
+      "revalidation/review-ordinary-tree.json",
+      "revalidation/review-ordinary-staged.json",
+      "revalidation/review-ordinary-individual.json",
+      "revalidation/review-untracked-directory-tree.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-064",
+    "sev": "P2",
+    "cat": "Responsive",
+    "scope": "SHARED",
+    "screen": "Chats \u00b7 file preview and Review side by side",
+    "dims": "1526 \u00d7 820, 1250 \u00d7 720 and 1100 \u00d7 720",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "An open file preview pushes most of Review outside the window",
+    "desc": "Shrinking a chat with both file Preview and Review open moves the Review pane past the right edge. The shell offers no horizontal page scroll to reach the hidden controls.",
+    "exp": "Keep Review reachable by resizing the panes or offering an explicit way to switch between them at this width.",
+    "act": "At 1100 px, only 25 px of the 280 px Review pane remained on screen. Stage all, Refresh tree and Close were outside the viewport. Closing Preview exposed a usable Review pane at the same width.",
+    "why": "On a laptop-sized window the user loses the file diff and its actions while the pane is still open.",
+    "steps": [
+      "Open a file preview in chat, then open a populated Review pane with \u2318G.",
+      "Resize the window from 1526 px to 1250 px and then 1100 px wide.",
+      "Close the preview and compare Review at 1100 px again."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "At 1100 px the pane spanned x = 1075\u20131355. At 1250 px it started at x = 1108 and ended at 1388. At 1100 px without Preview it fit between x = 749.9 and 1093. The document width stayed 1100 px.",
+    "tech": "Hit tests at the offscreen button centers failed. The same controls were hittable at full width. Existing ISSUE-051 concerns the workspace picker inside the composer.",
+    "fix": "Constrain adjacent pane widths to available space or switch one pane into a tab before its header actions leave the viewport.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-064-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-064-original.png",
+          "source": "R3-review-two-panes-1100.png"
+        },
+        {
+          "file": "ISSUE-064-original-2.png",
+          "source": "R3-review-review-alone-1100.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-064-annotated.png",
+        "ISSUE-064-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-064-closeup.png",
+          "source": "R3-review-two-panes-1100.png",
+          "box": [
+            1047,
+            24,
+            1100,
+            687
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/review-two-panes-wide.json",
+      "revalidation/review-two-panes-1250.json",
+      "revalidation/review-two-panes-1100.json",
+      "revalidation/review-review-alone-1100.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-065",
+    "sev": "P2",
+    "cat": "Content",
+    "scope": "SHARED",
+    "screen": "Chat \u00b7 tool approval and completed tool card",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "A rejected command is recorded as \u201cRan\u201d in the collapsed transcript",
+    "desc": "After Reject, the persistent tool-card title implies that the proposed command executed.",
+    "exp": "The collapsed result should identify a rejected command without requiring the user to expand it.",
+    "act": "The title said \u201cRan chmod 777 audit-permission.txt.\u201d Its expanded output reported exit \u22121 and \u201cBLOCKED: Command denied by user.\u201d The disposable file still had mode 0600.",
+    "why": "The transcript gives the user a false account of whether an operation they refused took effect.",
+    "steps": [
+      "Ask the local fixture to propose a permission change on its inert test file.",
+      "Reject the approval request and read the resulting collapsed tool card.",
+      "Expand it and compare the status with the observed file permissions."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The file had mode 0600 before and after rejection. The same row displayed the Ran title and a denial in its expanded body.",
+    "tech": "The installed gateway produced the denial and the renderer supplied the Ran title. The loopback provider only proposed the command and returned a fixed final reply.",
+    "fix": "Use the tool result to distinguish rejected, failed and executed actions in the collapsed title.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-065-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-065-original.png",
+          "source": "R3-review-denial-detail.png"
+        },
+        {
+          "file": "ISSUE-065-original-2.png",
+          "source": "R3-review-denied-collapsed.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-065-annotated.png",
+        "ISSUE-065-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-065-closeup.png",
+          "source": "R3-review-denial-detail.png",
+          "box": [
+            559,
+            376,
+            1126,
+            598
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/review-approval-wide.json",
+      "revalidation/review-denied-collapsed.json",
+      "revalidation/review-denial-detail.json",
+      "revalidation/review-local-requests.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-066",
+    "sev": "P2",
+    "cat": "Content",
+    "scope": "SHARED",
+    "screen": "Review \u00b7 Last turn scope",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Green",
+    "title": "Last turn attributes pre-existing changes to a reply-only turn",
+    "desc": "Last turn displays a working-tree edit that was already visible before the user sent the message.",
+    "exp": "The scope should show the changes attributable to the selected turn, or name the comparison it actually represents.",
+    "act": "The local model returned one text reply and requested no tools. Last turn still listed requirements.txt and showed the exact +1/\u22122 change captured before the turn.",
+    "why": "Someone checking what an agent changed can mistake their own uncommitted work for the agent\u2019s result.",
+    "steps": [
+      "Modify requirements.txt before the turn and inspect its Uncommitted diff.",
+      "Send a text-only prompt to the fixture and let it finish without tool calls.",
+      "Select Last turn and reopen requirements.txt."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "The pre-turn and post-turn file contents, SHA-256 and modification time matched. The file contained the marker garden-marked-before-this-turn in both captures. The turn receipt contains one reply and zero tool calls.",
+    "tech": "The working directory was the same ordinary Git fixture in both captures. The test establishes what the scope displayed for this controlled turn.",
+    "fix": "Track a working-tree baseline at turn start or narrow the scope to changes associated with that turn.",
+    "ev": [],
+    "close": [],
+    "video": [
+      "ISSUE-066-reproduction.mp4"
+    ],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-066-original.png",
+          "source": "R3-review-lastturn-after.png"
+        },
+        {
+          "file": "ISSUE-066-original-2.png",
+          "source": "R3-review-lastturn-before.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-066-annotated.png",
+        "ISSUE-066-annotated-2.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-066-closeup.png",
+          "source": "R3-review-lastturn-after.png",
+          "box": [
+            1119,
+            331,
+            1526,
+            528
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/review-lastturn-before.json",
+      "revalidation/review-lastturn-after.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  },
+  {
+    "id": "ISSUE-067",
+    "sev": "P3",
+    "cat": "Content",
+    "scope": "SHARED",
+    "screen": "Review \u00b7 multi-hunk diff",
+    "dims": "1526 \u00d7 820",
+    "theme": "Mono \u00b7 Dark \u00b7 Blue",
+    "title": "Separated diff hunks have no line ranges or omitted-line count",
+    "desc": "Two changes far apart in one source file are displayed as runs of context separated by one blank row. The rendered review supplies no source coordinates for either block.",
+    "exp": "Show a hunk range or an omitted-line count at each discontinuity so a reader can locate the changes.",
+    "act": "The fixture has two seven-line Git hunks starting at lines 8 and 79. The end of the first block and the beginning of the second appear one blank row apart.",
+    "why": "A reviewer cannot determine from the pane whether the changes are adjacent or dozens of lines apart.",
+    "steps": [
+      "Change lines 11 and 82 of the same file while retaining the intervening source.",
+      "Open that file in Review and scroll through the transition between hunks.",
+      "Compare the rendered boundary with the two ranges returned by Git."
+    ],
+    "freq": "State-dependent; observed on the installed macOS build",
+    "meas": "Git reported ranges 8\u201314 and 79\u201385, omitting 64 intervening source lines. The renderer placed a 20 px blank row between the two blocks and displayed no range label.",
+    "tech": "The live DOM records the adjacent context rows and their y coordinates. The fixture receipt preserves both original Git hunk headers.",
+    "fix": "Render a range or a labeled 64-lines-omitted separator at the boundary.",
+    "ev": [],
+    "close": [],
+    "video": [],
+    "man": {
+      "original": [
+        {
+          "file": "ISSUE-067-original.png",
+          "source": "R3-review-hunks-top.png"
+        }
+      ],
+      "annotated": [
+        "ISSUE-067-annotated.png"
+      ],
+      "closeup": [
+        {
+          "file": "ISSUE-067-closeup.png",
+          "source": "R3-review-hunks-top.png",
+          "box": [
+            1168,
+            471,
+            1526,
+            607
+          ]
+        }
+      ]
+    },
+    "meas_files": [
+      "revalidation/review-hunks-top.json",
+      "revalidation/review-hunks-bottom.json",
+      "revalidation/review-git-hunks.json"
+    ],
+    "version": "0.23.6+1294",
+    "status": "New"
+  }
+]

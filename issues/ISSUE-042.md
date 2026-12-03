@@ -1,5 +1,13 @@
 # ISSUE-042: "What's new" lists raw commit messages (chore/refactor/perf prefixes, internal plan IDs), and the update toast floats above the modal backdrop
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The production update dialog showed five notes, three with internal salvage references. The earlier chore/refactor/perf prefixes were absent from those five. The Update ready toast remained above the modal backdrop and received the pointer hit at the sampled point (stack levels 200 and 120).
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-042-annotated.png) · [remaining-update-overlay](../evidence/screenshots/original/R3-remaining-update-overlay.png) · [remaining-update-overlay measurements](../evidence/measurements/revalidation/remaining-update-overlay.json) · [remaining-release-notes](../evidence/screenshots/original/R3-remaining-release-notes.png) · [remaining-release-notes measurements](../evidence/measurements/revalidation/remaining-release-notes.json) · [Current recording](../evidence/videos/ISSUE-042-043-update-recheck.mp4) · [Dialog copy, stacking and hit test](../evidence/measurements/revalidation/remaining-update-overlay.json) · [Six-issue follow-up](../inventory/remaining-issue-validation.md) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

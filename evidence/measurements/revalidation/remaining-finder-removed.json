@@ -1,0 +1,103 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "textarea",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          729,
+          471,
+          1,
+          1
+        ],
+        "contentWidth": 2418,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "drops": [
+      {
+        "trusted": true,
+        "names": [
+          "audit-swatch.png"
+        ]
+      },
+      {
+        "trusted": true,
+        "names": [
+          "short-note.txt"
+        ]
+      },
+      {
+        "trusted": true,
+        "names": [
+          "long-note-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-end.txt"
+        ]
+      }
+    ],
+    "draft": "/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/short-note.txt /Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/long-note-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-end.txt",
+    "references": [
+      [
+        "file",
+        "/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/short-note.txt"
+      ],
+      [
+        "file",
+        "/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/long-note-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-visual-audit-end.txt"
+      ]
+    ],
+    "lineTops": [
+      361,
+      383,
+      406,
+      428,
+      451
+    ],
+    "chipBounds": null,
+    "removeBounds": null,
+    "tooltips": [],
+    "editor": [
+      730,
+      360.0234375,
+      600,
+      111.953125
+    ],
+    "screenOrigin": [
+      0,
+      30
+    ]
+  },
+  "filename": "audit-swatch_8790cf.png",
+  "sourceSha256": "e0b102a973d5f0c34e7a1d52e4261ae5a34541d0c31110a177b1e2ee1041f9d9",
+  "copyAfterRemovalSha256": "e0b102a973d5f0c34e7a1d52e4261ae5a34541d0c31110a177b1e2ee1041f9d9"
+}

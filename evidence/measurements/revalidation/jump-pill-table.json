@@ -1,0 +1,78 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    1024,
+    700,
+    0,
+    30
+  ],
+  "inner": [
+    1024,
+    700,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1024,
+      700
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          51,
+          476,
+          624
+        ],
+        "height": 624,
+        "scrollHeight": 3087
+      }
+    ],
+    "headings": [
+      {
+        "title": "Rendering Check",
+        "rect": [
+          577,
+          249.8,
+          404,
+          20.9
+        ],
+        "font": "16.1px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1024
+  },
+  "data": [
+    4,
+    {
+      "x": 578,
+      "y": 358.890625,
+      "width": 402,
+      "height": 127.3125,
+      "top": 358.890625,
+      "right": 980,
+      "bottom": 486.203125,
+      "left": 578
+    },
+    {
+      "x": 721.7890625,
+      "y": 471,
+      "width": 114.421875,
+      "height": 32,
+      "top": 471,
+      "right": 836.2109375,
+      "bottom": 503,
+      "left": 721.7890625
+    }
+  ]
+}

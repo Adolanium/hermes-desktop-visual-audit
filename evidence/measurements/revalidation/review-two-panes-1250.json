@@ -1,0 +1,997 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    1250,
+    720,
+    0,
+    30
+  ],
+  "inner": [
+    1250,
+    720,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1250,
+      720
+    ],
+    "scrolls": [
+      {
+        "typ": "pre",
+        "cls": "max-h-32 overflow-y-auto overscroll-contain whitespace-pre-wrap wrap-break-word font-mono ",
+        "rect": [
+          554,
+          501.5,
+          36.6,
+          128
+        ],
+        "height": 128,
+        "scrollHeight": 3146
+      }
+    ],
+    "headings": [],
+    "outside": [
+      {
+        "typ": "div",
+        "desc": "Review",
+        "cls": "group/tab relative flex shrink-0 items-center border-transparent bg-(--tab-bg) text-[0.687",
+        "rect": [
+          1230,
+          15,
+          95.7,
+          32
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Close",
+        "cls": "grid w-(--pane-tab-close-width) cursor-pointer place-items-center bg-transparent text-(--u",
+        "rect": [
+          1236,
+          15,
+          18,
+          32
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "View as tree",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1244,
+          75,
+          20,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Stage all",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1270,
+          75,
+          20,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Revert all",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1296,
+          75,
+          20,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Refresh tree",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1322,
+          75,
+          20,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Close",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1348,
+          79,
+          20,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-m",
+        "rect": [
+          1225,
+          113,
+          71.3,
+          20.5
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "flex items-center justify-center gap-1 rounded-[3px] px-2.5 py-0.5 text-[0.6875rem] font-m",
+        "rect": [
+          1298.3,
+          113,
+          79.7,
+          20.5
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Stage",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1334,
+          307.9,
+          20,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Close",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1358,
+          307.9,
+          20,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Generate commit message",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1347,
+          613.7,
+          32,
+          24
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-[2.5px] text-xs lea",
+        "rect": [
+          1116,
+          650.2,
+          234.2,
+          24
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "More actions",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-[2.5px] te",
+        "rect": [
+          1350.2,
+          650.2,
+          29.8,
+          24
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "inline-flex cursor-pointer items-center gap-1.5 rounded-[2.5px] font-medium whitespace-now",
+        "rect": [
+          1116,
+          680.2,
+          264,
+          24.8
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Create PR",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          1352,
+          678.6,
+          28,
+          28
+        ]
+      }
+    ],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          150,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 150,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate",
+        "desc": "",
+        "rect": [
+          521,
+          551.6,
+          7,
+          16.8
+        ],
+        "contentWidth": 33,
+        "client": 7,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate",
+        "desc": "",
+        "rect": [
+          621.6,
+          551.6,
+          52.9,
+          16.8
+        ],
+        "contentWidth": 69,
+        "client": 53,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1250
+  },
+  "proof": {
+    "pane": [
+      1108,
+      55,
+      280,
+      658
+    ],
+    "tree": [
+      {
+        "text": ".nvmrc\n+1\n−1",
+        "box": [
+          1112,
+          145.5,
+          272,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "true",
+        "path": ".nvmrc",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "activate.fish\n+2\n−2",
+        "box": [
+          1112,
+          169.5,
+          272,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "activate.fish",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "review-samples",
+        "box": [
+          1112,
+          193.5,
+          272,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "review-samples",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "SOUL.md\n+5\n−1",
+        "box": [
+          1112,
+          217.5,
+          272,
+          24
+        ],
+        "role": null,
+        "tabIndex": -1,
+        "sel": "false",
+        "path": "SOUL.md",
+        "controls": [
+          [
+            "Stage",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          [
+            "Revert",
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      },
+      {
+        "text": "",
+        "box": [
+          1350.2,
+          650.2,
+          29.8,
+          24
+        ],
+        "role": null,
+        "tabIndex": 0,
+        "sel": null,
+        "path": "",
+        "controls": []
+      }
+    ],
+    "diff": [
+      1108,
+      300.9,
+      280,
+      303.8
+    ],
+    "file": ".nvmrc\n+1\n−1",
+    "reviewPanel": {
+      "bounds": [
+        1112,
+        333.9,
+        272,
+        266.8
+      ],
+      "scrolls": [
+        [
+          [
+            1112,
+            333.9,
+            272,
+            266.8
+          ],
+          272,
+          272,
+          267,
+          267
+        ]
+      ],
+      "lines": [
+        {
+          "text": "26",
+          "kind": "del",
+          "rect": [
+            1112,
+            333.9,
+            272,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0.905882 0.368627 0.470588 / 0.12)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "30",
+          "kind": "add",
+          "rect": [
+            1112,
+            353.9,
+            272,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "context",
+          "rect": [
+            1112,
+            373.9,
+            272,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "rgba(0, 0, 0, 0)",
+          "before": "none",
+          "after": "none"
+        }
+      ],
+      "text": "26\n30\n "
+    },
+    "previewPanel": {
+      "bounds": [
+        756,
+        83,
+        352,
+        630
+      ],
+      "scrolls": [
+        [
+          [
+            756,
+            83,
+            352,
+            630
+          ],
+          352,
+          352,
+          630,
+          630
+        ]
+      ],
+      "lines": [
+        {
+          "text": "# Garden turn",
+          "kind": "add",
+          "rect": [
+            792,
+            83,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " ",
+          "kind": "add",
+          "rect": [
+            792,
+            103,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": "Water the seedlings.",
+          "kind": "add",
+          "rect": [
+            792,
+            123,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        },
+        {
+          "text": " Garden fixture.",
+          "kind": "add",
+          "rect": [
+            792,
+            143,
+            306,
+            20
+          ],
+          "role": null,
+          "label": null,
+          "background": "color(srgb 0 0.94902 0.47451 / 0.072)",
+          "before": "none",
+          "after": "none"
+        }
+      ],
+      "text": "1\n2\n3\n4\n# Garden turn\n \nWater the seedlings.\n Garden fixture."
+    },
+    "footer": [
+      [
+        "TEXTAREA",
+        "Message (⌘↵ to commit)",
+        [
+          1116,
+          612.7,
+          264,
+          26
+        ]
+      ],
+      [
+        "BUTTON",
+        "Commit",
+        [
+          1116,
+          650.2,
+          234.2,
+          24
+        ]
+      ]
+    ],
+    "controls": [
+      [
+        "View as tree",
+        false,
+        [
+          1244,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Stage all",
+        false,
+        [
+          1270,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Revert all",
+        false,
+        [
+          1296,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Refresh tree",
+        false,
+        [
+          1322,
+          75,
+          20,
+          20
+        ]
+      ],
+      [
+        "Close",
+        false,
+        [
+          1348,
+          79,
+          20,
+          20
+        ]
+      ],
+      [
+        "Uncommitted",
+        false,
+        [
+          1118,
+          113,
+          105,
+          20.5
+        ]
+      ],
+      [
+        "Branch",
+        false,
+        [
+          1225,
+          113,
+          71.3,
+          20.5
+        ]
+      ],
+      [
+        "Last turn",
+        false,
+        [
+          1298.3,
+          113,
+          79.7,
+          20.5
+        ]
+      ],
+      [
+        "Stage",
+        false,
+        [
+          1334,
+          307.9,
+          20,
+          20
+        ]
+      ],
+      [
+        "Close",
+        false,
+        [
+          1358,
+          307.9,
+          20,
+          20
+        ]
+      ],
+      [
+        "Generate commit message",
+        false,
+        [
+          1347,
+          613.7,
+          32,
+          24
+        ]
+      ],
+      [
+        "Commit",
+        true,
+        [
+          1116,
+          650.2,
+          234.2,
+          24
+        ]
+      ],
+      [
+        "More actions",
+        true,
+        [
+          1350.2,
+          650.2,
+          29.8,
+          24
+        ]
+      ],
+      [
+        "Ask the agent to open PR",
+        false,
+        [
+          1116,
+          680.2,
+          264,
+          24.8
+        ]
+      ],
+      [
+        "Create PR",
+        true,
+        [
+          1352,
+          678.6,
+          28,
+          28
+        ]
+      ]
+    ],
+    "focus": [
+      "BUTTON",
+      "DIFF"
+    ]
+  },
+  "clip": {
+    "innerWidth": 1250,
+    "documentWidth": 1250,
+    "ancestors": [
+      [
+        "review-pane",
+        1108,
+        280,
+        280,
+        280,
+        "hidden"
+      ],
+      [
+        "DIV",
+        1108,
+        280,
+        280,
+        280,
+        "visible"
+      ],
+      [
+        "DIV",
+        1108,
+        280,
+        280,
+        280,
+        "auto"
+      ],
+      [
+        "DIV",
+        1108,
+        280,
+        280,
+        280,
+        "hidden"
+      ],
+      [
+        "context-menu-trigger",
+        0,
+        0,
+        0,
+        0,
+        "visible"
+      ],
+      [
+        "DIV",
+        1108,
+        280,
+        280,
+        280,
+        "clip"
+      ],
+      [
+        "DIV",
+        1108,
+        280,
+        280,
+        280,
+        "visible"
+      ],
+      [
+        "DIV",
+        201,
+        1042,
+        1042,
+        1187,
+        "visible"
+      ],
+      [
+        "layout-tree",
+        200,
+        1044,
+        1042,
+        1187,
+        "clip"
+      ],
+      [
+        "layout-cover",
+        200,
+        1044,
+        1044,
+        1044,
+        "visible"
+      ],
+      [
+        "DIV",
+        0,
+        1250,
+        1250,
+        1250,
+        "visible"
+      ],
+      [
+        "DIV",
+        0,
+        1250,
+        1250,
+        1250,
+        "visible"
+      ],
+      [
+        "DIV",
+        0,
+        0,
+        0,
+        0,
+        "visible"
+      ],
+      [
+        "sidebar-wrapper",
+        0,
+        1250,
+        1250,
+        1250,
+        "visible"
+      ],
+      [
+        "DIV",
+        0,
+        1250,
+        1250,
+        1250,
+        "hidden"
+      ],
+      [
+        "BODY",
+        0,
+        1250,
+        1250,
+        1250,
+        "hidden"
+      ],
+      [
+        "HTML",
+        0,
+        1250,
+        1250,
+        1250,
+        "hidden"
+      ]
+    ],
+    "buttons": [
+      [
+        "View as tree",
+        1244,
+        1264,
+        false
+      ],
+      [
+        "Stage all",
+        1270,
+        1290,
+        false
+      ],
+      [
+        "Revert all",
+        1296,
+        1316,
+        false
+      ],
+      [
+        "Refresh tree",
+        1322,
+        1342,
+        false
+      ],
+      [
+        "Close",
+        1348,
+        1368,
+        false
+      ],
+      [
+        "Uncommitted",
+        1118,
+        1223,
+        true
+      ],
+      [
+        "Branch",
+        1225,
+        1296,
+        false
+      ],
+      [
+        "Last turn",
+        1298,
+        1378,
+        false
+      ],
+      [
+        "Stage",
+        1334,
+        1354,
+        false
+      ],
+      [
+        "Close",
+        1358,
+        1378,
+        false
+      ],
+      [
+        "Generate commit message",
+        1347,
+        1379,
+        false
+      ],
+      [
+        "Commit",
+        1116,
+        1350,
+        false
+      ],
+      [
+        "More actions",
+        1350,
+        1380,
+        false
+      ],
+      [
+        "Ask the agent to open PR",
+        1116,
+        1380,
+        false
+      ],
+      [
+        "Create PR",
+        1352,
+        1380,
+        false
+      ]
+    ]
+  }
+}

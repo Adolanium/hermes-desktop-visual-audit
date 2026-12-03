@@ -1,0 +1,227 @@
+{
+  "hash": "#/agents",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          7,
+          598,
+          788
+        ],
+        "height": 788,
+        "scrollHeight": 1717
+      }
+    ],
+    "headings": [
+      {
+        "title": "Spawn tree",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          174.8,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 175,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "p",
+        "cls": "",
+        "desc": "",
+        "rect": [
+          200,
+          6,
+          1,
+          19.6
+        ],
+        "contentWidth": 612,
+        "client": 1,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "button",
+        "cls": "text-[length:var(--conversation-tool-font-size)] leading-(--conversation-line-height) text",
+        "desc": "",
+        "rect": [
+          610,
+          437.4,
+          250.8,
+          16.8
+        ],
+        "contentWidth": 320,
+        "client": 251,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "wrap-anywhere text-[0.82rem] font-medium leading-[1.1rem] transition-colors group-hover:te",
+        "desc": "",
+        "rect": [
+          308,
+          156.6,
+          1102.2,
+          17.6
+        ],
+        "contentWidth": 1259,
+        "client": 1102,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "body": "Hermes Agent\nChats\nAgents\nConnections\nPlugins & skills\nLibrary\nRoutines\nNotifications\n1\nSettings\nSpawn tree\nLive subagent activity for the current turn.\n\n1 agent · 1 active\n\n⠀\n⠂\n⠌\n⡑\n⢕\n⢝\n⣫\n⣟\n⣿\n⣟\n⣫\n⢝\n⢕\n⡑\n⠌\n⠂\n⠀\nReply with the words Garden child ready. No tools needed.\nmock-model · updated now\n0\ns\n…\n(｡•́︿•̀｡) musing...\n⠀\n⠂\n⠌\n⡑\n⢕\n⢝\n⣫\n⣟\n⣿\n⣟\n⣫\n⢝\n⢕\n⡑\n⠌\n⠂\n⠀",
+  "controls": [
+    [
+      "BUTTON",
+      "",
+      "Search",
+      160,
+      59,
+      28,
+      28
+    ],
+    [
+      "BUTTON",
+      "",
+      "Chats",
+      12,
+      104,
+      176,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Agents",
+      12,
+      138,
+      176,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Connections",
+      12,
+      172,
+      176,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Plugins & skills",
+      12,
+      206,
+      176,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Library",
+      12,
+      240,
+      176,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Routines",
+      12,
+      274,
+      176,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Notifications",
+      12,
+      738,
+      176,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Settings",
+      12,
+      772,
+      176,
+      32
+    ],
+    [
+      "H1",
+      "",
+      "Spawn tree",
+      284,
+      25,
+      1136,
+      44
+    ],
+    [
+      "BUTTON",
+      "",
+      "⠀ ⠂ ⠌ ⡑ ⢕ ⢝ ⣫ ⣟ ⣿ ⣟ ⣫ ⢝ ⢕ ⡑ ⠌ ⠂ ⠀ Reply with the words Garden child ",
+      284,
+      157,
+      1148,
+      36
+    ],
+    [
+      "BUTTON",
+      "",
+      "Close agents",
+      1482,
+      14,
+      30,
+      30
+    ]
+  ]
+}

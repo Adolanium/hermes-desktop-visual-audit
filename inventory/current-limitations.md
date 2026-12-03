@@ -1,0 +1,8 @@
+# Untested and partial coverage · 0.23.6+1294
+
+- **Appearance coverage** · Verified Mono Light and Dark, Classic Hermes, Classic and redesigned interfaces, Simple and Advanced modes, and Blue and Green accents. Other accent and theme combinations were not exhaustively tested.
+- **Live generation and approvals** · Paid or external model calls, live microphone and voice-provider sessions remain untested. The installed gateway handled local streamed replies, file writes, a real child agent, clarification and approval rejection. The administrator password prompt was cancelled.
+- **Settings and external effects** · The update check, notes and toast were exercised against the production channel. Installation, uninstall, purchases, OAuth and external provider saves were outside this pass. Onboarding was completed in a disposable profile.
+- **Attachments and review** · Verified populated Review, Uncommitted, Branch and Last turn, multi-hunk diffs, tracked and untracked files, tree/list, staging and unstaging, file Preview/Source/Diff and a disposable edit/save. Commit, push, pull-request publication and confirmed revert were not executed.
+- **Native and hardware coverage** · Verified Quick Entry with a temporary shortcut, current-chat delivery, native menus and quarter tiling. The original shortcut did not summon a window in this run. Gateway interruption and recovery were tested in isolation. Full OS network loss, a second monitor, physical HiDPI, Windows and Linux remain unverified.
+- **Platform and instrumentation** · SHARED is an inference from the renderer implementation visible through CDP. Event observation was sampled. No continuous full-session network or console assertion is made.

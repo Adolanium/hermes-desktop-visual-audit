@@ -1,0 +1,60 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          0,
+          93,
+          400,
+          509
+        ],
+        "height": 509,
+        "scrollHeight": 3137
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block min-w-0 truncate font-medium tracking-wide uppercase group-data-[closeable]/tab:text",
+        "desc": "",
+        "rect": [
+          24,
+          58.5,
+          144,
+          21
+        ],
+        "contentWidth": 159,
+        "client": 144,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 400
+  }
+}

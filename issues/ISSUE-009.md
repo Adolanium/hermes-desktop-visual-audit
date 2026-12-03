@@ -1,5 +1,13 @@
 # ISSUE-009: Connections and Plugins keep two-column layouts at compact widths, truncating names and descriptions to one or two words
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Connections retained paired cards with clipped descriptions at 800 px. Plugins retained list/detail columns with truncated labels. At 400 px Connections switched to one column.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-009-annotated.png) · [matrix-compact-connections](../evidence/screenshots/original/R3-matrix-compact-connections.png) · [matrix-compact-connections measurements](../evidence/measurements/revalidation/matrix-compact-connections.json) · [matrix-compact-plugins](../evidence/screenshots/original/R3-matrix-compact-plugins.png) · [matrix-compact-plugins measurements](../evidence/measurements/revalidation/matrix-compact-plugins.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

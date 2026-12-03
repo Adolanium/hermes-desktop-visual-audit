@@ -1,0 +1,8 @@
+{
+  "fixture": "activate.fish",
+  "hunks": [
+    "@@ -8,7 +8,7 @@",
+    "@@ -79,7 +79,7 @@ function hermes --description 'hermes of the activated checkout'"
+  ],
+  "diff": "diff --git a/activate.fish b/activate.fish\nold mode 100755\nnew mode 100644\nindex 89ea0a74bc..1b3515ac4f\n--- a/activate.fish\n+++ b/activate.fish\n@@ -8,7 +8,7 @@\n # with the worktree name. Scripts and other processes run under\n # `scripts/run-in-hermes-env` instead.\n #\n-# Options: `--test-extras a,b` selects the test environment's runtime extras\n+# Garden checkpoint 11\n # (default: [all]).\n #\n # Composition (setup sync, bootstrap Python, pm env) is shared with ./activate\n@@ -79,7 +79,7 @@ function hermes --description 'hermes of the activated checkout'\n     end\n     pushd $__hermes_worktree >/dev/null\n     $python hermes $argv\n-    set -l code $status\n+# Garden checkpoint 82\n     popd >/dev/null\n     return $code\n end\n"
+}

@@ -1,0 +1,78 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          1305,
+          335.9,
+          95.3,
+          42
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Routines\n›",
+        "rect": [
+          1202.4,
+          426.8,
+          300.6,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Items\n1\n›",
+        "rect": [
+          1202.4,
+          525.1,
+          300.6,
+          25
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          163.3,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 163,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

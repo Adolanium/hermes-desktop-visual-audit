@@ -1,0 +1,378 @@
+{
+  "1": [
+    "Reproduced",
+    "Chats has no primary navigation target at 400 × 620. Agents has a working reveal button on this build. The original scope applies to Chats.",
+    [
+      "home-min-check",
+      "agents-recovery"
+    ]
+  ],
+  "2": [
+    "Reproduced",
+    "The existing cron reply still renders two asterisks followed by 145 italic characters. The archived source comparison has three asterisks.",
+    [
+      "cron-chat"
+    ]
+  ],
+  "3": [
+    "Reproduced",
+    "Clicking the faded user bubble moved focus into a contenteditable named Edit message. Escape cancelled.",
+    [
+      "clamped-message",
+      "message-click-state"
+    ]
+  ],
+  "4": [
+    "Reproduced",
+    "One agent occupies the left grid cell. Its chevron stops near the middle of the full-width panel.",
+    [
+      "agents"
+    ]
+  ],
+  "5": [
+    "Reproduced",
+    "Reading tool details still overflowed a 107 px text box with 153 px of content.",
+    [
+      "tool-labels"
+    ]
+  ],
+  "6": [
+    "Reproduced",
+    "The selected picker label measured 67 px for 163 px of text.",
+    [
+      "model-menu"
+    ]
+  ],
+  "7": [
+    "Reproduced",
+    "The jump button covered the bottom rows of the table at 1024 × 700. This pass used a completed transcript.",
+    [
+      "jump-pill-table"
+    ]
+  ],
+  "8": [
+    "Reproduced",
+    "The list disappeared at 1023 px and clicking the selected Chats item opened the drawer.",
+    [
+      "chat-list-hidden",
+      "chat-list-recovery"
+    ]
+  ],
+  "9": [
+    "Reproduced",
+    "Connections retained paired cards with clipped descriptions at 800 px. Plugins retained list/detail columns with truncated labels. At 400 px Connections switched to one column.",
+    [
+      "matrix-compact-connections",
+      "matrix-compact-plugins"
+    ]
+  ],
+  "10": [
+    "Reproduced",
+    "The visible link and its parent both used rgb(234,234,234). The resting link had no underline.",
+    [
+      "link-appearance"
+    ]
+  ],
+  "11": [
+    "Reproduced",
+    "The Appearance scrolling region starts at y=191 in an 820 px window. The short-window capture shows the cost of the fixed header.",
+    [
+      "appearance-header",
+      "matrix-compact-appearance"
+    ]
+  ],
+  "12": [
+    "Reproduced",
+    "The Light/Dark, spacing and chat text-size selectors retain visibly different selected treatments in the same settings view.",
+    [
+      "appearance"
+    ]
+  ],
+  "13": [
+    "Reproduced",
+    "New Agent, Add MCP and New Routine still display different layouts and footer control heights.",
+    [
+      "new-agent",
+      "add-mcp",
+      "new-routine"
+    ]
+  ],
+  "14": [
+    "Reproduced",
+    "62 command options occupy 2,205 px of scrollable content in a 320 px list.",
+    [
+      "palette-measured"
+    ]
+  ],
+  "15": [
+    "Reproduced",
+    "The palette still calls Plugins & skills “Capabilities” and lists Messaging alongside Connections.",
+    [
+      "palette"
+    ]
+  ],
+  "16": [
+    "Reproduced",
+    "The pet adoption explanation appears without a section title before the Choose a pet control.",
+    [
+      "pet-section"
+    ]
+  ],
+  "17": [
+    "Reproduced",
+    "The context submenu triggers measure 12 px type in 24 px rows. Other context items measure 14 px in 32 px rows. The parallel actions menu was opened for comparison.",
+    [
+      "chat-right-click",
+      "chat-dots-menu"
+    ]
+  ],
+  "18": [
+    "Reproduced",
+    "The 12 px plugin links measured 2.80:1 in Light, the billing warning 2.84:1, and the catalog footnote 2.30:1 in Light and 2.57:1 in Dark. The Light COMPOSER shortcuts label measured 3.43:1 at 10.24 px. The model menu displayed 10 px prices.",
+    [
+      "mode-light-plugins-ready",
+      "mode-light-billing",
+      "mode-light-footnote-visible",
+      "mode-dark-footnote-visible",
+      "mode-light-keys-expanded",
+      "mode-dark-model-prices"
+    ]
+  ],
+  "19": [
+    "Reproduced",
+    "Tab visited the four page actions before Search and the navigation. Open in Settings used an auto outline amid solid outlines.",
+    [
+      "agents-keyboard"
+    ]
+  ],
+  "20": [
+    "Reproduced",
+    "Help and Hermes each expose Check for Updates. Help has no documentation command, Hermes has no Settings item, and View exposes reload and developer tools. View now contains one Toggle Full Screen command. The palette advertises ⌘, and pressing it opened Settings.",
+    [
+      "remaining-menu-palette",
+      "remaining-menu-shortcut"
+    ]
+  ],
+  "21": [
+    "Reproduced",
+    "The sidebar Add control measured 18 × 18 px. This is a target-size observation. Effective hit areas and spacing exceptions were not evaluated.",
+    [
+      "baseline"
+    ]
+  ],
+  "22": [
+    "Reproduced",
+    "Library lacks the description shown on Plugins. Settings and ordinary route headings still start at different vertical offsets.",
+    [
+      "library",
+      "plugins",
+      "appearance"
+    ]
+  ],
+  "23": [
+    "Reproduced",
+    "The shortcut field still shows a partial raw accelerator and measures 191 px inside for 249 px of content.",
+    [
+      "advanced-settings"
+    ]
+  ],
+  "24": [
+    "Reproduced",
+    "The theme list measured 384/830 px and the pet list 288/1372 px for visible/content height inside the Settings scroller.",
+    [
+      "appearance-scrolls"
+    ]
+  ],
+  "25": [
+    "Reproduced",
+    "The Rendering Check H2 measured 16.1 px in the stored audit conversation.",
+    [
+      "conversation-top"
+    ]
+  ],
+  "26": [
+    "Reproduced",
+    "The microphone menu opens to the left of the composer control and displays configuration keys. The adjacent Add context menu uses the other alignment.",
+    [
+      "voice-menu",
+      "context-menu"
+    ]
+  ],
+  "27": [
+    "Reproduced",
+    "A code block measured 882 px inside for 1,848 px of content. The resting screenshot has no visible end-of-line overflow cue.",
+    [
+      "conversation-code"
+    ]
+  ],
+  "28": [
+    "Reproduced",
+    "The macOS AXFullScreen attribute was true at 1920 × 1080. The renderer retained its 59 px Search-control top offset. The native About dialog also confirmed the installed build.",
+    [
+      "native-fullscreen"
+    ]
+  ],
+  "29": [
+    "Reproduced",
+    "Light/Dark and spacing labels occur in both the basic and expanded Appearance controls.",
+    [
+      "appearance",
+      "advanced-appearance-controls"
+    ]
+  ],
+  "30": [
+    "Reproduced",
+    "After shrinking, the editor ended at y=440 and the caret began at y=460.3. The transient draft was cleared.",
+    [
+      "draft-multiline",
+      "draft-resize"
+    ]
+  ],
+  "32": [
+    "Reproduced",
+    "With Mono Dark active, the Slack fallback measured 1.34:1 against its rendered tile. The black Matrix glyph measured 1.08:1. The foreground colors came from the live controls and the tile backgrounds from the original PNG.",
+    [
+      "mode-dark-messaging-icons",
+      "mode-light-messaging"
+    ]
+  ],
+  "33": [
+    "Reproduced",
+    "The BotFather destination is now an anchor. Its computed accessible name is empty. The general setup-guide link has a name.",
+    [
+      "telegram-guide-hover"
+    ]
+  ],
+  "34": [
+    "Reproduced",
+    "The rendered skill document still uses 14 px for lower-level headings alongside 14 px paragraphs.",
+    [
+      "skills",
+      "skill-headings"
+    ]
+  ],
+  "35": [
+    "Reproduced",
+    "Apple Notes repeated the same paragraph at y=248 and y=510. At 1024 × 700 the placeholder Try “autonomous-ai-agents” occupied 185 px in a 126 px field with hard clipping. The suggested phrase changes between visits.",
+    [
+      "mode-skills-width-1024",
+      "mode-skill-duplicate-final"
+    ]
+  ],
+  "36": [
+    "Reproduced",
+    "Three native Finder drops reached the composer. The PNG became a chip with an internal copy path on hover and a 14 × 14 px remove button. Two text files became inline references displaying absolute paths across five lines. Removing the chip left a byte-identical PNG in composer-images.",
+    [
+      "remaining-finder-hover",
+      "remaining-finder-long",
+      "remaining-finder-image",
+      "remaining-finder-short",
+      "remaining-finder-removed"
+    ]
+  ],
+  "37": [
+    "Reproduced",
+    "The same unmatched query produced a Clear all link in Connections, Clear filters in Plugins and Skills, and no reset action in the Library empty panel. After Tab and Shift-Tab, the last three search wrappers had a blue inset ring. Connections showed no change in outline, shadow, background or border across the input and its first three ancestors.",
+    [
+      "mode-empty-connections",
+      "mode-empty-plugins",
+      "mode-empty-skills",
+      "mode-empty-library",
+      "mode-connection-focus-comparison"
+    ]
+  ],
+  "38": [
+    "Reproduced",
+    "The native Window › Move & Resize › Top Left action produced a 960 × 620 window. The earlier overlap with a second app remains an inference.",
+    [
+      "quarter-tile-current"
+    ]
+  ],
+  "39": [
+    "Reproduced",
+    "The stored Info.plist tool result showed numbered output in an 80 px scroller with 704 px of content.",
+    [
+      "read-tool-box"
+    ]
+  ],
+  "40": [
+    "Reproduced",
+    "Escape left the rerun dialog open. Continue moved its top from 260.2 to 239.7 px and Back restored it. The appearance step mentions optional metrics and offers only theme and navigation buttons. Finish closed setup and wrote the model step and skipped flag in the disposable profile.",
+    [
+      "remaining-onboarding-appearance",
+      "remaining-onboarding-escape",
+      "remaining-onboarding-model",
+      "remaining-onboarding-back",
+      "remaining-onboarding-finished"
+    ]
+  ],
+  "41": [
+    "Reproduced",
+    "A disabled GPT-Live radio is followed by a separate non-disabled menuitem containing the explanation and config keys.",
+    [
+      "voice-roles"
+    ]
+  ],
+  "42": [
+    "Reproduced",
+    "The production update dialog showed five notes, three with internal salvage references. The earlier chore/refactor/perf prefixes were absent from those five. The Update ready toast remained above the modal backdrop and received the pointer hit at the sampled point (stack levels 200 and 120).",
+    [
+      "remaining-update-overlay",
+      "remaining-release-notes"
+    ]
+  ],
+  "43": [
+    "Reproduced",
+    "About & Updates showed an 824 px Advanced row, 760 px Version section and 672 px uninstall card. The Update ready toast covered 69 × 48 px of the card, including 52 × 35 px of the Uninstall Everything button.",
+    [
+      "remaining-update-uninstall",
+      "remaining-update-card-toast"
+    ]
+  ],
+  "44": [
+    "Reproduced",
+    "Selecting Classic Hermes moved it from position 9 to 1. Mono moved from position 1 to 11. Two genuine theme selections confirmed the reorder, with a recording of the transition.",
+    [
+      "mode-theme-grid-mono",
+      "mode-theme-grid-classic"
+    ]
+  ],
+  "45": [
+    "Reproduced",
+    "The Classic Hermes preview used its gold-on-navy palette. After selection the chat surfaces changed to navy, but the navigation badge still used RGB 0,0,242 and the count text was RGB 133,133,255 with the separate Blue accent.",
+    [
+      "mode-theme-grid-classic",
+      "mode-classic-theme-applied",
+      "mode-classic-theme-chat"
+    ]
+  ],
+  "46": [
+    "Reproduced",
+    "The Advanced tab rendered 159.2 px of title text inside a 144 px label at 1526 and 400 px. The overflow was clipped without an ellipsis or mask. This build supplies the full name in a title tooltip and accessible label.",
+    [
+      "mode-advanced-chat-wide",
+      "mode-advanced-chat-min"
+    ]
+  ],
+  "47": [
+    "Reproduced",
+    "Reopening the disposable chat restored scrollTop 415. After a local send and streamed reply, scrollTop stayed 415, the jump pill rose from 1 to 3 messages, and both new messages were below the viewport. The bottom-pinned control followed its new reply.",
+    [
+      "remaining-scroll-reply",
+      "remaining-scroll-up",
+      "remaining-scroll-reopened",
+      "remaining-scroll-submitted",
+      "remaining-scroll-bottom",
+      "remaining-scroll-control"
+    ]
+  ],
+  "48": [
+    "Reproduced",
+    "Classic Settings clipped Passwords & Logins (121 px) and Keyboard Shortcuts (120 px) into 114 px label boxes in a 1526 px window. At 400 px the sidebar changed into a section menu.",
+    [
+      "mode-classic-settings-wide",
+      "mode-classic-settings-compact",
+      "mode-classic-sections-min"
+    ]
+  ]
+}

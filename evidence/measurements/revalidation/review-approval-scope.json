@@ -1,0 +1,106 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          51,
+          598,
+          744
+        ],
+        "height": 744,
+        "scrollHeight": 1053
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          1281.3,
+          286.8,
+          95.3,
+          42
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Needs you",
+        "rect": [
+          1155,
+          377.7,
+          348,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Routines\n›",
+        "rect": [
+          1155,
+          476,
+          348,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Items\n1\n›",
+        "rect": [
+          1155,
+          574.2,
+          348,
+          25
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          168.8,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 169,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "choices": [
+    "Allow for this chat",
+    "Always allow…",
+    "Reject"
+  ]
+}

@@ -1,0 +1,991 @@
+{
+  "ISSUE-001": {
+    "originals": [
+      {
+        "file": "ISSUE-001-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-001-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-001-annotated.png",
+      "ISSUE-001-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-001-closeup.png"
+    ],
+    "videos": [
+      [
+        "VID-ISSUE-001-resize-sweep-nav-disappears.mp4",
+        109184
+      ]
+    ],
+    "measurements": [
+      "MTX-Compact-800x600-home.json",
+      "RSZ-minimum-window-home.json"
+    ]
+  },
+  "ISSUE-002": {
+    "originals": [
+      {
+        "file": "ISSUE-002-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-002-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-002-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SCR-Chat-existing-top.json"
+    ]
+  },
+  "ISSUE-003": {
+    "originals": [
+      {
+        "file": "ISSUE-003-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-003-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-003-annotated.png",
+      "ISSUE-003-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-003-closeup.png"
+    ],
+    "videos": [
+      [
+        "VID-ISSUE-003-click-truncated-bubble-enters-edit.mp4",
+        154559
+      ]
+    ],
+    "measurements": [
+      "PANE-right-sidebar-open.json",
+      "PANE-right-user-bubble-clicked.json"
+    ]
+  },
+  "ISSUE-004": {
+    "originals": [
+      {
+        "file": "ISSUE-004-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-004-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-004-closeup.png"
+    ],
+    "videos": [],
+    "measurements": []
+  },
+  "ISSUE-005": {
+    "originals": [
+      {
+        "file": "ISSUE-005-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-005-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-005-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SCR-Chat-toolcard-expanded.json"
+    ]
+  },
+  "ISSUE-006": {
+    "originals": [
+      {
+        "file": "ISSUE-006-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-006-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-006-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "POP-composer-Model.json"
+    ]
+  },
+  "ISSUE-007": {
+    "originals": [
+      {
+        "file": "ISSUE-007-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-007-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-007-annotated.png",
+      "ISSUE-007-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-007-closeup.png"
+    ],
+    "videos": [
+      [
+        "VID-ISSUE-007-streaming-resize-jump-pill-overlap.mp4",
+        304744
+      ]
+    ],
+    "measurements": [
+      "PANE-right-sidebar-open.json"
+    ]
+  },
+  "ISSUE-008": {
+    "originals": [
+      {
+        "file": "ISSUE-008-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-008-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-008-annotated.png",
+      "ISSUE-008-annotated-2.png"
+    ],
+    "crops": [],
+    "videos": [
+      [
+        "VID-ISSUE-001-resize-sweep-nav-disappears.mp4",
+        109184
+      ]
+    ],
+    "measurements": [
+      "RSZ-900x800-after-click-Chats.json",
+      "RSZ-900x800-home-no-chatlist.json"
+    ]
+  },
+  "ISSUE-009": {
+    "originals": [
+      {
+        "file": "ISSUE-009-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-009-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-009-annotated.png",
+      "ISSUE-009-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-009-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "MTX-Compact-800x600-connections.json",
+      "MTX-Compact-800x600-plugins.json"
+    ]
+  },
+  "ISSUE-010": {
+    "originals": [
+      {
+        "file": "ISSUE-010-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-010-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-010-annotated.png",
+      "ISSUE-010-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-010-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SEND-03-response-top.json"
+    ]
+  },
+  "ISSUE-011": {
+    "originals": [
+      {
+        "file": "ISSUE-011-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-011-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-011-annotated.png",
+      "ISSUE-011-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-011-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "ISS-settings-sticky-header-1100x620.json",
+      "SCR-Settings-Appearance-Advanced-6.json"
+    ]
+  },
+  "ISSUE-012": {
+    "originals": [
+      {
+        "file": "ISSUE-012-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-012-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-012-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SCR-Settings-Appearance-1526x820.json"
+    ]
+  },
+  "ISSUE-013": {
+    "originals": [
+      {
+        "file": "ISSUE-013-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-013-original-2.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-013-original-3.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-013-annotated.png",
+      "ISSUE-013-annotated-2.png",
+      "ISSUE-013-annotated-3.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": []
+  },
+  "ISSUE-014": {
+    "originals": [
+      {
+        "file": "ISSUE-014-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-014-annotated.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "SCR-CommandPalette.json"
+    ]
+  },
+  "ISSUE-015": {
+    "originals": [
+      {
+        "file": "ISSUE-015-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-015-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-015-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SCR-CommandPalette.json"
+    ]
+  },
+  "ISSUE-016": {
+    "originals": [
+      {
+        "file": "ISSUE-016-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-016-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-016-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SCR-Settings-Appearance-Advanced-6.json"
+    ]
+  },
+  "ISSUE-017": {
+    "originals": [
+      {
+        "file": "ISSUE-017-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-017-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-017-closeup.png"
+    ],
+    "videos": [],
+    "measurements": []
+  },
+  "ISSUE-018": {
+    "originals": [
+      {
+        "file": "ISSUE-018-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-018-original-2.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-018-original-3.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-018-annotated.png",
+      "ISSUE-018-annotated-2.png",
+      "ISSUE-018-annotated-3.png"
+    ],
+    "crops": [
+      "ISSUE-018-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "LIGHT-account.json",
+      "LIGHT-plugins.json",
+      "SCR-Plugins_skills-1526x820.json"
+    ]
+  },
+  "ISSUE-019": {
+    "originals": [
+      {
+        "file": "ISSUE-019-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-019-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-019-annotated.png",
+      "ISSUE-019-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-019-closeup.png"
+    ],
+    "videos": [],
+    "measurements": []
+  },
+  "ISSUE-020": {
+    "originals": [
+      {
+        "file": "ISSUE-020-original.jpg",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-020-original-2.jpg",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-020-original-3.jpg",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-020-annotated.png",
+      "ISSUE-020-annotated-2.png",
+      "ISSUE-020-annotated-3.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": []
+  },
+  "ISSUE-021": {
+    "originals": [
+      {
+        "file": "ISSUE-021-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-021-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-021-annotated.png",
+      "ISSUE-021-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-021-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SCR-Connections-1526x820.json"
+    ]
+  },
+  "ISSUE-022": {
+    "originals": [
+      {
+        "file": "ISSUE-022-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-022-original-2.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-022-original-3.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-022-annotated.png",
+      "ISSUE-022-annotated-2.png",
+      "ISSUE-022-annotated-3.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "SCR-Agents-1526x820.json",
+      "SCR-Library-1526x820.json",
+      "SCR-Routines-1526x820.json"
+    ]
+  },
+  "ISSUE-023": {
+    "originals": [
+      {
+        "file": "ISSUE-023-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-023-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-023-closeup.png"
+    ],
+    "videos": [],
+    "measurements": []
+  },
+  "ISSUE-024": {
+    "originals": [
+      {
+        "file": "ISSUE-024-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-024-annotated.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "SCR-Settings-Appearance-Advanced-6.json"
+    ]
+  },
+  "ISSUE-025": {
+    "originals": [
+      {
+        "file": "ISSUE-025-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-025-annotated.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "SEND-03-response-top.json"
+    ]
+  },
+  "ISSUE-026": {
+    "originals": [
+      {
+        "file": "ISSUE-026-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-026-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-026-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "POP-composer-Voice.json"
+    ]
+  },
+  "ISSUE-027": {
+    "originals": [
+      {
+        "file": "ISSUE-027-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-027-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-027-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "SEND-04-second-response-top.json"
+    ]
+  },
+  "ISSUE-028": {
+    "originals": [
+      {
+        "file": "ISSUE-028-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-028-annotated.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "FS-fullscreen-connections.json"
+    ]
+  },
+  "ISSUE-029": {
+    "originals": [
+      {
+        "file": "ISSUE-029-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-029-original-2.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-029-original-3.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-029-annotated.png",
+      "ISSUE-029-annotated-2.png",
+      "ISSUE-029-annotated-3.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "SCR-Settings-Appearance-1526x820.json",
+      "SCR-Settings-Appearance-Advanced-2.json",
+      "SCR-Settings-Appearance-Advanced-3.json"
+    ]
+  },
+  "ISSUE-030": {
+    "originals": [
+      {
+        "file": "ISSUE-030-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-030-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-030-annotated.png",
+      "ISSUE-030-annotated-2.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "CMP-04-multiline-30.json",
+      "RSZ-composer30lines-800x600.json"
+    ]
+  },
+  "ISSUE-032": {
+    "originals": [
+      {
+        "file": "ISSUE-032-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-032-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-032-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-messaging-tab.json"
+    ]
+  },
+  "ISSUE-033": {
+    "originals": [
+      {
+        "file": "ISSUE-033-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-033-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-033-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-messaging-iconlink-tooltip.json"
+    ]
+  },
+  "ISSUE-034": {
+    "originals": [
+      {
+        "file": "ISSUE-034-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-034-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-034-annotated.png",
+      "ISSUE-034-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-034-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-skill-detail-scrolled.json",
+      "S2-skills-tab.json"
+    ]
+  },
+  "ISSUE-035": {
+    "originals": [
+      {
+        "file": "ISSUE-035-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-035-annotated.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "S2-skills-tab.json"
+    ]
+  },
+  "ISSUE-036": {
+    "originals": [
+      {
+        "file": "ISSUE-036-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-036-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-036-annotated.png",
+      "ISSUE-036-annotated-2.png"
+    ],
+    "crops": [
+      "ISSUE-036-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-attach-chip-hover.json",
+      "S2-attach-dropped.json"
+    ]
+  },
+  "ISSUE-037": {
+    "originals": [
+      {
+        "file": "ISSUE-037-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-037-original-2.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-037-original-3.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-037-annotated.png",
+      "ISSUE-037-annotated-2.png",
+      "ISSUE-037-annotated-3.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": []
+  },
+  "ISSUE-038": {
+    "originals": [
+      {
+        "file": "ISSUE-038-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-038-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-038-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-tile-quarter-960x620.json"
+    ]
+  },
+  "ISSUE-039": {
+    "originals": [
+      {
+        "file": "ISSUE-039-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-039-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-039-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-toolcard-expanded.json"
+    ]
+  },
+  "ISSUE-040": {
+    "originals": [
+      {
+        "file": "ISSUE-040-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-040-original-2.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-040-original-3.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-040-annotated.png",
+      "ISSUE-040-annotated-2.png",
+      "ISSUE-040-annotated-3.png"
+    ],
+    "crops": [],
+    "videos": [
+      [
+        "VID-ISSUE-040-onboarding-escape-ignored-dialog-jumps.mp4",
+        258530
+      ]
+    ],
+    "measurements": [
+      "S2-onboarding-after-escape.json",
+      "S2-onboarding-step2.json",
+      "S2-onboarding-t3s.json"
+    ]
+  },
+  "ISSUE-041": {
+    "originals": [
+      {
+        "file": "ISSUE-041-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-041-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-041-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-voice-after-click.json"
+    ]
+  },
+  "ISSUE-042": {
+    "originals": [
+      {
+        "file": "ISSUE-042-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-042-annotated.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "S2-whats-new.json"
+    ]
+  },
+  "ISSUE-043": {
+    "originals": [
+      {
+        "file": "ISSUE-043-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-043-annotated.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "S2-check-updates-t4s.json"
+    ]
+  },
+  "ISSUE-044": {
+    "originals": [
+      {
+        "file": "ISSUE-044-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-044-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-044-annotated.png",
+      "ISSUE-044-annotated-2.png"
+    ],
+    "crops": [],
+    "videos": [
+      [
+        "VID-ISSUE-044-theme-grid-reorders-on-select.mp4",
+        200921
+      ]
+    ],
+    "measurements": [
+      "S2-classic-settings-theme.json",
+      "S2-theme-classic-hermes-settings.json"
+    ]
+  },
+  "ISSUE-045": {
+    "originals": [
+      {
+        "file": "ISSUE-045-original.png",
+        "sourceIdentical": true
+      },
+      {
+        "file": "ISSUE-045-original-2.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-045-annotated.png",
+      "ISSUE-045-annotated-2.png"
+    ],
+    "crops": [],
+    "videos": [],
+    "measurements": [
+      "S2-classic-settings-theme.json",
+      "S2-theme-classic-hermes-home.json"
+    ]
+  },
+  "ISSUE-046": {
+    "originals": [
+      {
+        "file": "ISSUE-046-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-046-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-046-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-advanced-chat.json"
+    ]
+  },
+  "ISSUE-047": {
+    "originals": [
+      {
+        "file": "ISSUE-047-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-047-annotated.png"
+    ],
+    "crops": [],
+    "videos": [
+      [
+        "VID-ISSUE-047-send-while-scrolled-up-stays-put.mp4",
+        165567
+      ]
+    ],
+    "measurements": [
+      "S2-send-readfile-t8s.json"
+    ]
+  },
+  "ISSUE-048": {
+    "originals": [
+      {
+        "file": "ISSUE-048-original.png",
+        "sourceIdentical": true
+      }
+    ],
+    "annotations": [
+      "ISSUE-048-annotated.png"
+    ],
+    "crops": [
+      "ISSUE-048-closeup.png"
+    ],
+    "videos": [],
+    "measurements": [
+      "S2-classic-settings.json"
+    ]
+  }
+}

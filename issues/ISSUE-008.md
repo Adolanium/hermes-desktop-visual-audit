@@ -1,5 +1,13 @@
 # ISSUE-008: Below 1024px the chat list disappears and the only way back is clicking the already-selected "Chats" item
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The list disappeared at 1023 px and clicking the selected Chats item opened the drawer.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-008-annotated.png) · [chat-list-hidden](../evidence/screenshots/original/R3-chat-list-hidden.png) · [chat-list-hidden measurements](../evidence/measurements/revalidation/chat-list-hidden.json) · [chat-list-recovery](../evidence/screenshots/original/R3-chat-list-recovery.png) · [chat-list-recovery measurements](../evidence/measurements/revalidation/chat-list-recovery.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

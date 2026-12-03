@@ -1,0 +1,7 @@
+const fs=await import('node:fs'),get=()=>ev(fs.readFileSync(root+'technical/revalidation/review-dom.js','utf8'));
+await btn('Ran chmod 777 audit-permission.txt');
+await ev("[...document.querySelectorAll('button')].find(b=>b.innerText==='Ran chmod 777 audit-permission.txt').scrollIntoView({block:'center'})");await call('Input.dispatchMouseEvent',{type:'mouseMoved',x:35,y:700});await sleep(650);
+const card=await ev(`(()=>{let b=[...document.querySelectorAll('button')].find(e=>e.innerText==='Ran chmod 777 audit-permission.txt');let out=[...document.querySelectorAll('*')].find(e=>!e.children.length&&e.textContent.startsWith('BLOCKED: Command denied by user.'));let rect=e=>{let b=e.getBoundingClientRect();return [b.x,b.y,b.width,b.height]};return {title:b.innerText,titleBox:rect(b),expanded:b.getAttribute('aria-expanded'),reason:out?.textContent,reasonBox:out?rect(out):null}})()`);
+await cap('review-denial-detail',{card,mode:(fs.statSync(root+'technical/revalidation/.remaining-test-profile/home/review-samples/audit-permission.txt').mode&0o777).toString(8)});await btn('Ran chmod 777 audit-permission.txt');
+if(!await ev("!!document.querySelector('[data-slot=review-pane]')"))await key('g',4);
+await btn('Uncommitted');await sleep(300);await ev("[...document.querySelectorAll('[data-slot=review-pane] button')].find(e=>e.innerText==='Last turn').focus()");await call('Input.dispatchMouseEvent',{type:'mouseMoved',x:40,y:700});await key('Tab');await cap('review-keyboard-first-tab',{proof:await get()});return [card,(await get()).focus];

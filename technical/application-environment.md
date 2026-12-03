@@ -1,5 +1,7 @@
 # Application environment
 
+**Build 0.23.6+1294** · [Later-build environment](revalidation/environment.md). The observations below cover build 0.23.6+1219.
+
 - **app**: Hermes Agent Desktop ("Hermes")
 - **version**: 0.23.6+1219 (Settings › About & Updates; update channel "Every commit"; "You're running the latest version")
 - **build**: Source checkout used by the installer reports git describe canary.20261203T070141Z-v0.23.6-3-g9394b567fd (read-only, not modified)

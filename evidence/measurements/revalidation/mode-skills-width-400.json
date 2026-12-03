@@ -1,0 +1,67 @@
+{
+  "hash": "#/capabilities?tab=skills",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          0,
+          45,
+          400,
+          575
+        ],
+        "height": 575,
+        "scrollHeight": 3947
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          24,
+          61,
+          352,
+          44
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "sample": {
+    "placeholder": "Try “creative”",
+    "ink": 83.70698547363281,
+    "available": 226,
+    "rect": [
+      61,
+      227.390625,
+      226,
+      20
+    ],
+    "overflow": "clip"
+  }
+}

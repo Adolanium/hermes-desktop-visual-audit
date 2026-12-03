@@ -1,0 +1,111 @@
+{
+  "hash": "#/settings?agentProfile=default&connection=local&panel=history",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "agent-page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          806
+        ],
+        "height": 806,
+        "scrollHeight": 1154
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          364,
+          81,
+          89.3,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "History",
+        "rect": [
+          291,
+          246.6,
+          1,
+          1
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          468.3,
+          102.5,
+          1,
+          1
+        ],
+        "contentWidth": 82,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "h2",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          291,
+          246.6,
+          1,
+          1
+        ],
+        "contentWidth": 44,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1291,
+          482.5,
+          1,
+          1
+        ],
+        "contentWidth": 99,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

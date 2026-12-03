@@ -1,5 +1,13 @@
 # ISSUE-034: Skill documentation headings collapse to body size: H2/H3 are 14px, the same as paragraphs, while H1 is 40px
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The rendered skill document still uses 14 px for lower-level headings alongside 14 px paragraphs.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-034-annotated.png) · [skills](../evidence/screenshots/original/R3-skills.png) · [skills measurements](../evidence/measurements/revalidation/skills.json) · [skill-headings](../evidence/screenshots/original/R3-skill-headings.png) · [skill-headings measurements](../evidence/measurements/revalidation/skill-headings.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

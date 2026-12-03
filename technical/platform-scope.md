@@ -1,5 +1,7 @@
 # Platform scope
 
+**Build 0.23.6+1294** · [Later-build scope totals](../SUMMARY.md). The observations below cover build 0.23.6+1219.
+
 All visual verification was done on **macOS 27.2.1 only** (1× display). Windows and Linux were not run, and no claim is made about how they render.
 
 | Scope | Meaning | Count | Issues |

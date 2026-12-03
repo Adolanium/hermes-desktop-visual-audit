@@ -1,0 +1,165 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          498.6,
+          51,
+          335.7,
+          744
+        ],
+        "height": 744,
+        "scrollHeight": 3279
+      },
+      {
+        "typ": "div",
+        "cls": "min-h-0 flex-1 overflow-auto",
+        "rect": [
+          834.4,
+          83,
+          352,
+          730
+        ],
+        "height": 730,
+        "scrollHeight": 1518
+      },
+      {
+        "typ": "div",
+        "cls": "",
+        "rect": [
+          1186.4,
+          139.8,
+          332.6,
+          673.2
+        ],
+        "height": 673,
+        "scrollHeight": 1988
+      }
+    ],
+    "headings": [
+      {
+        "title": "Summary: Hermes Agent Desktop visual & UX audit",
+        "rect": [
+          850.4,
+          95,
+          312,
+          112.5
+        ],
+        "font": "30px"
+      },
+      {
+        "title": "Top five",
+        "rect": [
+          850.4,
+          560.5,
+          312,
+          33
+        ],
+        "font": "24px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          364.6,
+          171.9,
+          20
+        ],
+        "contentWidth": 176,
+        "client": 172,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate",
+        "desc": "",
+        "rect": [
+          538.6,
+          651.6,
+          10.7,
+          16.8
+        ],
+        "contentWidth": 39,
+        "client": 11,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate",
+        "desc": "",
+        "rect": [
+          642.9,
+          651.6,
+          108,
+          16.8
+        ],
+        "contentWidth": 139,
+        "client": 108,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          1248.4,
+          726.8,
+          239.6,
+          22
+        ],
+        "contentWidth": 268,
+        "client": 240,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          1248.4,
+          754.8,
+          239.6,
+          22
+        ],
+        "contentWidth": 249,
+        "client": 240,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

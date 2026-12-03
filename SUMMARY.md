@@ -1,19 +1,31 @@
-# Summary: Hermes Agent Desktop visual & UX audit
+# Hermes Desktop visual and UX audit
 
-**Version 0.23.6+1219** · macOS 27.2.1 · 1920×1080 @1× · audited 2026-12-03 against the real running app (CDP + native automation).
+**Build 0.23.6+1294 · macOS 27.2.1 · 3 December 2026**
 
-**47 confirmed issues**: P0 0 · P1 2 · P2 11 · P3 34  ·  SHARED 43 · MACOS 4
+The live passes on build 0.23.6+1294 confirmed 66 issues, including 19 newly filed findings. Of the 47 earlier reports, 47 reproduced at least one filed defect. The native full-screen command now appears once, and the live release notes use different wording from the earlier feed.
 
-Coverage: 26 screens · 72 interaction states · 16 viewport configurations + width sweep · 287 original screenshots · 75 annotated · 29 close-ups · 11 videos.
+[Code review and diff findings](inventory/code-review-audit.md) · [Six-issue follow-up](inventory/remaining-issue-validation.md) · [Appearance-mode findings](inventory/appearance-mode-audit.md) · [Dashboard](index.html) · [Validation ledger](inventory/existing-issue-validation.md) · [Screens](inventory/current-screens.md) · [Interaction states](inventory/current-interactions.md) · [Viewports](inventory/current-viewports.md)
 
-## Top five
+## Current findings
 
-1. **ISSUE-001 (P1, Responsive)**: All navigation disappears below 640px window width; the window can still be resized down to 400px. Users who tile windows narrowly (Split View, Stage Manager, small laptop halves) lose all wayfinding; the app looks broken/empty and there is no visible recovery.
-2. **ISSUE-002 (P1, Typography)**: Markdown renderer turns a lone "*" before punctuation into an unterminated <em>: a character is dropped and the rest of the paragraph is italicised. It silently changes content. A user who copies the schedule gets an invalid 4-field cron expression, and the visual emphasis suggests meaning that is not there. Cron expressions, globs (*.js) and math are common in agent output.
-3. **ISSUE-003 (P2, Interaction)**: Clicking a truncated user message to read it puts the message into edit mode instead of expanding it. Reading a long prompt is a common action; turning it into editing risks accidental re-sends and branch creation, and causes a layout jump.
-4. **ISSUE-007 (P2, Responsive)**: The floating "N messages" / "Scroll to bottom" pill overlaps transcript content (table cells, code blocks). It hides message content, especially in data-heavy answers (tables, code) users are trying to read while new output streams in.
-5. **ISSUE-008 (P2, Responsive)**: Below 1024px the chat list disappears and the only way back is clicking the already-selected "Chats" item. Users lose their conversation list on common small-laptop widths (e.g. half of a 1920px display = 960px) with no visible recovery.
+**Severity** · P0 0 · P1 3 · P2 27 · P3 36
 
-## Open the dashboard
+**Category** · Responsive 9 · Alignment 3 · Sizing 2 · Overflow 6 · Content 7 · Other 2 · Accessibility 12 · Interaction 9 · Typography 5 · Spacing 2 · Visual Consistency 7 · Truncation 2
 
-`index.html` in this folder (fully offline, relative paths). The full write-up is in `REPORT.md`.
+**Platform scope** · SHARED 62 · MACOS 4. Windows and Linux were not visually tested.
+
+## Five highest-priority examples
+
+1. [ISSUE-049](issues/ISSUE-049.md) · New Agent and Add MCP dialogs lose three quarters of their surface below 640 px
+2. [ISSUE-002](issues/ISSUE-002.md) · A completed reply drops an asterisk from a cron schedule and italicizes the rest of the paragraph
+3. [ISSUE-001](issues/ISSUE-001.md) · Chats loses its primary navigation at the supported 400 px minimum width
+4. [ISSUE-052](issues/ISSUE-052.md) · Log filters and search are clipped beyond the Command Center window
+5. [ISSUE-056](issues/ISSUE-056.md) · The terminal split leaves only 40 px for composing a message
+
+## Coverage and evidence
+
+**64 screens · 163 interaction states · 22 screenshot-documented viewport sizes · 407 original captures · 81 annotated images · 19 issue close-ups · 22 videos**.
+
+The current annotations include 47 later-build reproductions and 34 images for 19 newly filed findings. The complete two-build package now contains 694 source captures, 156 annotations and 33 MP4 files. Original capture counts exclude issue-named copies and recording frames. The viewport count excludes intermediate video-only sweep sizes.
+
+[Current limitations](inventory/current-limitations.md) · [Earlier summary](SUMMARY-1219.md)

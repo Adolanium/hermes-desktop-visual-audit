@@ -1,5 +1,13 @@
 # ISSUE-037: Four different "no results" designs, and the Connections search field shows no focus ring
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The same unmatched query produced a Clear all link in Connections, Clear filters in Plugins and Skills, and no reset action in the Library empty panel. After Tab and Shift-Tab, the last three search wrappers had a blue inset ring. Connections showed no change in outline, shadow, background or border across the input and its first three ancestors.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-037-annotated.png) · [mode-empty-connections](../evidence/screenshots/original/R3-mode-empty-connections.png) · [mode-empty-connections measurements](../evidence/measurements/revalidation/mode-empty-connections.json) · [mode-empty-plugins](../evidence/screenshots/original/R3-mode-empty-plugins.png) · [mode-empty-plugins measurements](../evidence/measurements/revalidation/mode-empty-plugins.json) · [mode-empty-skills](../evidence/screenshots/original/R3-mode-empty-skills.png) · [mode-empty-skills measurements](../evidence/measurements/revalidation/mode-empty-skills.json) · [mode-empty-library](../evidence/screenshots/original/R3-mode-empty-library.png) · [mode-empty-library measurements](../evidence/measurements/revalidation/mode-empty-library.json) · [mode-connection-focus-comparison](../evidence/screenshots/original/R3-mode-connection-focus-comparison.png) · [mode-connection-focus-comparison measurements](../evidence/measurements/revalidation/mode-connection-focus-comparison.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

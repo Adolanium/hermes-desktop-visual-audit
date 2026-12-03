@@ -1,0 +1,143 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    960,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    960,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      960,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          201,
+          7,
+          752,
+          588
+        ],
+        "height": 588,
+        "scrollHeight": 3032
+      },
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          105,
+          752,
+          508
+        ],
+        "height": 508,
+        "scrollHeight": 4345
+      }
+    ],
+    "headings": [
+      {
+        "title": "",
+        "rect": [
+          237,
+          205.8,
+          680,
+          20.9
+        ],
+        "font": "16.1px"
+      },
+      {
+        "title": "Appearance",
+        "rect": [
+          289,
+          51,
+          560,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Layout",
+        "rect": [
+          289,
+          40.3,
+          568,
+          23.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "This device",
+        "rect": [
+          289,
+          488.2,
+          568,
+          23.2
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          288,
+          223.3,
+          1,
+          1
+        ],
+        "contentWidth": 37,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          735.6,
+          207.8,
+          1,
+          1
+        ],
+        "contentWidth": 85,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          653.1,
+          276.8,
+          1,
+          1
+        ],
+        "contentWidth": 56,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 960
+  }
+}

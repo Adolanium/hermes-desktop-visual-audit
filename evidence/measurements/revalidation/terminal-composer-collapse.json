@@ -1,0 +1,142 @@
+{
+  "hash": "#/",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "",
+        "desc": "",
+        "rect": [
+          39,
+          437.8,
+          18,
+          16.8
+        ],
+        "contentWidth": 26,
+        "client": 18,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 truncate",
+        "desc": "",
+        "rect": [
+          28,
+          576.6,
+          11,
+          16.8
+        ],
+        "contentWidth": 29,
+        "client": 11,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 400
+  },
+  "regions": [
+    [
+      "group/composer-dock z-30 flex flex-col absolute bottom-0 left-1/2 max-w-full -translate-x-1/2",
+      {
+        "x": 11,
+        "y": 417.21875,
+        "width": 66,
+        "height": 202.78125,
+        "top": 417.21875,
+        "right": 77,
+        "bottom": 620,
+        "left": 11
+      }
+    ],
+    [
+      "Message",
+      {
+        "x": 24,
+        "y": 467.21875,
+        "width": 40,
+        "height": 44.78125,
+        "top": 467.21875,
+        "right": 64,
+        "bottom": 512,
+        "left": 24
+      }
+    ],
+    [
+      "Send",
+      {
+        "x": 24,
+        "y": 573,
+        "width": 40,
+        "height": 24,
+        "top": 573,
+        "right": 64,
+        "bottom": 597,
+        "left": 24
+      }
+    ],
+    [
+      "Hide terminal",
+      {
+        "x": 366,
+        "y": 100.5,
+        "width": 24,
+        "height": 24,
+        "top": 100.5,
+        "right": 390,
+        "bottom": 124.5,
+        "left": 366
+      }
+    ],
+    [
+      "terminal xterm",
+      {
+        "x": 108,
+        "y": 133,
+        "width": 272,
+        "height": 475,
+        "top": 133,
+        "right": 380,
+        "bottom": 608,
+        "left": 108
+      }
+    ],
+    [
+      "Terminal input",
+      {
+        "x": 210,
+        "y": 133,
+        "width": 6,
+        "height": 15,
+        "top": 133,
+        "right": 216,
+        "bottom": 148,
+        "left": 210
+      }
+    ]
+  ]
+}

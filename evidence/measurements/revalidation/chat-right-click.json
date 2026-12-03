@@ -1,0 +1,129 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          1281.3,
+          336.3,
+          95.3,
+          42
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Routines\n›",
+        "rect": [
+          1155,
+          427.2,
+          348,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Items",
+        "rect": [
+          1155,
+          525.5,
+          348,
+          24.3
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "rows": [
+    [
+      "Open in new tab",
+      32,
+      "14px"
+    ],
+    [
+      "New window",
+      32,
+      "14px"
+    ],
+    [
+      "Open in terminal",
+      32,
+      "14px"
+    ],
+    [
+      "Rename…",
+      32,
+      "14px"
+    ],
+    [
+      "Pin",
+      32,
+      "14px"
+    ],
+    [
+      "Mark as unread",
+      32,
+      "14px"
+    ],
+    [
+      "Appearance",
+      24,
+      "12px"
+    ],
+    [
+      "Copy ID",
+      32,
+      "14px"
+    ],
+    [
+      "Branch",
+      32,
+      "14px"
+    ],
+    [
+      "Export",
+      32,
+      "14px"
+    ],
+    [
+      "Move to project",
+      24,
+      "12px"
+    ],
+    [
+      "Archive",
+      32,
+      "14px"
+    ],
+    [
+      "Delete",
+      32,
+      "14px"
+    ]
+  ]
+}

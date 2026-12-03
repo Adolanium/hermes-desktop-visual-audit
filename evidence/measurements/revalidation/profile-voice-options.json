@@ -1,0 +1,151 @@
+{
+  "hash": "#/settings?agentProfile=default&connection=local&panel=settings&tab=config%3Avoice",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "agent-page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          806
+        ],
+        "height": 806,
+        "scrollHeight": 1027
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          364,
+          81,
+          89.3,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "AGENT",
+        "rect": [
+          302,
+          247.6,
+          164,
+          16.8
+        ],
+        "font": "12px"
+      },
+      {
+        "title": "BEHAVIOR",
+        "rect": [
+          302,
+          362.4,
+          164,
+          16.8
+        ],
+        "font": "12px"
+      },
+      {
+        "title": "CAPABILITIES",
+        "rect": [
+          302,
+          545.2,
+          164,
+          16.8
+        ],
+        "font": "12px"
+      },
+      {
+        "title": "ACCESS",
+        "rect": [
+          302,
+          762,
+          164,
+          16.8
+        ],
+        "font": "12px"
+      },
+      {
+        "title": "Voice",
+        "rect": [
+          508,
+          247.6,
+          920,
+          33
+        ],
+        "font": "30px"
+      },
+      {
+        "title": "Conversation",
+        "rect": [
+          508,
+          338.2,
+          920,
+          15.4
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Listening",
+        "rect": [
+          508,
+          463.1,
+          920,
+          15.4
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Speaking",
+        "rect": [
+          508,
+          652.5,
+          920,
+          15.4
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          468.3,
+          102.5,
+          1,
+          1
+        ],
+        "contentWidth": 82,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

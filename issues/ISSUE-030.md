@@ -1,5 +1,13 @@
 # ISSUE-030: Shrinking the window with a long draft leaves the caret out of view (composer shows lines 12–22 while the caret is on line 30)
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · After shrinking, the editor ended at y=440 and the caret began at y=460.3. The transient draft was cleared.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-030-annotated.png) · [draft-multiline](../evidence/screenshots/original/R3-draft-multiline.png) · [draft-multiline measurements](../evidence/measurements/revalidation/draft-multiline.json) · [draft-resize](../evidence/screenshots/original/R3-draft-resize.png) · [draft-resize measurements](../evidence/measurements/revalidation/draft-resize.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

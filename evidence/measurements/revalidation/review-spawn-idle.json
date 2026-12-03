@@ -1,0 +1,100 @@
+{
+  "hash": "#/agents",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          7,
+          598,
+          788
+        ],
+        "height": 788,
+        "scrollHeight": 1189
+      }
+    ],
+    "headings": [
+      {
+        "title": "Spawn tree",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          205.7,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 206,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "p",
+        "cls": "",
+        "desc": "",
+        "rect": [
+          200,
+          6,
+          1,
+          19.6
+        ],
+        "contentWidth": 422,
+        "client": 1,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "items": [
+    "Search",
+    "Chats",
+    "Agents",
+    "Connections",
+    "Plugins & skills",
+    "Library",
+    "Routines",
+    "Notifications",
+    "Settings",
+    "Spawn tree",
+    "Close agents"
+  ],
+  "text": "Hermes Agent\nChats\nAgents\nConnections\nPlugins & skills\nLibrary\nRoutines\nNotifications\n1\nSettings\nSpawn tree\nLive subagent activity for the current turn.\nNo live subagents\nWhen a turn delegates work, child agents stream their progress here."
+}

@@ -1,0 +1,86 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "absolute inset-0 overflow-auto",
+        "rect": [
+          1190.4,
+          367.2,
+          324.6,
+          333.5
+        ],
+        "height": 325,
+        "scrollHeight": 360
+      },
+      {
+        "typ": "pre",
+        "cls": "max-h-32 overflow-y-auto overscroll-contain whitespace-pre-wrap wrap-break-word font-mono ",
+        "rect": [
+          572,
+          601.5,
+          36.6,
+          128
+        ],
+        "height": 128,
+        "scrollHeight": 3146
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          167.6,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 168,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "choices": [
+    "Branch",
+    "Last turn",
+    "Stage",
+    "Close",
+    "Message (⌘↵ to commit)",
+    "Generate commit message",
+    "Commit",
+    "More actions",
+    "Ask the agent to open PR",
+    "Create PR",
+    "Copy detail",
+    "Dismiss notification"
+  ]
+}

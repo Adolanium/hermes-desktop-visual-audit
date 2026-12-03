@@ -1,0 +1,23 @@
+{
+  "hashes": {
+    "config.yaml": "7779d2f9f7dd22de84918f4190b0c55aeb0d0013f59e7d2f135a252d84a8f1bd",
+    "ui-preferences.json": "7130ff101687f31a1cde4d7c7a60d2d1a35c57fe28dd62ed00e541942cb00707",
+    "window-state.json": "7004e78406ae191026b6e83ae7ab1d9661f48cebd5cf371d7be343ff62d46698",
+    "app.asar": "b8eded87081616b4d4174812d22eeae70dab08b628efdff7da99b52a55e65b68"
+  },
+  "transcripts": {
+    "sessions": {
+      "rows": 22,
+      "sha256": "b7469fc11de48fa8a8803e551fdca213394e293f96b6c7dea5d2f285a7774d71"
+    },
+    "messages": {
+      "rows": 652,
+      "sha256": "0f75e88ceb7db2529185031ea75f331a0e304a284cf4291884bce6d103fb90ca"
+    }
+  },
+  "images": [],
+  "main": [
+    "/Users/adolan/.hermes/hermes-agent/apps/desktop/release/mac-arm64/Hermes.app/Contents/MacOS/Hermes"
+  ],
+  "window": "1, 0, 30, 1526, 820"
+}

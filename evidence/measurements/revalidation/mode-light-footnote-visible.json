@@ -1,0 +1,63 @@
+{
+  "hash": "#/capabilities",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          772
+        ],
+        "height": 772,
+        "scrollHeight": 3487
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "measured": [
+    {
+      "label": "From the Hermes catalog",
+      "rect": [
+        777.7,
+        713.4,
+        658.3,
+        33.6
+      ],
+      "font": "10.4px",
+      "color": "oklab(0.200192 0.00000908226 0.00000400841 / 0.36)",
+      "background": [
+        254,
+        254,
+        254
+      ],
+      "ratio": 2.3
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 # ISSUE-047: Reopened chat restores an old scroll position, and sending a message does not scroll to it: your own message and the reply stay off-screen behind a "3 messages" pill
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Reopening the disposable chat restored scrollTop 415. After a local send and streamed reply, scrollTop stayed 415, the jump pill rose from 1 to 3 messages, and both new messages were below the viewport. The bottom-pinned control followed its new reply.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-047-annotated.png) · [remaining-scroll-reply](../evidence/screenshots/original/R3-remaining-scroll-reply.png) · [remaining-scroll-reply measurements](../evidence/measurements/revalidation/remaining-scroll-reply.json) · [remaining-scroll-up](../evidence/screenshots/original/R3-remaining-scroll-up.png) · [remaining-scroll-up measurements](../evidence/measurements/revalidation/remaining-scroll-up.json) · [remaining-scroll-reopened](../evidence/screenshots/original/R3-remaining-scroll-reopened.png) · [remaining-scroll-reopened measurements](../evidence/measurements/revalidation/remaining-scroll-reopened.json) · [remaining-scroll-submitted](../evidence/screenshots/original/R3-remaining-scroll-submitted.png) · [remaining-scroll-submitted measurements](../evidence/measurements/revalidation/remaining-scroll-submitted.json) · [remaining-scroll-bottom](../evidence/screenshots/original/R3-remaining-scroll-bottom.png) · [remaining-scroll-bottom measurements](../evidence/measurements/revalidation/remaining-scroll-bottom.json) · [remaining-scroll-control](../evidence/screenshots/original/R3-remaining-scroll-control.png) · [remaining-scroll-control measurements](../evidence/measurements/revalidation/remaining-scroll-control.json) · [Current recording](../evidence/videos/ISSUE-047-scroll-send-recheck.mp4) · [Reopened scroll position](../evidence/measurements/revalidation/remaining-scroll-reopened.json) · [Reply geometry](../evidence/measurements/revalidation/remaining-scroll-reply.json) · [Local model requests](../evidence/measurements/revalidation/remaining-local-provider.json) · [Six-issue follow-up](../inventory/remaining-issue-validation.md) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

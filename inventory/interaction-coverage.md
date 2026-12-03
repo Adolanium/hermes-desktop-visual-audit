@@ -1,5 +1,7 @@
 # Interaction coverage
 
+**Build 0.23.6+1294** · [Open the current record](current-interactions.md). The original inventory below covers build 0.23.6+1219.
+
 72 distinct interaction states were exercised and captured.
 
 | # | Area | State | Evidence |

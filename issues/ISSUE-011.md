@@ -1,5 +1,13 @@
 # ISSUE-011: Settings header is fixed at 191px (31% of a 620px window) with a ~110px empty band, and content is hard-clipped under it
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The Appearance scrolling region starts at y=191 in an 820 px window. The short-window capture shows the cost of the fixed header.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-011-annotated.png) · [appearance-header](../evidence/screenshots/original/R3-appearance-header.png) · [appearance-header measurements](../evidence/measurements/revalidation/appearance-header.json) · [matrix-compact-appearance](../evidence/screenshots/original/R3-matrix-compact-appearance.png) · [matrix-compact-appearance measurements](../evidence/measurements/revalidation/matrix-compact-appearance.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

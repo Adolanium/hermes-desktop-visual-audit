@@ -1,0 +1,108 @@
+{
+  "hash": "#/capabilities?tab=skills",
+  "outer": [
+    640,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    640,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      640,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          432,
+          572
+        ],
+        "height": 572,
+        "scrollHeight": 6308
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          233,
+          25,
+          352,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "apple-notes",
+        "rect": [
+          410.7,
+          259.4,
+          166.3,
+          28
+        ],
+        "font": "18px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          278.6,
+          452.3,
+          2.4,
+          15.6
+        ],
+        "contentWidth": 70,
+        "client": 2,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate text-[0.78rem] font-medium",
+        "desc": "",
+        "rect": [
+          278.6,
+          486.1,
+          72.1,
+          18.7
+        ],
+        "contentWidth": 98,
+        "client": 72,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 640
+  },
+  "sample": {
+    "placeholder": "Try “productivity”",
+    "ink": 110.77964782714844,
+    "available": 242,
+    "rect": [
+      270,
+      182.390625,
+      242,
+      20
+    ],
+    "overflow": "clip"
+  }
+}

@@ -1,5 +1,13 @@
 # ISSUE-035: Skill detail repeats its intro paragraph, and the skills search placeholder is cut off
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Apple Notes repeated the same paragraph at y=248 and y=510. At 1024 × 700 the placeholder Try “autonomous-ai-agents” occupied 185 px in a 126 px field with hard clipping. The suggested phrase changes between visits.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-035-annotated.png) · [mode-skills-width-1024](../evidence/screenshots/original/R3-mode-skills-width-1024.png) · [mode-skills-width-1024 measurements](../evidence/measurements/revalidation/mode-skills-width-1024.json) · [mode-skill-duplicate-final](../evidence/screenshots/original/R3-mode-skill-duplicate-final.png) · [mode-skill-duplicate-final measurements](../evidence/measurements/revalidation/mode-skill-duplicate-final.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

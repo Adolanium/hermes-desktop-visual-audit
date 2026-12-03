@@ -1,0 +1,42 @@
+{
+  "hash": "#/",
+  "outer": [
+    640,
+    168,
+    640,
+    241
+  ],
+  "inner": [
+    640,
+    168,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      640,
+      168
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 640
+  },
+  "proof": {
+    "visible": "visible",
+    "focus": true,
+    "placeholder": "Ask Hermes…",
+    "disabled": false,
+    "targets": [
+      "Current chat",
+      "New session",
+      "AUDIT-FILE Review the disposable garden change."
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "hash": "#/capabilities?tab=skills",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          772
+        ],
+        "height": 772,
+        "scrollHeight": 3613
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "apple-notes",
+        "rect": [
+          797.7,
+          204.8,
+          610.3,
+          28
+        ],
+        "font": "18px"
+      },
+      {
+        "title": "Apple Notes",
+        "rect": [
+          797.7,
+          551.8,
+          618.3,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Prerequisites",
+        "rect": [
+          797.7,
+          669.3,
+          618.3,
+          19.6
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "When to Use",
+        "rect": [
+          797.7,
+          800.9,
+          618.3,
+          19.6
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "duplicate": []
+}

@@ -1,5 +1,13 @@
 # ISSUE-046: Chat tab titles are clipped mid-letter with no ellipsis ("Reply with a H2 headi")
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The Advanced tab rendered 159.2 px of title text inside a 144 px label at 1526 and 400 px. The overflow was clipped without an ellipsis or mask. This build supplies the full name in a title tooltip and accessible label.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-046-annotated.png) · [mode-advanced-chat-wide](../evidence/screenshots/original/R3-mode-advanced-chat-wide.png) · [mode-advanced-chat-wide measurements](../evidence/measurements/revalidation/mode-advanced-chat-wide.json) · [mode-advanced-chat-min](../evidence/screenshots/original/R3-mode-advanced-chat-min.png) · [mode-advanced-chat-min measurements](../evidence/measurements/revalidation/mode-advanced-chat-min.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

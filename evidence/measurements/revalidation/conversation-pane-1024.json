@@ -1,0 +1,121 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    1024,
+    700,
+    0,
+    30
+  ],
+  "inner": [
+    1024,
+    700,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1024,
+      700
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          481,
+          51,
+          225.3,
+          624
+        ],
+        "height": 624,
+        "scrollHeight": 3511
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          814,
+          275.9,
+          95.3,
+          42
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Routines\n›",
+        "rect": [
+          722.3,
+          366.8,
+          278.7,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Items\n1\n›",
+        "rect": [
+          722.3,
+          465.1,
+          278.7,
+          25
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          154.3,
+          20
+        ],
+        "contentWidth": 162,
+        "client": 154,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          364.6,
+          147,
+          20
+        ],
+        "contentWidth": 176,
+        "client": 147,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate",
+        "desc": "",
+        "rect": [
+          572.8,
+          531.6,
+          50,
+          16.8
+        ],
+        "contentWidth": 139,
+        "client": 50,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1024
+  }
+}

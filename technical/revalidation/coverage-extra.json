@@ -1,0 +1,531 @@
+{
+  "screens": [
+    [
+      "mode-layout-wide",
+      "Advanced layout editor",
+      "Opened the editor, inspected interface modes and templates, resized, and exited with Done"
+    ],
+    [
+      "mode-classic-footer-wide",
+      "Classic chat",
+      "Exercised session tabs, status bar and responsive footer with an existing conversation"
+    ],
+    [
+      "mode-classic-settings-wide",
+      "Classic Settings · General",
+      "Inspected section navigation, basic appearance controls and title-bar actions"
+    ],
+    [
+      "mode-classic-theme-settings",
+      "Classic Settings · Theme",
+      "Opened the dedicated Classic theme page and inspected its modes and previews"
+    ],
+    [
+      "mode-classic-type-settings",
+      "Classic Settings · Typography",
+      "Opened the font and type controls"
+    ],
+    [
+      "mode-classic-window-settings",
+      "Classic Settings · Window & layout",
+      "Inspected layout, tab-strip and window controls, including the compact layout"
+    ],
+    [
+      "remaining-onboarding-appearance",
+      "Onboarding · Appearance",
+      "Re-ran initial setup in a disposable profile and tested Escape and focus traversal"
+    ],
+    [
+      "remaining-onboarding-model",
+      "Onboarding · Model",
+      "Checked the second step, returned with Back, and finished setup"
+    ],
+    [
+      "remaining-update-overlay",
+      "Software update · Release notes",
+      "Opened the current update dialog and tested notification layering"
+    ],
+    [
+      "review-ordinary-tree",
+      "Review workspace",
+      "Changed files in an ordinary Git worktree, with list/tree and stage controls"
+    ],
+    [
+      "review-hunks-top",
+      "Review · file diff",
+      "Opened changed files and traversed two distinct hunks"
+    ],
+    [
+      "review-editor-dirty",
+      "File preview · source editor",
+      "Edited and saved a disposable Markdown file"
+    ],
+    [
+      "review-approval-wide",
+      "Tool approval",
+      "Inspected the command and available decisions, rejected the request and verified its final state"
+    ],
+    [
+      "review-password-wide",
+      "Administrator password request",
+      "Examined the wide and compact dialog and cancelled with the password field empty"
+    ],
+    [
+      "review-quick-connected",
+      "Quick Entry window",
+      "Opened the native helper, inspected the selected target and sent a disposable prompt"
+    ],
+    [
+      "review-clarify-wide",
+      "Clarification card",
+      "Selected a fixture answer and confirmed it in the conversation"
+    ]
+  ],
+  "states": [
+    [
+      "native-fullscreen",
+      "Window",
+      "Native AXFullScreen mode"
+    ],
+    [
+      "native-filled",
+      "Window",
+      "macOS Window › Fill"
+    ],
+    [
+      "mode-light-appearance",
+      "Appearance",
+      "Actual Light mode selected"
+    ],
+    [
+      "mode-light-plugins-ready",
+      "Plugins",
+      "Plugin detail in Light"
+    ],
+    [
+      "mode-light-footnote-visible",
+      "Plugins",
+      "Light catalog footnote scrolled into view"
+    ],
+    [
+      "mode-dark-footnote-visible",
+      "Plugins",
+      "Dark catalog footnote scrolled into view"
+    ],
+    [
+      "mode-light-keys-expanded",
+      "Shortcuts",
+      "Light expanded keyboard shortcuts"
+    ],
+    [
+      "mode-dark-messaging-icons",
+      "Messaging",
+      "Dark brand icons measured against tile pixels"
+    ],
+    [
+      "mode-skills-width-1024",
+      "Skills",
+      "Long placeholder at compact width"
+    ],
+    [
+      "mode-empty-connections",
+      "Connections",
+      "Light keyboard focus with an unmatched query"
+    ],
+    [
+      "mode-empty-plugins",
+      "Plugins",
+      "Light keyboard focus with an unmatched query"
+    ],
+    [
+      "mode-empty-skills",
+      "Skills",
+      "Light keyboard focus with an unmatched query"
+    ],
+    [
+      "mode-empty-library",
+      "Library",
+      "Light keyboard focus with an unmatched query"
+    ],
+    [
+      "mode-theme-grid-mono",
+      "Themes",
+      "Classic Hermes in the unselected theme grid"
+    ],
+    [
+      "mode-theme-grid-classic",
+      "Themes",
+      "Classic Hermes after selection and reorder"
+    ],
+    [
+      "mode-classic-theme-applied",
+      "Themes",
+      "Classic Hermes palette applied to Chats"
+    ],
+    [
+      "mode-advanced-chat-wide",
+      "Advanced chat",
+      "Full-width Advanced tab strip"
+    ],
+    [
+      "mode-advanced-chat-min",
+      "Advanced chat",
+      "Minimum-width Advanced tab strip"
+    ],
+    [
+      "mode-advanced-view-min",
+      "Advanced chat",
+      "Compact View menu"
+    ],
+    [
+      "mode-layout-min",
+      "Layout editor",
+      "Minimum-width editor with templates"
+    ],
+    [
+      "mode-classic-settings-min",
+      "Classic Settings",
+      "Compact title bar"
+    ],
+    [
+      "mode-classic-sections-min",
+      "Classic Settings",
+      "Compact section navigator"
+    ],
+    [
+      "mode-classic-toolbar-239",
+      "Classic Settings",
+      "Export tooltip"
+    ],
+    [
+      "mode-classic-toolbar-267",
+      "Classic Settings",
+      "Import tooltip"
+    ],
+    [
+      "mode-classic-toolbar-295",
+      "Classic Settings",
+      "Reset tooltip"
+    ],
+    [
+      "mode-classic-focus-escape",
+      "Classic Settings",
+      "Tab passes from Settings into covered chat controls"
+    ],
+    [
+      "mode-classic-footer-min",
+      "Classic chat",
+      "Minimum-width build indicator"
+    ],
+    [
+      "mode-light-graph-ring-labels",
+      "Memory Graph",
+      "Dated rings in Mono Light"
+    ],
+    [
+      "mode-dark-graph-ring-labels",
+      "Memory Graph",
+      "Dated rings in Mono Dark"
+    ],
+    [
+      "mode-dark-classic-simple-chat",
+      "Classic chat",
+      "Chat with Dark and Simple independently verified"
+    ],
+    [
+      "remaining-menu-palette",
+      "Native menus",
+      "Palette advertises the Settings shortcut"
+    ],
+    [
+      "remaining-menu-shortcut",
+      "Native menus",
+      "⌘, opens Settings"
+    ],
+    [
+      "remaining-finder-image",
+      "File drop",
+      "Finder PNG produces an image chip"
+    ],
+    [
+      "remaining-finder-short",
+      "File drop",
+      "Finder text file becomes an inline path"
+    ],
+    [
+      "remaining-finder-long",
+      "File drop",
+      "Two path references wrap across five draft lines"
+    ],
+    [
+      "remaining-finder-hover",
+      "File drop",
+      "Hover exposes the internal image location"
+    ],
+    [
+      "remaining-finder-removed",
+      "File drop",
+      "Removing the chip leaves the matching local copy"
+    ],
+    [
+      "remaining-onboarding-appearance",
+      "Onboarding",
+      "Initial appearance step"
+    ],
+    [
+      "remaining-onboarding-escape",
+      "Onboarding",
+      "Escape and six Tab presses"
+    ],
+    [
+      "remaining-onboarding-model",
+      "Onboarding",
+      "Continue moves the dialog"
+    ],
+    [
+      "remaining-onboarding-back",
+      "Onboarding",
+      "Back returns to the original bounds"
+    ],
+    [
+      "remaining-onboarding-finished",
+      "Onboarding",
+      "Finish closes the rerun dialog"
+    ],
+    [
+      "remaining-update-card-toast",
+      "Update",
+      "Refreshed update card and visible Update ready toast"
+    ],
+    [
+      "remaining-update-overlay",
+      "Update",
+      "Release notes with the toast above the backdrop"
+    ],
+    [
+      "remaining-update-uninstall",
+      "Update",
+      "Toast overlaps the destructive action"
+    ],
+    [
+      "remaining-scroll-up",
+      "Conversation",
+      "Moved from the latest message into the transcript"
+    ],
+    [
+      "remaining-scroll-reopened",
+      "Conversation",
+      "Reopened a chat at its stored scroll position"
+    ],
+    [
+      "remaining-scroll-submitted",
+      "Conversation",
+      "Submitted a message while scrolled up"
+    ],
+    [
+      "remaining-scroll-reply",
+      "Conversation",
+      "Stream completed below the viewport"
+    ],
+    [
+      "remaining-scroll-bottom",
+      "Conversation",
+      "Jumped to the latest message"
+    ],
+    [
+      "remaining-scroll-control",
+      "Conversation",
+      "Control send followed the reply at the bottom"
+    ],
+    [
+      "review-preview-rendered",
+      "Preview",
+      "Rendered Markdown"
+    ],
+    [
+      "review-preview-source",
+      "Preview",
+      "Source view"
+    ],
+    [
+      "review-preview-diff-saved",
+      "Preview",
+      "Diff after saving a disposable edit"
+    ],
+    [
+      "review-editor-dirty",
+      "Preview",
+      "Dirty edit with Cancel and Save"
+    ],
+    [
+      "review-open",
+      "Review",
+      "Populated workspace"
+    ],
+    [
+      "review-flat-list",
+      "Review",
+      "Flat list of changes"
+    ],
+    [
+      "review-staged",
+      "Review",
+      "Staged one tracked file"
+    ],
+    [
+      "review-unstaged",
+      "Review",
+      "Unstaged the same file"
+    ],
+    [
+      "review-ordinary-tree",
+      "Review",
+      "Untracked directory selected"
+    ],
+    [
+      "review-ordinary-staged",
+      "Review",
+      "Staged directory reveals individual files"
+    ],
+    [
+      "review-ordinary-individual",
+      "Review",
+      "Individual staged file diff"
+    ],
+    [
+      "review-branch",
+      "Review",
+      "Branch with no differences"
+    ],
+    [
+      "review-ordinary-branch",
+      "Review",
+      "Populated read-only branch scope"
+    ],
+    [
+      "review-branch-file",
+      "Review",
+      "Opened committed branch difference"
+    ],
+    [
+      "review-lastturn-after",
+      "Review",
+      "Last-turn scope after a text-only turn"
+    ],
+    [
+      "review-hunks-bottom",
+      "Review",
+      "Scrolled multi-hunk diff"
+    ],
+    [
+      "review-tree-keyboard",
+      "Review",
+      "Keyboard traversal through and beyond the pane"
+    ],
+    [
+      "review-revert-confirm",
+      "Review",
+      "Opened revert confirmation and dismissed"
+    ],
+    [
+      "review-commit-actions",
+      "Review",
+      "Opened commit actions menu"
+    ],
+    [
+      "review-two-panes-1100",
+      "Review",
+      "Narrow Review alongside file preview"
+    ],
+    [
+      "review-review-alone-1100",
+      "Review",
+      "Same width with file preview closed"
+    ],
+    [
+      "review-approval-wide",
+      "Approvals",
+      "Pending fixture command"
+    ],
+    [
+      "review-approval-compact",
+      "Approvals",
+      "Pending approval at 400 px"
+    ],
+    [
+      "review-approval-scope",
+      "Approvals",
+      "Opened allow-scope choice"
+    ],
+    [
+      "review-denial-detail",
+      "Approvals",
+      "Expanded denied command output"
+    ],
+    [
+      "review-password-wide",
+      "Approvals",
+      "Administrator password prompt"
+    ],
+    [
+      "review-password-compact",
+      "Approvals",
+      "Password prompt at minimum width"
+    ],
+    [
+      "review-clarify-wide",
+      "Clarification",
+      "Pending single-choice question"
+    ],
+    [
+      "review-clarify-compact",
+      "Clarification",
+      "Pending question at minimum width"
+    ],
+    [
+      "review-clarify-answered",
+      "Clarification",
+      "Submitted choice shown in transcript"
+    ],
+    [
+      "review-spawn-running",
+      "Spawn tree",
+      "Live child task and model"
+    ],
+    [
+      "review-quick-registration",
+      "Quick Entry",
+      "Registered a test shortcut"
+    ],
+    [
+      "review-quick-connected",
+      "Quick Entry",
+      "Visible and connected helper"
+    ],
+    [
+      "review-quick-draft",
+      "Quick Entry",
+      "Entered a local chat prompt"
+    ],
+    [
+      "review-quick-delivered",
+      "Quick Entry",
+      "Delivery and reply confirmed"
+    ],
+    [
+      "review-gateway-interrupted",
+      "Connection",
+      "Stopped the disposable gateway and observed Offline"
+    ],
+    [
+      "review-gateway-recovered",
+      "Connection",
+      "Recovered to Connected"
+    ],
+    [
+      "review-green-accent",
+      "Appearance",
+      "Green accent selected"
+    ]
+  ]
+}

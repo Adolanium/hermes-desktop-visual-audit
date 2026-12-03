@@ -1,0 +1,93 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "dt-portal-scrollbar rounded-lg border border-(--ui-stroke-secondary) bg-[color-mix(in_srgb",
+        "rect": [
+          905,
+          24,
+          384,
+          309
+        ],
+        "height": 309,
+        "scrollHeight": 312
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block truncate text-(--ui-text-tertiary)",
+        "desc": "",
+        "rect": [
+          939.8,
+          50.5,
+          283.3,
+          16.5
+        ],
+        "contentWidth": 304,
+        "client": 283,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 truncate",
+        "desc": "",
+        "rect": [
+          941,
+          164.7,
+          59.2,
+          19.6
+        ],
+        "contentWidth": 163,
+        "client": 59,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "tiny": [
+    [
+      "$0.03/$0.12",
+      "10px"
+    ],
+    [
+      "·$0.0006",
+      "10px"
+    ],
+    [
+      "$1.00/$3.00",
+      "10px"
+    ],
+    [
+      "·$0.03",
+      "10px"
+    ]
+  ]
+}

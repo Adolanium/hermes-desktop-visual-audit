@@ -1,0 +1,258 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          0,
+          93,
+          400,
+          509
+        ],
+        "height": 509,
+        "scrollHeight": 3137
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block min-w-0 truncate font-medium tracking-wide uppercase group-data-[closeable]/tab:text",
+        "desc": "",
+        "rect": [
+          24,
+          58.5,
+          144,
+          21
+        ],
+        "contentWidth": 159,
+        "client": 144,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 400
+  },
+  "trace": {
+    "tab": {
+      "box": [
+        8,
+        53,
+        176,
+        32
+      ],
+      "name": "Reply with a H2 heading",
+      "title": "Reply with a H2 heading",
+      "nodes": [
+        {
+          "text": "Reply with a H2 heading",
+          "box": [
+            24,
+            58.5,
+            144,
+            21
+          ],
+          "ink": [
+            24,
+            59.5,
+            159.2,
+            19
+          ],
+          "client": 144,
+          "scroll": 159,
+          "overflow": "hidden",
+          "textOverflow": "clip",
+          "mask": "none"
+        }
+      ]
+    },
+    "controls": [
+      [
+        "Edit message",
+        [
+          28,
+          2217.6,
+          344,
+          101.6
+        ]
+      ],
+      [
+        "Restore checkpoint",
+        [
+          0,
+          2291.2,
+          24,
+          24
+        ]
+      ],
+      [
+        "Thought",
+        [
+          28,
+          2349.2,
+          65.5,
+          16.8
+        ]
+      ],
+      [
+        "Ran rm /private/tmp/hermes-aud",
+        [
+          45,
+          2381,
+          278,
+          16
+        ]
+      ],
+      [
+        "Dismiss",
+        [
+          329,
+          2379,
+          20,
+          20
+        ]
+      ],
+      [
+        "Branch in new chat",
+        [
+          234,
+          2472.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Copy",
+        [
+          270,
+          2472.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Read aloud",
+        [
+          306,
+          2472.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Refresh",
+        [
+          342,
+          2472.8,
+          30,
+          30
+        ]
+      ],
+      [
+        "Edit message",
+        [
+          33.8,
+          2514.8,
+          338.2,
+          34.4
+        ]
+      ],
+      [
+        "Restore checkpoint",
+        [
+          5.8,
+          2521.1,
+          24,
+          24
+        ]
+      ],
+      [
+        "Branch in new chat",
+        [
+          234,
+          2601.5,
+          30,
+          30
+        ]
+      ],
+      [
+        "Copy",
+        [
+          270,
+          2601.5,
+          30,
+          30
+        ]
+      ],
+      [
+        "Read aloud",
+        [
+          306,
+          2601.5,
+          30,
+          30
+        ]
+      ],
+      [
+        "Refresh",
+        [
+          342,
+          2601.5,
+          30,
+          30
+        ]
+      ],
+      [
+        "Add context",
+        [
+          26,
+          573,
+          24,
+          24
+        ]
+      ],
+      [
+        "Voice",
+        [
+          64,
+          573,
+          24,
+          24
+        ]
+      ],
+      [
+        "Send",
+        [
+          318,
+          573,
+          58,
+          24
+        ]
+      ]
+    ]
+  }
+}

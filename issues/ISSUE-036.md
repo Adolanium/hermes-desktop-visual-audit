@@ -1,5 +1,13 @@
 # ISSUE-036: Attachments behave inconsistently: images become a chip showing an internal storage path, text files are pasted as raw absolute paths
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Three native Finder drops reached the composer. The PNG became a chip with an internal copy path on hover and a 14 × 14 px remove button. Two text files became inline references displaying absolute paths across five lines. Removing the chip left a byte-identical PNG in composer-images.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-036-annotated.png) · [remaining-finder-hover](../evidence/screenshots/original/R3-remaining-finder-hover.png) · [remaining-finder-hover measurements](../evidence/measurements/revalidation/remaining-finder-hover.json) · [remaining-finder-long](../evidence/screenshots/original/R3-remaining-finder-long.png) · [remaining-finder-long measurements](../evidence/measurements/revalidation/remaining-finder-long.json) · [remaining-finder-image](../evidence/screenshots/original/R3-remaining-finder-image.png) · [remaining-finder-image measurements](../evidence/measurements/revalidation/remaining-finder-image.json) · [remaining-finder-short](../evidence/screenshots/original/R3-remaining-finder-short.png) · [remaining-finder-short measurements](../evidence/measurements/revalidation/remaining-finder-short.json) · [remaining-finder-removed](../evidence/screenshots/original/R3-remaining-finder-removed.png) · [remaining-finder-removed measurements](../evidence/measurements/revalidation/remaining-finder-removed.json) · [Current recording](../evidence/videos/ISSUE-036-finder-recheck.mp4) · [File hashes after removal](../evidence/measurements/revalidation/remaining-finder-removed.json) · [Chromium file-input control recording](../evidence/videos/ISSUE-036-file-drop-recheck.mp4) · [Six-issue follow-up](../inventory/remaining-issue-validation.md) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

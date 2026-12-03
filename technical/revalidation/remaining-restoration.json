@@ -1,0 +1,45 @@
+{
+  "files": {
+    "ui-preferences.json": {
+      "before": "7130ff101687f31a1cde4d7c7a60d2d1a35c57fe28dd62ed00e541942cb00707",
+      "after": "7130ff101687f31a1cde4d7c7a60d2d1a35c57fe28dd62ed00e541942cb00707",
+      "matches": true
+    },
+    "config.yaml": {
+      "before": "7779d2f9f7dd22de84918f4190b0c55aeb0d0013f59e7d2f135a252d84a8f1bd",
+      "after": "7779d2f9f7dd22de84918f4190b0c55aeb0d0013f59e7d2f135a252d84a8f1bd",
+      "matches": true
+    },
+    "window-state.json": {
+      "before": "7004e78406ae191026b6e83ae7ab1d9661f48cebd5cf371d7be343ff62d46698",
+      "after": "7004e78406ae191026b6e83ae7ab1d9661f48cebd5cf371d7be343ff62d46698",
+      "matches": true
+    }
+  },
+  "transcriptRows": {
+    "sessions": {
+      "rows": 22,
+      "sha256": "b7469fc11de48fa8a8803e551fdca213394e293f96b6c7dea5d2f285a7774d71"
+    },
+    "messages": {
+      "rows": 652,
+      "sha256": "0f75e88ceb7db2529185031ea75f331a0e304a284cf4291884bce6d103fb90ca"
+    }
+  },
+  "unchangedSessionsAndMessages": true,
+  "composerImageListingMatches": true,
+  "personalComposerImageCount": 0,
+  "debugListener": false,
+  "fixtureListener": false,
+  "scratchRemoved": true,
+  "fixtureFinderWindows": 0,
+  "normalMainProcess": true,
+  "mainExecutable": "/Users/adolan/.hermes/hermes-agent/apps/desktop/release/mac-arm64/Hermes.app/Contents/MacOS/Hermes",
+  "windowCountOriginSize": "1, 0, 30, 1526, 820",
+  "uiPreferences": {
+    "hermes-desktop-theme-v2": "mono",
+    "hermes-desktop-mode-v1": "dark",
+    "hermes.desktop.guidance.v1": "{\"firstTimeSplash\":\"not_applicable\",\"renameSplash\":\"seen\"}",
+    "hermes.desktop.interfaceMode.v1": "simple"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          0,
+          89,
+          400,
+          513
+        ],
+        "height": 513,
+        "scrollHeight": 860
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "controls": [
+    [
+      "BUTTON",
+      "",
+      "Show right sidebar",
+      356,
+      53,
+      32,
+      32
+    ],
+    [
+      "BUTTON",
+      "",
+      "Edit message",
+      28,
+      34,
+      344,
+      57
+    ],
+    [
+      "BUTTON",
+      "",
+      "Restore checkpoint",
+      0,
+      62,
+      24,
+      24
+    ],
+    [
+      "BUTTON",
+      "",
+      "Ran sudo -V",
+      45,
+      3,
+      108,
+      16
+    ],
+    [
+      "BUTTON",
+      "",
+      "Dismiss",
+      329,
+      1,
+      20,
+      20
+    ],
+    [
+      "BUTTON",
+      "",
+      "Branch in new chat",
+      234,
+      72,
+      30,
+      30
+    ],
+    [
+      "BUTTON",
+      "",
+      "Copy",
+      270,
+      72,
+      30,
+      30
+    ],
+    [
+      "BUTTON",
+      "",
+      "Read aloud",
+      306,
+      72,
+      30,
+      30
+    ],
+    [
+      "BUTTON",
+      "",
+      "Refresh",
+      342,
+      72,
+      30,
+      30
+    ],
+    [
+      "BUTTON",
+      "",
+      "Edit message",
+      67,
+      114,
+      305,
+      34
+    ],
+    [
+      "BUTTON",
+      "",
+      "Stop",
+      43,
+      123,
+      20,
+      20
+    ],
+    [
+      "BUTTON",
+      "",
+      "A Spring (Recommended)",
+      42,
+      249,
+      316,
+      30
+    ],
+    [
+      "BUTTON",
+      "",
+      "B Autumn",
+      42,
+      280,
+      316,
+      30
+    ],
+    [
+      "TEXTAREA",
+      "",
+      "Other (type your answer)",
+      74,
+      316,
+      278,
+      26
+    ],
+    [
+      "BUTTON",
+      "",
+      "Skip",
+      183,
+      374,
+      39,
+      20
+    ],
+    [
+      "BUTTON",
+      "",
+      "Confirm and continue ⏎",
+      226,
+      374,
+      146,
+      20
+    ],
+    [
+      "BUTTON",
+      "",
+      "AUDIT-FILE Review the disposable garden change.",
+      346,
+      344,
+      48,
+      7
+    ],
+    [
+      "BUTTON",
+      "",
+      "AUDIT-ASK-GATE Run the read-only version check in the disposable wor",
+      346,
+      351,
+      48,
+      7
+    ],
+    [
+      "BUTTON",
+      "",
+      "AUDIT-CHOICE Ask about the garden plots.",
+      346,
+      358,
+      48,
+      7
+    ],
+    [
+      "BUTTON",
+      "",
+      "Workspace: ordinary-garden",
+      24,
+      486,
+      129,
+      24
+    ],
+    [
+      "BUTTON",
+      "",
+      "Approval mode: Smart",
+      149,
+      486,
+      74,
+      24
+    ],
+    [
+      "BUTTON",
+      "",
+      "Model · custom:mock: mock-model",
+      242,
+      486,
+      91,
+      24
+    ],
+    [
+      "BUTTON",
+      "",
+      "Effort: Med",
+      329,
+      486,
+      47,
+      24
+    ],
+    [
+      "BUTTON",
+      "",
+      "Add context",
+      26,
+      573,
+      24,
+      24
+    ],
+    [
+      "DIV",
+      "textbox",
+      "Message",
+      28,
+      519,
+      344,
+      45
+    ],
+    [
+      "BUTTON",
+      "",
+      "Voice",
+      64,
+      573,
+      24,
+      24
+    ],
+    [
+      "BUTTON",
+      "",
+      "Stop",
+      327,
+      573,
+      49,
+      24
+    ]
+  ]
+}

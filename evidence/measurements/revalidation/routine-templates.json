@@ -1,0 +1,133 @@
+{
+  "hash": "#/cron",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          201,
+          7,
+          1318,
+          788
+        ],
+        "height": 788,
+        "scrollHeight": 2962
+      },
+      {
+        "typ": "pre",
+        "cls": "max-h-20 max-w-full overflow-auto bg-transparent px-2 py-1.5 text-(--ui-text-secondary) fo",
+        "rect": [
+          407,
+          338.6,
+          906,
+          80
+        ],
+        "height": 80,
+        "scrollHeight": 704
+      }
+    ],
+    "headings": [
+      {
+        "title": "Routines",
+        "rect": [
+          284,
+          25,
+          1004.9,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Paused",
+        "rect": [
+          288,
+          147.8,
+          51,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Create a new routine",
+        "rect": [
+          927,
+          56,
+          559,
+          36
+        ],
+        "font": "30px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1315.1,
+          218.3,
+          1,
+          1
+        ],
+        "contentWidth": 46,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "p",
+        "cls": "text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-h",
+        "desc": "",
+        "rect": [
+          926,
+          55,
+          1,
+          1
+        ],
+        "contentWidth": 488,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1509,
+          15,
+          1,
+          1
+        ],
+        "contentWidth": 37,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

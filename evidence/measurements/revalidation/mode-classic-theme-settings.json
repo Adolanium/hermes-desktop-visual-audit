@@ -1,0 +1,86 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=theme",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "aside",
+        "cls": "flex min-h-0 flex-col gap-0.5 overflow-y-auto bg-(--ui-sidebar-surface-background) px-2.5 ",
+        "rect": [
+          49,
+          49,
+          208,
+          722
+        ],
+        "height": 722,
+        "scrollHeight": 870
+      },
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          267,
+          99,
+          1200,
+          672
+        ],
+        "height": 672,
+        "scrollHeight": 987
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          92,
+          423.3,
+          114,
+          19.5
+        ],
+        "contentWidth": 121,
+        "client": 114,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          92,
+          695.3,
+          114,
+          19.5
+        ],
+        "contentWidth": 120,
+        "client": 114,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

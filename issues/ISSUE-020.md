@@ -1,5 +1,13 @@
 # ISSUE-020: Native menus: duplicate "Toggle Full Screen", duplicate "Check for Updates…", empty Help menu, no Settings… (⌘,) in the app menu
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Help and Hermes each expose Check for Updates. Help has no documentation command, Hermes has no Settings item, and View exposes reload and developer tools. View now contains one Toggle Full Screen command. The palette advertises ⌘, and pressing it opened Settings.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-020-annotated.png) · [remaining-menu-palette](../evidence/screenshots/original/R3-remaining-menu-palette.png) · [remaining-menu-palette measurements](../evidence/measurements/revalidation/remaining-menu-palette.json) · [remaining-menu-shortcut](../evidence/screenshots/original/R3-remaining-menu-shortcut.png) · [remaining-menu-shortcut measurements](../evidence/measurements/revalidation/remaining-menu-shortcut.json) · [Native menu contents](../evidence/measurements/revalidation/remaining-native-menus.json) · [Six-issue follow-up](../inventory/remaining-issue-validation.md) · [Native menu trees](../evidence/measurements/revalidation/native-menu-trees.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

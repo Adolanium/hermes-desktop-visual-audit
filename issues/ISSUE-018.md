@@ -1,5 +1,13 @@
 # ISSUE-018: Several text elements fail WCAG contrast and many labels are 10–10.4px
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The 12 px plugin links measured 2.80:1 in Light, the billing warning 2.84:1, and the catalog footnote 2.30:1 in Light and 2.57:1 in Dark. The Light COMPOSER shortcuts label measured 3.43:1 at 10.24 px. The model menu displayed 10 px prices.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-018-annotated.png) · [mode-light-plugins-ready](../evidence/screenshots/original/R3-mode-light-plugins-ready.png) · [mode-light-plugins-ready measurements](../evidence/measurements/revalidation/mode-light-plugins-ready.json) · [mode-light-billing](../evidence/screenshots/original/R3-mode-light-billing.png) · [mode-light-billing measurements](../evidence/measurements/revalidation/mode-light-billing.json) · [mode-light-footnote-visible](../evidence/screenshots/original/R3-mode-light-footnote-visible.png) · [mode-light-footnote-visible measurements](../evidence/measurements/revalidation/mode-light-footnote-visible.json) · [mode-dark-footnote-visible](../evidence/screenshots/original/R3-mode-dark-footnote-visible.png) · [mode-dark-footnote-visible measurements](../evidence/measurements/revalidation/mode-dark-footnote-visible.json) · [mode-light-keys-expanded](../evidence/screenshots/original/R3-mode-light-keys-expanded.png) · [mode-light-keys-expanded measurements](../evidence/measurements/revalidation/mode-light-keys-expanded.json) · [mode-dark-model-prices](../evidence/screenshots/original/R3-mode-dark-model-prices.png) · [mode-dark-model-prices measurements](../evidence/measurements/revalidation/mode-dark-model-prices.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

@@ -1,0 +1,55 @@
+{
+  "hash": "#/command-center?section=system",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto [scrollbar-gutter:stable]",
+        "rect": [
+          647,
+          320.5,
+          766,
+          491.5
+        ],
+        "height": 492,
+        "scrollHeight": 5746
+      }
+    ],
+    "headings": [
+      {
+        "title": "System",
+        "rect": [
+          646,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  }
+}

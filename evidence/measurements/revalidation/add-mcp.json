@@ -1,0 +1,126 @@
+{
+  "hash": "#/connections",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          806
+        ],
+        "height": 806,
+        "scrollHeight": 2104
+      }
+    ],
+    "headings": [
+      {
+        "title": "Connections",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Suggested for you",
+        "rect": [
+          284,
+          219.7,
+          124.4,
+          18.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Work & productivity",
+        "rect": [
+          284,
+          479.7,
+          137.4,
+          18.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Design & content",
+        "rect": [
+          284,
+          817.7,
+          118.3,
+          18.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Connect to a custom MCP",
+        "rect": [
+          512,
+          80.3,
+          256.2,
+          33
+        ],
+        "font": "30px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "p",
+        "cls": "text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-h",
+        "desc": "",
+        "rect": [
+          491,
+          67.3,
+          1,
+          1
+        ],
+        "contentWidth": 60,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1011.5,
+          89.8,
+          1,
+          1
+        ],
+        "contentWidth": 32,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

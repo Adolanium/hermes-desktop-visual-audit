@@ -1,0 +1,131 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          0,
+          93,
+          88,
+          509
+        ],
+        "height": 509,
+        "scrollHeight": 10166
+      }
+    ],
+    "headings": [
+      {
+        "title": "Layouts",
+        "rect": [
+          33,
+          83.5,
+          213,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block min-w-0 truncate font-medium tracking-wide uppercase group-data-[closeable]/tab:text",
+        "desc": "",
+        "rect": [
+          24,
+          58.5,
+          48,
+          21
+        ],
+        "contentWidth": 159,
+        "client": 48,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "",
+        "desc": "",
+        "rect": [
+          39,
+          437.8,
+          18,
+          16.8
+        ],
+        "contentWidth": 26,
+        "client": 18,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 truncate",
+        "desc": "",
+        "rect": [
+          28,
+          576.6,
+          11,
+          16.8
+        ],
+        "contentWidth": 29,
+        "client": 11,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 truncate",
+        "desc": "",
+        "rect": [
+          36,
+          348.8,
+          35,
+          15.3
+        ],
+        "contentWidth": 177,
+        "client": 35,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate text-[0.68rem] font-medium text-muted-foreground/80",
+        "desc": "",
+        "rect": [
+          296.5,
+          365.4,
+          63.5,
+          16.3
+        ],
+        "contentWidth": 73,
+        "client": 64,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 400
+  }
+}

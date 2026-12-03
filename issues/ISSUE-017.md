@@ -1,5 +1,13 @@
 # ISSUE-017: Right-click menu renders submenu items ("Appearance", "Move to project") at 12px in 24px rows; the same items are 14px/32px in the "…" menu
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The context submenu triggers measure 12 px type in 24 px rows. Other context items measure 14 px in 32 px rows. The parallel actions menu was opened for comparison.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-017-annotated.png) · [chat-right-click](../evidence/screenshots/original/R3-chat-right-click.png) · [chat-right-click measurements](../evidence/measurements/revalidation/chat-right-click.json) · [chat-dots-menu](../evidence/screenshots/original/R3-chat-dots-menu.png) · [chat-dots-menu measurements](../evidence/measurements/revalidation/chat-dots-menu.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

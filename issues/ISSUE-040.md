@@ -1,5 +1,13 @@
 # ISSUE-040: Onboarding re-run dialog ignores Escape, jumps 20px between steps, and has a sentence about metrics with no control
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Escape left the rerun dialog open. Continue moved its top from 260.2 to 239.7 px and Back restored it. The appearance step mentions optional metrics and offers only theme and navigation buttons. Finish closed setup and wrote the model step and skipped flag in the disposable profile.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-040-annotated.png) · [remaining-onboarding-appearance](../evidence/screenshots/original/R3-remaining-onboarding-appearance.png) · [remaining-onboarding-appearance measurements](../evidence/measurements/revalidation/remaining-onboarding-appearance.json) · [remaining-onboarding-escape](../evidence/screenshots/original/R3-remaining-onboarding-escape.png) · [remaining-onboarding-escape measurements](../evidence/measurements/revalidation/remaining-onboarding-escape.json) · [remaining-onboarding-model](../evidence/screenshots/original/R3-remaining-onboarding-model.png) · [remaining-onboarding-model measurements](../evidence/measurements/revalidation/remaining-onboarding-model.json) · [remaining-onboarding-back](../evidence/screenshots/original/R3-remaining-onboarding-back.png) · [remaining-onboarding-back measurements](../evidence/measurements/revalidation/remaining-onboarding-back.json) · [remaining-onboarding-finished](../evidence/screenshots/original/R3-remaining-onboarding-finished.png) · [remaining-onboarding-finished measurements](../evidence/measurements/revalidation/remaining-onboarding-finished.json) · [Current recording](../evidence/videos/ISSUE-040-onboarding-recheck.mp4) · [Tab cycle and Escape](../evidence/measurements/revalidation/remaining-onboarding-escape.json) · [Disposable profile after Finish](../evidence/measurements/revalidation/remaining-onboarding-persistence.json) · [Six-issue follow-up](../inventory/remaining-issue-validation.md) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

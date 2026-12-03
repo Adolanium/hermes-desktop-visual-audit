@@ -1,0 +1,150 @@
+{
+  "hash": "#/settings?agentProfile=default&connection=local",
+  "outer": [
+    1024,
+    700,
+    0,
+    30
+  ],
+  "inner": [
+    1024,
+    700,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1024,
+      700
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "agent-page-scroll",
+        "rect": [
+          201,
+          7,
+          816,
+          686
+        ],
+        "height": 686,
+        "scrollHeight": 1063
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          305,
+          81,
+          89.3,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Instructions",
+        "rect": [
+          233,
+          247.6,
+          431.3,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Behavior",
+        "rect": [
+          233,
+          435.3,
+          431.3,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Capabilities",
+        "rect": [
+          233,
+          629.3,
+          431.3,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Channels",
+        "rect": [
+          688.3,
+          247.6,
+          296.8,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Access",
+        "rect": [
+          688.3,
+          441.6,
+          296.8,
+          16
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Recent activity",
+        "rect": [
+          688.3,
+          547.6,
+          296.8,
+          16
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          409.3,
+          102.5,
+          1,
+          1
+        ],
+        "contentWidth": 82,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "max-w-[50%] truncate text-(--ui-text-tertiary)",
+        "desc": "",
+        "rect": [
+          422.6,
+          476.5,
+          200.6,
+          19.6
+        ],
+        "contentWidth": 225,
+        "client": 201,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1024
+  },
+  "requested": [
+    1024,
+    700
+  ]
+}

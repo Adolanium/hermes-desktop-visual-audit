@@ -1,0 +1,84 @@
+{
+  "hash": "#/settings?tab=keybinds&page=shortcuts",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          191,
+          1318,
+          622
+        ],
+        "height": 622,
+        "scrollHeight": 4178
+      }
+    ],
+    "headings": [
+      {
+        "title": "Keyboard Shortcuts",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Key bindings",
+        "rect": [
+          476,
+          283.8,
+          86.3,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "measured": [
+    {
+      "label": "COMPOSER",
+      "rect": [
+        494,
+        569.2,
+        71.2,
+        10.2
+      ],
+      "font": "10.24px",
+      "color": "oklab(0.200192 0.00000908226 0.00000400841 / 0.504)",
+      "background": [
+        246,
+        246,
+        246
+      ],
+      "ratio": 3.43
+    }
+  ]
+}

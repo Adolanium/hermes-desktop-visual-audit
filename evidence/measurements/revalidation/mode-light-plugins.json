@@ -1,0 +1,179 @@
+{
+  "hash": "#/capabilities",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          806
+        ],
+        "height": 806,
+        "scrollHeight": 1336
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Clean UI",
+        "rect": [
+          797.7,
+          204.8,
+          557.3,
+          28
+        ],
+        "font": "18px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "contrast": [
+    {
+      "type": "low-contrast",
+      "el": "span",
+      "label": "Official",
+      "ratio": 2.56,
+      "fontSize": 12,
+      "color": "rgb(154, 154, 154)",
+      "box": [
+        619,
+        669,
+        40,
+        18
+      ]
+    },
+    {
+      "type": "low-contrast",
+      "el": "span[data-slot=badge]",
+      "label": "Update",
+      "ratio": 2.91,
+      "fontSize": 12,
+      "color": "oklch(0.666 0.179 58.318)",
+      "box": [
+        668,
+        668,
+        50,
+        20
+      ]
+    },
+    {
+      "type": "tiny-text",
+      "el": "span",
+      "label": "User",
+      "fontSize": 10.4,
+      "box": [
+        330,
+        296,
+        349,
+        16
+      ]
+    },
+    {
+      "type": "tiny-text",
+      "el": "span",
+      "label": "Bundled",
+      "fontSize": 10.4,
+      "box": [
+        330,
+        420,
+        325,
+        16
+      ]
+    },
+    {
+      "type": "tiny-text",
+      "el": "span",
+      "label": "Community",
+      "fontSize": 10.4,
+      "box": [
+        330,
+        545,
+        306,
+        16
+      ]
+    },
+    {
+      "type": "tiny-text",
+      "el": "span",
+      "label": "Official",
+      "fontSize": 10.4,
+      "box": [
+        330,
+        670,
+        278,
+        16
+      ]
+    },
+    {
+      "type": "tiny-text",
+      "el": "span",
+      "label": "Bundled",
+      "fontSize": 10.4,
+      "box": [
+        330,
+        795,
+        327,
+        16
+      ]
+    },
+    {
+      "type": "tiny-text",
+      "el": "span",
+      "label": "Agent + Desktop",
+      "fontSize": 10.4,
+      "box": [
+        898,
+        406,
+        128,
+        20
+      ]
+    },
+    {
+      "type": "tiny-text",
+      "el": "p",
+      "label": "Review the source before installing. Changes apply",
+      "fontSize": 10.4,
+      "box": [
+        798,
+        654,
+        618,
+        17
+      ]
+    }
+  ]
+}

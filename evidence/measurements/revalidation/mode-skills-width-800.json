@@ -1,0 +1,77 @@
+{
+  "hash": "#/capabilities?tab=skills",
+  "outer": [
+    800,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    800,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      800,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          592,
+          572
+        ],
+        "height": 572,
+        "scrollHeight": 4755
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          233,
+          25,
+          512,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "apple-notes",
+        "rect": [
+          479.3,
+          242.6,
+          253.7,
+          28
+        ],
+        "font": "18px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 800
+  },
+  "sample": {
+    "placeholder": "Try “apple”",
+    "ink": 68.3634033203125,
+    "available": 402,
+    "rect": [
+      270,
+      165.59375,
+      402,
+      20
+    ],
+    "overflow": "clip"
+  }
+}

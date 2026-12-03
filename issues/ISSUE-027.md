@@ -1,5 +1,13 @@
 # ISSUE-027: Long code lines scroll horizontally with no visible scrollbar or fade, so the cut-off looks like the end of the line
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · A code block measured 882 px inside for 1,848 px of content. The resting screenshot has no visible end-of-line overflow cue.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-027-annotated.png) · [conversation-code](../evidence/screenshots/original/R3-conversation-code.png) · [conversation-code measurements](../evidence/measurements/revalidation/conversation-code.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

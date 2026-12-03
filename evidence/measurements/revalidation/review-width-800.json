@@ -1,0 +1,57 @@
+{
+  "hash": "#/local-40a7c97abe96ac9d57f151e06faab604aa5445c7ba8ceb989ee6d1e6226a5aaa",
+  "outer": [
+    800,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    800,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      800,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "pre",
+        "cls": "max-h-32 overflow-y-auto overscroll-contain whitespace-pre-wrap wrap-break-word font-mono ",
+        "rect": [
+          450,
+          401.5,
+          36.6,
+          128
+        ],
+        "height": 128,
+        "scrollHeight": 3146
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 800
+  },
+  "proof": {
+    "pane": null,
+    "tree": [],
+    "diff": null,
+    "reviewPanel": null,
+    "previewPanel": null,
+    "footer": [],
+    "controls": [],
+    "focus": [
+      "BODY",
+      "Hermes Agent\nChats\nAgents\nConnections\n"
+    ]
+  }
+}

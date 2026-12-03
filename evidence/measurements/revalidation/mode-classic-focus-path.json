@@ -1,0 +1,369 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          45,
+          115.3,
+          310,
+          459.7
+        ],
+        "height": 460,
+        "scrollHeight": 986
+      }
+    ],
+    "headings": [],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "inline-flex h-full items-center gap-1 rounded-none px-1.5 text-[0.6875rem] transition-colo",
+        "rect": [
+          325.6,
+          600,
+          125.3,
+          20
+        ]
+      }
+    ],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "path": [
+    {
+      "name": "Reply with a H2 heading",
+      "inside": false,
+      "covered": true,
+      "tag": "DIV",
+      "rect": [
+        122,
+        0,
+        172,
+        34
+      ],
+      "outline": "solid"
+    },
+    {
+      "name": "New session tab",
+      "inside": false,
+      "covered": true,
+      "tag": "BUTTON",
+      "rect": [
+        196,
+        5,
+        24,
+        24
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "",
+      "inside": false,
+      "covered": true,
+      "tag": "BUTTON",
+      "rect": [
+        4,
+        600,
+        14,
+        20
+      ],
+      "outline": "auto"
+    },
+    {
+      "name": "Backend\nready",
+      "inside": false,
+      "covered": true,
+      "tag": "BUTTON",
+      "rect": [
+        20,
+        600,
+        107,
+        20
+      ],
+      "outline": "auto"
+    },
+    {
+      "name": "adolan",
+      "inside": false,
+      "covered": true,
+      "tag": "BUTTON",
+      "rect": [
+        129,
+        600,
+        63,
+        20
+      ],
+      "outline": "auto"
+    },
+    {
+      "name": "Smart",
+      "inside": false,
+      "covered": true,
+      "tag": "BUTTON",
+      "rect": [
+        262,
+        600,
+        61,
+        20
+      ],
+      "outline": "auto"
+    },
+    {
+      "name": "v0.23.6+1294 (+2)",
+      "inside": false,
+      "covered": true,
+      "tag": "BUTTON",
+      "rect": [
+        326,
+        600,
+        125,
+        20
+      ],
+      "outline": "auto"
+    },
+    {
+      "name": "Close settings",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        319,
+        53,
+        24,
+        24
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "General",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        57,
+        50,
+        91,
+        28
+      ],
+      "outline": "auto"
+    },
+    {
+      "name": "",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        227,
+        52,
+        24,
+        24
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        255,
+        52,
+        24,
+        24
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        283,
+        52,
+        24,
+        24
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Appearance",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        136,
+        87,
+        70,
+        16
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Redesigned interface",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        211,
+        36,
+        20
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Switch language",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        322,
+        128,
+        24
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Intro Splash",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        438,
+        36,
+        20
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Model Pricing",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        549,
+        36,
+        20
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Reopen Last Chat on Launch",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        335,
+        36,
+        20
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Show 9 tips again",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        474,
+        102,
+        16
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "In-App Tips",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        504,
+        36,
+        20
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Guided Tours",
+      "inside": true,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        65,
+        463,
+        36,
+        20
+      ],
+      "outline": "none"
+    },
+    {
+      "name": "Search\n⌘\nK",
+      "inside": false,
+      "covered": false,
+      "tag": "BUTTON",
+      "rect": [
+        137,
+        32,
+        125,
+        24
+      ],
+      "outline": "auto"
+    },
+    {
+      "name": "Scroll tabs left",
+      "inside": false,
+      "covered": true,
+      "tag": "BUTTON",
+      "rect": [
+        122,
+        5,
+        24,
+        24
+      ],
+      "outline": "solid"
+    },
+    {
+      "name": "Reply with a H2 heading",
+      "inside": false,
+      "covered": true,
+      "tag": "DIV",
+      "rect": [
+        24,
+        0,
+        172,
+        34
+      ],
+      "outline": "solid"
+    }
+  ]
+}

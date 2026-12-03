@@ -1,5 +1,13 @@
 # ISSUE-014: Command palette list is capped at 320px (≈9 of 62 rows) regardless of window height; search text is smaller than the items
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · 62 command options occupy 2,205 px of scrollable content in a 320 px list.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-014-annotated.png) · [palette-measured](../evidence/screenshots/original/R3-palette-measured.png) · [palette-measured measurements](../evidence/measurements/revalidation/palette-measured.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

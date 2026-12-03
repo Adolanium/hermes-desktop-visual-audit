@@ -1,0 +1,50 @@
+{
+  "hash": "",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "receipt": {
+    "source": "macOS Finder native drag",
+    "file": "short-note",
+    "operation": "Finder drag short-note (1928.0, 213.0) to (677.0, 737.390625)",
+    "editor": {
+      "x": 677,
+      "y": 737.390625,
+      "rect": [
+        577,
+        685,
+        906,
+        44.78125
+      ],
+      "content": "",
+      "mentions": []
+    },
+    "chips": [],
+    "copies": []
+  }
+}

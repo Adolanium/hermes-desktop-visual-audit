@@ -1,0 +1,108 @@
+{
+  "hash": "#/cron",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Routines",
+        "rect": [
+          16,
+          61,
+          368,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Paused",
+        "rect": [
+          20,
+          252.6,
+          51,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Create a new routine",
+        "rect": [
+          17,
+          56,
+          367,
+          36
+        ],
+        "font": "30px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          279.1,
+          323.1,
+          1,
+          1
+        ],
+        "contentWidth": 46,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "p",
+        "cls": "text-[length:var(--conversation-caption-font-size)] leading-(--conversation-caption-line-h",
+        "desc": "",
+        "rect": [
+          16,
+          55,
+          1,
+          1
+        ],
+        "contentWidth": 488,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          383,
+          15,
+          1,
+          1
+        ],
+        "contentWidth": 37,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 400
+  }
+}

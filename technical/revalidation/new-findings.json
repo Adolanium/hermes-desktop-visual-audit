@@ -1,0 +1,870 @@
+[
+  [
+    49,
+    "P1",
+    "Responsive",
+    "New Agent and Add MCP dialogs lose three quarters of their surface below 640 px",
+    "Agents › New agent · Connections › Add MCP server",
+    "400 × 620; transition tested at 640 and 639 × 620",
+    "The compact layout expands the dialog to the viewport size, then shifts it upward and left by half its dimensions. Its title and form fields leave the window.",
+    "The entire sheet should be reachable at the supported minimum window size.",
+    "At 400 × 620, only its lower-right 200 × 310 px quadrant is visible in the upper-left corner.",
+    "A user cannot see or operate the ordinary creation form with the pointer.",
+    [
+      "Open Agents and select New agent.",
+      "With the dialog open, resize the window from 640 to 639 px wide.",
+      "Repeat in Connections with Add MCP server. Use Escape to cancel."
+    ],
+    "At 640 × 620 the New Agent dialog is at (96, 46.5) and measures 448 × 527. At 639 × 620 its origin is (−319.5, −310) and at 400 × 620 it is (−200, −310).",
+    "The compact fixed dialog sets top and left to zero while retaining translate: −50% −50%. The independently styled New Routine sheet stays inside the viewport. A later disposable session reproduced left-edge clipping on the administrator-password dialog at 400 × 620. Send and Cancel each started at x = −176 px.",
+    "Clear the centering translation when the sheet switches to edge anchoring. Keep the form body scrollable and the footer reachable.",
+    [
+      [
+        "dialog-clipping-confirmed",
+        [
+          1,
+          1,
+          199,
+          309
+        ],
+        "Only 25% of the dialog is inside the window"
+      ],
+      [
+        "add-mcp-min",
+        [
+          1,
+          1,
+          199,
+          309
+        ],
+        "Add MCP shows the same clipped quadrant"
+      ],
+      [
+        "review-password-compact",
+        [
+          1,
+          175,
+          178,
+          292
+        ],
+        "The same left-edge cutoff reaches the administrator password dialog"
+      ]
+    ],
+    [
+      "dialog-clipping-confirmed",
+      "add-mcp-min",
+      "review-password-compact"
+    ],
+    true
+  ],
+  [
+    50,
+    "P2",
+    "Alignment",
+    "The sidebar button covers the first letters of page headings",
+    "Agents, Routines and Memory Graph · collapsed navigation",
+    "400 × 620",
+    "At compact widths the floating Show sidebar button occupies the same space as the page title. The first letter appears inside the button.",
+    "The title and the control that opens navigation should occupy separate space.",
+    "Agents and Routines both paint their leading glyphs across the reveal button. Library places its button on a separate line.",
+    "The header is difficult to read and the overlapping symbol obscures what opens the sidebar.",
+    [
+      "Open Agents in the main navigation.",
+      "Reduce the window to 400 px wide and inspect the first letter of Agents.",
+      "Open the sidebar and choose Routines to see the same collision."
+    ],
+    "On Agents, the button occupies x=8–38, y=53–83. The title text range starts at (16, 53), giving a 22 × 30 px intersection of bounding boxes.",
+    "Hit testing at (23, 70) returns Show sidebar. The screenshot shows painted glyphs crossing the control. The button opens navigation on this route.",
+    "Reserve an inline button slot in the compact header or offset the heading by the button width and gap.",
+    [
+      [
+        "agents-title-overlap",
+        [
+          6,
+          50,
+          95,
+          110
+        ],
+        "Show sidebar overlaps the A in Agents"
+      ],
+      [
+        "routines-title-overlap",
+        [
+          6,
+          50,
+          118,
+          110
+        ],
+        "The Routines heading has the same collision"
+      ]
+    ],
+    [
+      "agents-title-overlap",
+      "routines-title-overlap"
+    ],
+    true
+  ],
+  [
+    51,
+    "P2",
+    "Sizing",
+    "The workspace picker collapses to an 8 px button in a three-pane chat",
+    "Conversation › composer toolbar with both sidebars open",
+    "1024 × 700",
+    "The composer keeps its workspace, approval, model and reasoning controls on one cramped row. The workspace button loses its name and most of its icon.",
+    "A compact toolbar should keep the project control identifiable and clickable, using another row or an overflow menu if needed.",
+    "The workspace button measures 8 × 24 px. At normal width the same control shows a folder icon and the active directory name.",
+    "The active working directory is difficult to verify before sending a request.",
+    [
+      "Open an existing chat with a workspace.",
+      "Open the right sidebar and resize the window to 1024 × 700.",
+      "Inspect the first control in the composer and compare it with the same chat at 1526 px wide."
+    ],
+    "The workspace button is at x=501 with width 8 and scrollWidth 19. The composer surface is 193.3 px wide.",
+    "The workspace button allows flex shrink. Its content overflows its box inside a clipped composer surface. This occurs with the model picker closed.",
+    "Give the workspace affordance a usable minimum width and reflow or group secondary controls as the chat column narrows.",
+    [
+      [
+        "workspace-button-clipped",
+        [
+          497,
+          524,
+          513,
+          556
+        ],
+        "The workspace button measures 8 × 24 px"
+      ]
+    ],
+    [
+      "workspace-button-clipped",
+      "conversation-pane-1024"
+    ],
+    true
+  ],
+  [
+    52,
+    "P2",
+    "Overflow",
+    "Log filters and search are clipped beyond the Command Center window",
+    "Command Center › System › Recent logs",
+    "400 × 620",
+    "The log grid allows a child to grow beyond its track. The filter bar follows the wide log content past the window edge.",
+    "Filter controls should wrap within the visible panel. Long log lines can scroll inside the log viewer.",
+    "At minimum width the user sees the Recent logs heading and clipped lines. The log-search field starts 236 px beyond the right edge.",
+    "Users lose pointer access to the controls needed to locate a specific log entry.",
+    [
+      "Open the command palette and choose System under Command Center, or choose Usage and switch to System.",
+      "Resize the window to 400 × 620 and inspect Recent logs.",
+      "Widen the window and compare the filter row."
+    ],
+    "The grid track measures 336 px, its log child 758 px, and the main container 400 px with scrollWidth 790. The search input begins at x=636.",
+    "The main container uses overflow:hidden. The horizontal overflow includes the toolbar on the same grid item as the log.",
+    "Allow the grid child to shrink, constrain the log body separately and wrap the filter and search controls.",
+    [
+      [
+        "system-log-filters",
+        [
+          29,
+          282,
+          397,
+          325
+        ],
+        "Search starts at x=636, beyond the right edge"
+      ],
+      [
+        "center-system",
+        [
+          640,
+          267,
+          1420,
+          349
+        ],
+        "At desktop width the filters appear above the log"
+      ]
+    ],
+    [
+      "system-log-filters",
+      "center-system"
+    ],
+    true
+  ],
+  [
+    53,
+    "P3",
+    "Content",
+    "The Command Center chat filter promises views and actions it cannot find",
+    "Command Center › Chats › search",
+    "400 × 620 and 1526 × 820",
+    "The field uses the global command palette’s placeholder even though its results are limited to chat records.",
+    "The placeholder should describe the searchable records, or the field should provide the views and actions it advertises.",
+    "The known action Keyboard shortcuts returns no matching results. A chat-title fragment returns the expected chat. The same action appears in global Search.",
+    "Users can conclude that an available command is missing or try the wrong search repeatedly.",
+    [
+      "Open Command Center › Chats and read the empty search field.",
+      "Enter Keyboard shortcuts, then replace it with a fragment of an existing chat title.",
+      "Repeat Keyboard shortcuts in the global command palette."
+    ],
+    "The 336 px compact field displays “Search chats, views, and actions”. The settled action query yields zero results. The chat-title positive control yields one.",
+    "The mismatch occurs in the inline list filter. Both comparison queries were entered through the UI.",
+    "Use a chat-specific placeholder such as “Search chats” or expose command results here.",
+    [
+      [
+        "center-search-promise",
+        [
+          30,
+          157,
+          370,
+          199
+        ],
+        "The field advertises views and actions"
+      ],
+      [
+        "center-search-action",
+        [
+          640,
+          130,
+          1425,
+          357
+        ],
+        "A known action returns no matches"
+      ]
+    ],
+    [
+      "center-search-promise",
+      "center-search-match",
+      "global-search-action"
+    ],
+    true
+  ],
+  [
+    54,
+    "P2",
+    "Other",
+    "The daily token chart compresses a missing calendar day without marking the gap",
+    "Command Center › Usage › Daily tokens",
+    "1526 × 820",
+    "The chart gives every recorded date an equal-width bar and labels only its endpoints. A skipped date takes up no space, so elapsed time is distorted.",
+    "Daily positions should preserve calendar spacing or each plotted bar should identify its date on a categorical axis.",
+    "November 28 and November 30 are adjacent. Their centers are the same distance apart as November 30 and December 1.",
+    "The largest bar can be attributed to the wrong day when the reader follows the date axis.",
+    [
+      "Open Command Center › Usage with activity on nonconsecutive days.",
+      "Inspect the endpoints and compare adjacent bar dates.",
+      "Switch between 7d and 30d with the same activity range."
+    ],
+    "The five bar start positions are 646, 799.8, 953.6, 1107.4 and 1261.2 px. Their dates are Nov 28, Nov 30, Dec 1, Dec 2 and Dec 3.",
+    "The native title on each rendered bar supplies its date and totals. The UI provides no indication of whether Nov 29 is zero or missing data.",
+    "Use calendar-day buckets, represent missing data explicitly, or label each categorical bar.",
+    [
+      [
+        "usage-missing-day",
+        [
+          643,
+          280,
+          1418,
+          443
+        ],
+        "The two-day gap takes one ordinary bar interval"
+      ]
+    ],
+    [
+      "usage-missing-day",
+      "usage-week"
+    ],
+    false
+  ],
+  [
+    55,
+    "P2",
+    "Accessibility",
+    "Memory Graph node labels are available on hover and absent from keyboard navigation",
+    "Memory Graph › populated graph canvas",
+    "1526 × 820",
+    "Pointing at the white skill node reveals its name and its relationship to a memory. There is no equivalent node focus target or accessible list in the graph.",
+    "Keyboard and assistive-technology users should be able to discover the same nodes, labels and relationships.",
+    "Tab visits playback, the timeline, import/export, close and the global navigation. It returns to playback without visiting a single node.",
+    "A keyboard-only user can operate the timeline while missing the information the graph exists to show.",
+    [
+      "Open the command palette and choose Memory Graph with existing graph data.",
+      "Point at a visible node and observe the label.",
+      "Move the pointer away and press Tab through a complete cycle."
+    ],
+    "An 18-step trace includes a complete 13-stop cycle. The canvas has no individual node controls in the renderer accessibility tree.",
+    "The pointed node and connected label are drawn on the canvas. The graph exposes a semantic timeline slider and real buttons, which provides a control case for the accessibility-tree inspection.",
+    "Expose a keyboard-operable node list or a navigable graph with accessible names and relationship descriptions.",
+    [
+      [
+        "graph-pointer-label",
+        [
+          581,
+          419,
+          817,
+          565
+        ],
+        "Pointing at a node reveals its name and link"
+      ]
+    ],
+    [
+      "graph-focus-path",
+      "graph-pointer-label"
+    ],
+    true
+  ],
+  [
+    56,
+    "P2",
+    "Responsive",
+    "The terminal split leaves only 40 px for composing a message",
+    "Chats › integrated Terminal › compact split view",
+    "400 × 620",
+    "The terminal stays beside the chat at the minimum window width. The chat becomes a narrow strip even with the conversation list hidden.",
+    "At small widths the terminal should open as a separate view or overlay and preserve a useful editing width.",
+    "The message editor is 40 px wide. The placeholder, toolbar and Send label are clipped, while an idle shell occupies most of the window.",
+    "A user working with both surfaces cannot read or compose a normal line of text in the chat.",
+    [
+      "Open Chats and choose Toggle terminal in the command palette. Dismiss the palette.",
+      "Resize the window to 400 × 620.",
+      "Hide the terminal and compare the available editing area."
+    ],
+    "The composer dock is 66 px wide and the editor is 40 px wide at x=24. The terminal text surface alone measures 272 px.",
+    "The reduced space affects the entire chat. The earlier workspace-button finding concerns toolbar allocation within a three-pane conversation. No command was entered in the terminal.",
+    "Set a minimum useful width for the chat and switch terminal presentation before that width is crossed.",
+    [
+      [
+        "terminal-composer-collapse",
+        [
+          11,
+          423,
+          78,
+          610
+        ],
+        "The editor is 40 px wide next to the terminal"
+      ],
+      [
+        "terminal-closed-min",
+        [
+          10,
+          461,
+          390,
+          614
+        ],
+        "Closing the terminal restores the composer width"
+      ]
+    ],
+    [
+      "terminal-composer-collapse",
+      "terminal-closed-min"
+    ],
+    true
+  ],
+  [
+    57,
+    "P2",
+    "Accessibility",
+    "Classic Settings exposes three unnamed configuration buttons",
+    "Classic Settings › compact title bar",
+    "400 × 620",
+    "The three configuration icons gain tooltips on hover. At rest, none has an accessible name in the renderer accessibility tree.",
+    "Export, Import and Reset should expose their names before hover and whenever keyboard or assistive technology reaches them.",
+    "All three controls are focusable unnamed buttons at rest. Hover adds an accessible description for each. The adjacent Close settings button has a name at rest.",
+    "Someone navigating a list of buttons cannot distinguish export from import or reset.",
+    [
+      "Use the Classic interface by turning off Redesigned interface in Appearance.",
+      "At 400 × 620, open Settings and move the pointer into the body.",
+      "Inspect the title-bar buttons in the accessibility tree. Hover the export, import and reset icons in turn."
+    ],
+    "The three 24 × 24 px buttons start at x=227, 255 and 283 near y=52. Their names are empty. The hovered descriptions read Export config, Import config and Reset to defaults.",
+    "CDP queried the AX node at each button center. The tooltip adds describedby on hover, while the button name remains empty. No configuration action was activated.",
+    "Give each icon button a stable accessible name using its existing action label.",
+    [
+      [
+        "mode-classic-toolbar-rest",
+        [
+          224,
+          49,
+          309,
+          79
+        ],
+        "All three focusable configuration buttons have empty names at rest"
+      ],
+      [
+        "mode-classic-toolbar-295",
+        [
+          273,
+          48,
+          310,
+          81
+        ],
+        "Hover supplies a description for Reset to defaults"
+      ]
+    ],
+    [
+      "mode-classic-toolbar-rest",
+      "mode-classic-toolbar-239",
+      "mode-classic-toolbar-267",
+      "mode-classic-toolbar-295"
+    ],
+    true
+  ],
+  [
+    58,
+    "P2",
+    "Overflow",
+    "Classic status bar cuts off the build number and its trailing indicator",
+    "Classic chat › Advanced status bar",
+    "800 × 620 and 400 × 620",
+    "The right-hand status group keeps the full-width version button inside a container that clips its trailing text.",
+    "The build label and its trailing indicator should remain readable or be represented by a clearly accessible compact control.",
+    "At 400 px the build label loses the build number and the (+2) suffix. The same footer shows the entire label at 800 px.",
+    "The user cannot read the running build or the trailing status indicator at the narrow supported window size.",
+    [
+      "Switch to Advanced interface mode and turn off Redesigned interface.",
+      "Open an existing chat and display the full status bar.",
+      "Resize from 800 × 620 to 400 × 620 and compare the bottom-right version button."
+    ],
+    "The 125.3 px version button spans x=325.6–450.9. Its clipping parent ends at x=396. About 55 px of the button extend past that edge.",
+    "The group has overflow-x: clip, clientWidth 222 and scrollWidth 277. The document itself has no horizontal scrollbar.",
+    "Use a compact status arrangement with an accessible overflow control or shorten lower-priority fields before clipping the version.",
+    [
+      [
+        "mode-classic-footer-min",
+        [
+          319,
+          596,
+          398,
+          619
+        ],
+        "The end of the build label lies 55 px beyond its container"
+      ],
+      [
+        "mode-classic-footer-wide",
+        [
+          650,
+          596,
+          798,
+          619
+        ],
+        "The wider footer has room for the build and suffix"
+      ]
+    ],
+    [
+      "mode-classic-footer-min",
+      "mode-classic-footer-wide"
+    ],
+    true
+  ],
+  [
+    59,
+    "P2",
+    "Accessibility",
+    "Keyboard focus leaves Classic Settings and moves behind its backdrop",
+    "Classic Settings › keyboard navigation",
+    "400 × 620",
+    "Classic Settings visually covers the chat. Tabbing through the settings controls moves focus into the covered chat tab strip and footer.",
+    "Keep keyboard focus in Settings and its search control until the user closes the overlay.",
+    "After the Settings search control, Tab focused Scroll tabs left behind the backdrop. A separate run reached the underlying chat tab, new-session button, backend, workspace, approval mode and version.",
+    "The visible focus indicator is lost and keyboard actions can target the wrong part of the app.",
+    [
+      "Open an existing chat in Classic with Advanced enabled and resize to 400 × 620.",
+      "Open Settings using its gear and repeatedly press Tab without closing Settings.",
+      "Continue past the floating Settings search. Inspect which control has focus and whether its center is covered."
+    ],
+    "The first confirmed background focus target was a 24 × 24 px chat tab-strip button at (122, 5). Its center hit the overlay. A separate 24-key sequence also reached seven covered background controls.",
+    "The test used real Tab events and read document.activeElement and elementFromPoint. No dialog or aria-modal element was present in the observed open Settings state.",
+    "Use dialog semantics, make the covered application inert, and wrap focus across Settings and its search control.",
+    [
+      [
+        "mode-classic-focus-escape",
+        [
+          119,
+          2,
+          150,
+          32
+        ],
+        "Focus is on the covered chat tab-strip control while Settings is open"
+      ],
+      [
+        "mode-classic-tab-9",
+        [
+          55,
+          47,
+          149,
+          80
+        ],
+        "For comparison, General receives focus inside Settings"
+      ]
+    ],
+    [
+      "mode-classic-focus-escape",
+      "mode-classic-focus-path",
+      "mode-classic-tab-9"
+    ],
+    true
+  ],
+  [
+    60,
+    "P2",
+    "Accessibility",
+    "Memory Graph date labels have less than 1.8:1 visible contrast in both appearances",
+    "Memory Graph › dated rings",
+    "1526 × 820",
+    "The dates that identify the graph rings are painted in very faint text. The outer two dates almost blend into their backgrounds in Light and Dark.",
+    "Ring dates should remain legible at the default zoom in either appearance.",
+    "The maximum contrast between any two rendered pixels in each tested Light label was 1.73:1. The corresponding Dark label crops topped out at 1.57:1 and 1.59:1.",
+    "Users need these labels to connect the positions of memories with calendar dates. The date for the selected timeline position does not identify each ring.",
+    [
+      "Select Mono and Light in Settings › Appearance.",
+      "Open Memory Graph with dated history and inspect the Dec 1 and Dec 2 ring labels at native scale.",
+      "Switch to Dark and repeat at the same dimensions."
+    ],
+    "In the 1526 × 820 source, the two text crops occupy x=830–890 at y=238–252 and 307–320. Light pixels ranged from RGB 196,196,196 to 254,254,254. A second Light run returned the same result.",
+    "Measurements use the darkest and lightest pixels inside the native screenshot text crops. This bounds the visible contrast of the rasterized labels and includes antialiasing. The graph is painted on a canvas. ISSUE-055 separately covers keyboard access to the nodes.",
+    "Increase the text opacity or use a stronger theme-aware foreground for the date labels. Check the rendered result against each label backing.",
+    [
+      [
+        "mode-light-graph-ring-labels",
+        [
+          823,
+          235,
+          896,
+          322
+        ],
+        "The brightest and darkest pixels in each date label differ by only 1.73:1"
+      ],
+      [
+        "mode-dark-graph-ring-labels",
+        [
+          823,
+          235,
+          896,
+          322
+        ],
+        "The same two date labels reach only 1.57:1 and 1.59:1 in Dark"
+      ]
+    ],
+    [
+      "mode-light-graph-ring-labels",
+      "mode-light-graph-advanced",
+      "mode-dark-graph-ring-labels"
+    ],
+    false
+  ],
+  [
+    61,
+    "P2",
+    "Accessibility",
+    "Keyboard navigation skips every changed file in Review",
+    "Review · changed-file tree",
+    "1526 × 820",
+    "The changed-file rows respond to a pointer. Tab passes directly from the last scope button to the commit-message field.",
+    "Keyboard users should be able to select a changed file and open its diff.",
+    "The file rows are outside sequential focus. The accessibility tree exposes the sampled .nvmrc row as a group. The next six Tab presses reached the commit field, Generate commit message, the agent PR action and then main navigation.",
+    "Keyboard users can reach the controls for committing the changes before they can inspect a single file.",
+    [
+      "Open a disposable chat in a changed Git workspace and open Review with ⌘G.",
+      "Move focus to Last turn in the scope row, leave the pointer outside the tree, then press Tab.",
+      "Compare the resulting focus with clicking a filename."
+    ],
+    "The sampled file row was 24 px tall and had tabIndex −1. Clicking .nvmrc opened its +1/−1 diff. The focus jump also reproduced in a second workspace.",
+    "The live accessibility query returned a group for .nvmrc. The DOM trace records focus after each actual Tab press.",
+    "Give the changed-file list a keyboard selection model and open the selected file with Enter.",
+    [
+      [
+        "review-keyboard-first-tab",
+        [
+          1143,
+          706,
+          1514,
+          745
+        ],
+        "The first Tab after the scope row lands in the commit-message field"
+      ],
+      [
+        "review-tree-pointer",
+        [
+          1184,
+          334,
+          1516,
+          428
+        ],
+        "A pointer opens the replacement lines for the selected file"
+      ]
+    ],
+    [
+      "review-keyboard-first-tab",
+      "review-tree-keyboard",
+      "review-tree-pointer"
+    ],
+    true
+  ],
+  [
+    62,
+    "P2",
+    "Accessibility",
+    "Review uses color alone to identify added and removed lines",
+    "Review · selected file diff",
+    "1526 × 820",
+    "The line-by-line change type disappears when the colored fills and overview strip cannot be distinguished.",
+    "Each changed line should have a visible change marker and an accessible addition or deletion label.",
+    "For the one-line replacement, the diff shows 26 followed by 30. Neither line includes a sign, a change-type label or generated leading content. The header supplies aggregate counts.",
+    "A reader who cannot distinguish the fills has to infer which value was removed and which replaced it.",
+    [
+      "Open the uncommitted diff for .nvmrc after replacing 26 with 30.",
+      "Compare the file-level +1/−1 counts with the signs and labels on the actual rows.",
+      "Select the multi-hunk file and compare another set of added and removed rows."
+    ],
+    "Both colored rows measured 20 px high. Their text was exactly 26 and 30. Both aria-label values were empty and neither row had generated before or after content.",
+    "The live DOM and screenshots record the red and green row backgrounds and matching strip. Git independently identifies 26 as deleted and 30 as added.",
+    "Render a stable + or − in a gutter and expose addition or deletion to assistive technology.",
+    [
+      [
+        "review-diff-color-detail",
+        [
+          1188,
+          337,
+          1516,
+          414
+        ],
+        "The header has counts, but each colored data row contains only its value"
+      ]
+    ],
+    [
+      "review-diff-color-detail",
+      "review-diff-color-hunks"
+    ],
+    true
+  ],
+  [
+    63,
+    "P2",
+    "Interaction",
+    "Review hides the contents of an untracked folder until it is staged",
+    "Review · untracked directories",
+    "1526 × 820",
+    "A new folder is presented as one selectable file. Opening it gives an empty diff and no way to inspect its contents within Review.",
+    "Untracked folders should expand into their individual files before staging, with added content available for inspection.",
+    "Both list and tree views showed plots as a single entry and displayed “No diff to show.” Staging the folder exposed autumn.txt and spring.txt. Selecting spring.txt then displayed its added line.",
+    "Reviewers have to change the index or leave the Review pane to inspect new files.",
+    [
+      "In an ordinary Git workspace, add two new text files under a previously untracked folder.",
+      "Select the folder in the uncommitted list and tree.",
+      "Stage that disposable folder and open one of the resulting individual rows."
+    ],
+    "Git listed two untracked files while Review showed one row and zero diff lines. After staging both files, Review displayed both names with +1 each. A separate four-file folder reproduced the empty pre-stage view.",
+    "The paired receipts include the actual Git porcelain output and a directory listing. The two-file control used an ordinary index without sparse checkout.",
+    "Enumerate untracked children for Review and show new-file content before staging.",
+    [
+      [
+        "review-ordinary-tree",
+        [
+          1138,
+          329,
+          1516,
+          495
+        ],
+        "The untracked folder is selected and its detail reads No diff to show"
+      ],
+      [
+        "review-ordinary-individual",
+        [
+          1139,
+          330,
+          1517,
+          414
+        ],
+        "After staging, spring.txt opens with its added content"
+      ]
+    ],
+    [
+      "review-ordinary-list",
+      "review-ordinary-tree",
+      "review-ordinary-staged",
+      "review-ordinary-individual",
+      "review-untracked-directory-tree"
+    ],
+    true
+  ],
+  [
+    64,
+    "P2",
+    "Responsive",
+    "An open file preview pushes most of Review outside the window",
+    "Chats · file preview and Review side by side",
+    "1526 × 820, 1250 × 720 and 1100 × 720",
+    "Shrinking a chat with both file Preview and Review open moves the Review pane past the right edge. The shell offers no horizontal page scroll to reach the hidden controls.",
+    "Keep Review reachable by resizing the panes or offering an explicit way to switch between them at this width.",
+    "At 1100 px, only 25 px of the 280 px Review pane remained on screen. Stage all, Refresh tree and Close were outside the viewport. Closing Preview exposed a usable Review pane at the same width.",
+    "On a laptop-sized window the user loses the file diff and its actions while the pane is still open.",
+    [
+      "Open a file preview in chat, then open a populated Review pane with ⌘G.",
+      "Resize the window from 1526 px to 1250 px and then 1100 px wide.",
+      "Close the preview and compare Review at 1100 px again."
+    ],
+    "At 1100 px the pane spanned x = 1075–1355. At 1250 px it started at x = 1108 and ended at 1388. At 1100 px without Preview it fit between x = 749.9 and 1093. The document width stayed 1100 px.",
+    "Hit tests at the offscreen button centers failed. The same controls were hittable at full width. Existing ISSUE-051 concerns the workspace picker inside the composer.",
+    "Constrain adjacent pane widths to available space or switch one pane into a tab before its header actions leave the viewport.",
+    [
+      [
+        "review-two-panes-1100",
+        [
+          1067,
+          54,
+          1099,
+          655
+        ],
+        "Only the leftmost 25 px of the Review pane fit in the window"
+      ],
+      [
+        "review-review-alone-1100",
+        [
+          749,
+          54,
+          1094,
+          149
+        ],
+        "With Preview closed, the Review controls fit at the very same width"
+      ]
+    ],
+    [
+      "review-two-panes-wide",
+      "review-two-panes-1250",
+      "review-two-panes-1100",
+      "review-review-alone-1100"
+    ],
+    true
+  ],
+  [
+    65,
+    "P2",
+    "Content",
+    "A rejected command is recorded as “Ran” in the collapsed transcript",
+    "Chat · tool approval and completed tool card",
+    "1526 × 820",
+    "After Reject, the persistent tool-card title implies that the proposed command executed.",
+    "The collapsed result should identify a rejected command without requiring the user to expand it.",
+    "The title said “Ran chmod 777 audit-permission.txt.” Its expanded output reported exit −1 and “BLOCKED: Command denied by user.” The disposable file still had mode 0600.",
+    "The transcript gives the user a false account of whether an operation they refused took effect.",
+    [
+      "Ask the local fixture to propose a permission change on its inert test file.",
+      "Reject the approval request and read the resulting collapsed tool card.",
+      "Expand it and compare the status with the observed file permissions."
+    ],
+    "The file had mode 0600 before and after rejection. The same row displayed the Ran title and a denial in its expanded body.",
+    "The installed gateway produced the denial and the renderer supplied the Ran title. The loopback provider only proposed the command and returned a fixed final reply.",
+    "Use the tool result to distinguish rejected, failed and executed actions in the collapsed title.",
+    [
+      [
+        "review-denial-detail",
+        [
+          579,
+          406,
+          1104,
+          566
+        ],
+        "The Ran title and the explicit rejection appear in the same expanded card"
+      ],
+      [
+        "review-denied-collapsed",
+        [
+          580,
+          459,
+          852,
+          495
+        ],
+        "The collapsed card shows only the Ran summary"
+      ]
+    ],
+    [
+      "review-approval-wide",
+      "review-denied-collapsed",
+      "review-denial-detail",
+      "review-local-requests"
+    ],
+    true
+  ],
+  [
+    66,
+    "P2",
+    "Content",
+    "Last turn attributes pre-existing changes to a reply-only turn",
+    "Review · Last turn scope",
+    "1526 × 820",
+    "Last turn displays a working-tree edit that was already visible before the user sent the message.",
+    "The scope should show the changes attributable to the selected turn, or name the comparison it actually represents.",
+    "The local model returned one text reply and requested no tools. Last turn still listed requirements.txt and showed the exact +1/−2 change captured before the turn.",
+    "Someone checking what an agent changed can mistake their own uncommitted work for the agent’s result.",
+    [
+      "Modify requirements.txt before the turn and inspect its Uncommitted diff.",
+      "Send a text-only prompt to the fixture and let it finish without tool calls.",
+      "Select Last turn and reopen requirements.txt."
+    ],
+    "The pre-turn and post-turn file contents, SHA-256 and modification time matched. The file contained the marker garden-marked-before-this-turn in both captures. The turn receipt contains one reply and zero tool calls.",
+    "The working directory was the same ordinary Git fixture in both captures. The test establishes what the scope displayed for this controlled turn.",
+    "Track a working-tree baseline at turn start or narrow the scope to changes associated with that turn.",
+    [
+      [
+        "review-lastturn-after",
+        [
+          1139,
+          361,
+          1516,
+          496
+        ],
+        "The reply-only turn still shows the earlier +1/−2 change"
+      ],
+      [
+        "review-lastturn-before",
+        [
+          1139,
+          331,
+          1516,
+          461
+        ],
+        "The same marker was already visible before sending"
+      ]
+    ],
+    [
+      "review-lastturn-before",
+      "review-lastturn-after"
+    ],
+    true
+  ],
+  [
+    67,
+    "P3",
+    "Content",
+    "Separated diff hunks have no line ranges or omitted-line count",
+    "Review · multi-hunk diff",
+    "1526 × 820",
+    "Two changes far apart in one source file are displayed as runs of context separated by one blank row. The rendered review supplies no source coordinates for either block.",
+    "Show a hunk range or an omitted-line count at each discontinuity so a reader can locate the changes.",
+    "The fixture has two seven-line Git hunks starting at lines 8 and 79. The end of the first block and the beginning of the second appear one blank row apart.",
+    "A reviewer cannot determine from the pane whether the changes are adjacent or dozens of lines apart.",
+    [
+      "Change lines 11 and 82 of the same file while retaining the intervening source.",
+      "Open that file in Review and scroll through the transition between hunks.",
+      "Compare the rendered boundary with the two ranges returned by Git."
+    ],
+    "Git reported ranges 8–14 and 79–85, omitting 64 intervening source lines. The renderer placed a 20 px blank row between the two blocks and displayed no range label.",
+    "The live DOM records the adjacent context rows and their y coordinates. The fixture receipt preserves both original Git hunk headers.",
+    "Render a range or a labeled 64-lines-omitted separator at the boundary.",
+    [
+      [
+        "review-hunks-top",
+        [
+          1188,
+          501,
+          1515,
+          575
+        ],
+        "One blank row stands between source lines 14 and 79"
+      ]
+    ],
+    [
+      "review-hunks-top",
+      "review-hunks-bottom",
+      "review-git-hunks"
+    ],
+    false
+  ]
+]

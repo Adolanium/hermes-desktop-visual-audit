@@ -1,5 +1,13 @@
 # ISSUE-013: Creation dialogs use three layouts and three button sizes (44px, 24px and 36px primary buttons)
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · New Agent, Add MCP and New Routine still display different layouts and footer control heights.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-013-annotated.png) · [new-agent](../evidence/screenshots/original/R3-new-agent.png) · [new-agent measurements](../evidence/measurements/revalidation/new-agent.json) · [add-mcp](../evidence/screenshots/original/R3-add-mcp.png) · [add-mcp measurements](../evidence/measurements/revalidation/add-mcp.json) · [new-routine](../evidence/screenshots/original/R3-new-routine.png) · [new-routine measurements](../evidence/measurements/revalidation/new-routine.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

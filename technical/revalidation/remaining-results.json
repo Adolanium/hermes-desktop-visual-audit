@@ -1,0 +1,49 @@
+{
+  "20": {
+    "reason":"Help and Hermes each expose Check for Updates. Help has no documentation command, Hermes has no Settings item, and View exposes reload and developer tools. View now contains one Toggle Full Screen command. The palette advertises ⌘, and pressing it opened Settings.",
+    "sources":["remaining-menu-palette","remaining-menu-shortcut"],
+    "region":[497,85,1028,128],
+    "caption":"The palette advertises ⌘, for Settings. The live native Hermes menu omits Settings.",
+    "receipts":[["Native menu contents","evidence/measurements/revalidation/remaining-native-menus.json"]]
+  },
+  "36": {
+    "reason":"Three native Finder drops reached the composer. The PNG became a chip with an internal copy path on hover and a 14 × 14 px remove button. Two text files became inline references displaying absolute paths across five lines. Removing the chip left a byte-identical PNG in composer-images.",
+    "sources":["remaining-finder-hover","remaining-finder-long","remaining-finder-image","remaining-finder-short","remaining-finder-removed"],
+    "region":[644,253,1150,499],
+    "caption":"The tooltip gives the internal PNG path. Two text-file references fill five lines of the draft.",
+    "video":"ISSUE-036-finder-recheck.mp4",
+    "receipts":[["File hashes after removal","evidence/measurements/revalidation/remaining-finder-removed.json"],["Chromium file-input control recording","evidence/videos/ISSUE-036-file-drop-recheck.mp4"]]
+  },
+  "40": {
+    "reason":"Escape left the rerun dialog open. Continue moved its top from 260.2 to 239.7 px and Back restored it. The appearance step mentions optional metrics and offers only theme and navigation buttons. Finish closed setup and wrote the model step and skipped flag in the disposable profile.",
+    "sources":["remaining-onboarding-appearance","remaining-onboarding-escape","remaining-onboarding-model","remaining-onboarding-back","remaining-onboarding-finished"],
+    "region":[440,259,1085,563],
+    "caption":"Escape leaves the first step open. The usage-metrics sentence has no accompanying choice.",
+    "video":"ISSUE-040-onboarding-recheck.mp4",
+    "receipts":[["Tab cycle and Escape","evidence/measurements/revalidation/remaining-onboarding-escape.json"],["Disposable profile after Finish","evidence/measurements/revalidation/remaining-onboarding-persistence.json"]]
+  },
+  "42": {
+    "reason":"The production update dialog showed five notes, three with internal salvage references. The earlier chore/refactor/perf prefixes were absent from those five. The Update ready toast remained above the modal backdrop and received the pointer hit at the sampled point (stack levels 200 and 120).",
+    "sources":["remaining-update-overlay","remaining-release-notes"],
+    "region":[1118,697,1504,802],
+    "caption":"Update ready stays above the open dialog backdrop and receives the pointer hit.",
+    "video":"ISSUE-042-043-update-recheck.mp4",
+    "receipts":[["Dialog copy, stacking and hit test","evidence/measurements/revalidation/remaining-update-overlay.json"]]
+  },
+  "43": {
+    "reason":"About & Updates showed an 824 px Advanced row, 760 px Version section and 672 px uninstall card. The Update ready toast covered 69 × 48 px of the card, including 52 × 35 px of the Uninstall Everything button.",
+    "sources":["remaining-update-uninstall","remaining-update-card-toast"],
+    "region":[1119,699,1179,742],
+    "caption":"The toast covers 52 × 35 px of the uninstall button at this 1526 × 820 viewport.",
+    "video":"ISSUE-042-043-update-recheck.mp4",
+    "receipts":[["Card widths and overlap","evidence/measurements/revalidation/remaining-update-uninstall.json"]]
+  },
+  "47": {
+    "reason":"Reopening the disposable chat restored scrollTop 415. After a local send and streamed reply, scrollTop stayed 415, the jump pill rose from 1 to 3 messages, and both new messages were below the viewport. The bottom-pinned control followed its new reply.",
+    "sources":["remaining-scroll-reply","remaining-scroll-up","remaining-scroll-reopened","remaining-scroll-submitted","remaining-scroll-bottom","remaining-scroll-control"],
+    "region":[966,586,1094,629],
+    "caption":"The pill reads 3 messages. The new message and reply start below the 820 px viewport.",
+    "video":"ISSUE-047-scroll-send-recheck.mp4",
+    "receipts":[["Reopened scroll position","evidence/measurements/revalidation/remaining-scroll-reopened.json"],["Reply geometry","evidence/measurements/revalidation/remaining-scroll-reply.json"],["Local model requests","evidence/measurements/revalidation/remaining-local-provider.json"]]
+  }
+}

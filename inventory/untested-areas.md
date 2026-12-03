@@ -1,5 +1,7 @@
 # Untested areas
 
+**Build 0.23.6+1294** · [Open the current record](current-limitations.md). The original inventory below covers build 0.23.6+1219.
+
 These areas were **not** inspected, or only partly. Nothing here is claimed as verified.
 
 | Area | Reason |

@@ -1,0 +1,122 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block truncate text-[0.62rem] leading-3.5 text-muted-foreground/65",
+        "desc": "",
+        "rect": [
+          777,
+          389.6,
+          168,
+          16.8
+        ],
+        "contentWidth": 883,
+        "client": 168,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "textarea",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          729,
+          473.2,
+          1,
+          1
+        ],
+        "contentWidth": 815,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "draft": "/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/short-note.txt ",
+    "editor": [
+      730,
+      429.40625,
+      600,
+      44.78125
+    ],
+    "lineTops": [
+      430,
+      453
+    ],
+    "chipRect": null,
+    "buttons": [
+      [
+        "Preview audit-swatch_0723b6.png",
+        [
+          730,
+          365.8125,
+          224,
+          47.59375
+        ]
+      ],
+      [
+        "Remove audit-swatch_0723b6.png",
+        [
+          944,
+          361.8125,
+          14,
+          14
+        ]
+      ]
+    ],
+    "events": [
+      [
+        "drop",
+        true,
+        [
+          "audit-swatch.png"
+        ]
+      ],
+      [
+        "drop",
+        true,
+        [
+          "short-note.txt"
+        ]
+      ]
+    ]
+  },
+  "copies": [
+    {
+      "file": "audit-swatch_0723b6.png",
+      "sha256": "e0b102a973d5f0c34e7a1d52e4261ae5a34541d0c31110a177b1e2ee1041f9d9"
+    },
+    {
+      "file": "audit-swatch_c6db7a.png",
+      "sha256": "e0b102a973d5f0c34e7a1d52e4261ae5a34541d0c31110a177b1e2ee1041f9d9"
+    }
+  ]
+}

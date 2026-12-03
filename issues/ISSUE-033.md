@@ -1,5 +1,13 @@
 # ISSUE-033: Icon-only external-link buttons next to setup fields have no accessible name, and the tooltip "Open docs" does not match where they go
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The BotFather destination is now an anchor. Its computed accessible name is empty. The general setup-guide link has a name.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-033-annotated.png) · [telegram-guide-hover](../evidence/screenshots/original/R3-telegram-guide-hover.png) · [telegram-guide-hover measurements](../evidence/measurements/revalidation/telegram-guide-hover.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

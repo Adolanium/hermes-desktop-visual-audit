@@ -1,0 +1,165 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    800,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    800,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      800,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          260,
+          34,
+          540,
+          548
+        ],
+        "height": 548,
+        "scrollHeight": 2961
+      },
+      {
+        "typ": "pre",
+        "cls": "max-h-20 max-w-full overflow-auto bg-transparent px-2 py-1.5 text-(--ui-text-secondary) fo",
+        "rect": [
+          303,
+          171.8,
+          458,
+          80
+        ],
+        "height": 80,
+        "scrollHeight": 722
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 800
+  },
+  "footer": {
+    "label": "v0.23.6+1294 (+2)",
+    "title": "",
+    "chain": [
+      {
+        "tag": "BUTTON",
+        "cls": "inline-flex h-full items-center gap-1 rounded-none px-1.5 text-[0.6875rem] transition-colo",
+        "rect": [
+          670.7,
+          600,
+          125.3,
+          20
+        ],
+        "client": 125,
+        "content": 125,
+        "overflow": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "flex min-w-0 items-stretch gap-0.5 overflow-x-clip",
+        "rect": [
+          518.6,
+          600,
+          277.4,
+          20
+        ],
+        "client": 277,
+        "content": 277,
+        "overflow": "clip"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "flex h-5 shrink-0 items-stretch justify-between gap-2 bg-(--ui-sidebar-surface-background)",
+        "rect": [
+          0,
+          600,
+          800,
+          20
+        ],
+        "client": 800,
+        "content": 800,
+        "overflow": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "flex h-full min-h-0 w-screen flex-col bg-(--ui-bg-chrome) text-(--ui-text-primary)",
+        "rect": [
+          0,
+          0,
+          800,
+          620
+        ],
+        "client": 800,
+        "content": 800,
+        "overflow": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "contents",
+        "rect": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "client": 0,
+        "content": 0,
+        "overflow": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "group/sidebar-wrapper flex w-full has-data-[variant=inset]:bg-sidebar h-full min-h-0 flex-",
+        "rect": [
+          0,
+          0,
+          800,
+          620
+        ],
+        "client": 800,
+        "content": 800,
+        "overflow": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "scrollbar-dt",
+        "rect": [
+          0,
+          0,
+          800,
+          620
+        ],
+        "client": 800,
+        "content": 800,
+        "overflow": "hidden"
+      },
+      {
+        "tag": "BODY",
+        "cls": "",
+        "rect": [
+          0,
+          0,
+          800,
+          620
+        ],
+        "client": 800,
+        "content": 800,
+        "overflow": "hidden"
+      }
+    ]
+  }
+}

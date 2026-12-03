@@ -1,1015 +1,2044 @@
 {
- "ISSUE-001": {
-  "original": [
-   {
-    "file": "ISSUE-001-original.png",
-    "source": "RSZ-minimum-window-home.png"
-   },
-   {
-    "file": "ISSUE-001-original-2.png",
-    "source": "MTX-Compact-800x600-home.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-001-annotated.png",
-   "ISSUE-001-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-001-closeup.png",
-    "source": "NATIVE-min-window-400x620.jpg",
-    "box": null
-   }
-  ]
- },
- "ISSUE-002": {
-  "original": [
-   {
-    "file": "ISSUE-002-original.png",
-    "source": "SCR-Chat-existing-top.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-002-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-002-closeup.png",
-    "source": "SCR-Chat-existing-top.png",
-    "box": [
-     570,
-     262,
-     920,
-     56
+  "ISSUE-001": {
+    "original": [
+      {
+        "file": "ISSUE-001-original.png",
+        "source": "RSZ-minimum-window-home.png"
+      },
+      {
+        "file": "ISSUE-001-original-2.png",
+        "source": "MTX-Compact-800x600-home.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-001-annotated.png",
+      "ISSUE-001-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-001-closeup.png",
+        "source": "NATIVE-min-window-400x620.jpg",
+        "box": null
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-001-annotated.png",
+      "source": "R3-home-min-check.png",
+      "region": [
+        2,
+        22,
+        394,
+        116
+      ],
+      "caption": "At 400 px, Chats has no primary navigation control."
+    }
+  },
+  "ISSUE-002": {
+    "original": [
+      {
+        "file": "ISSUE-002-original.png",
+        "source": "SCR-Chat-existing-top.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-002-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-002-closeup.png",
+        "source": "SCR-Chat-existing-top.png",
+        "box": [
+          570,
+          262,
+          920,
+          56
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-002-annotated.png",
+      "source": "R3-cron-chat.png",
+      "region": [
+        573,
+        345,
+        1494,
+        406
+      ],
+      "caption": "One schedule asterisk is missing. The italic span continues for 145 characters."
+    }
+  },
+  "ISSUE-003": {
+    "original": [
+      {
+        "file": "ISSUE-003-original.png",
+        "source": "PANE-right-sidebar-open.png"
+      },
+      {
+        "file": "ISSUE-003-original-2.png",
+        "source": "PANE-right-user-bubble-clicked.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-003-annotated.png",
+      "ISSUE-003-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-003-closeup.png",
+        "source": "PANE-right-user-bubble-clicked.png",
+        "box": [
+          570,
+          240,
+          540,
+          120
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-003-annotated.png",
+      "source": "R3-clamped-message.png",
+      "region": [
+        715,
+        58,
+        1111,
+        176
+      ],
+      "caption": "Clicking this faded message opens the editor. Escape cancels."
+    }
+  },
+  "ISSUE-004": {
+    "original": [
+      {
+        "file": "ISSUE-004-original.png",
+        "source": "ISS-agents-card-hover-right.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-004-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-004-closeup.png",
+        "source": "ISS-agents-card-hover-left.png",
+        "box": [
+          280,
+          170,
+          1160,
+          115
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-004-annotated.png",
+      "source": "R3-agents.png",
+      "region": [
+        282,
+        177,
+        1438,
+        283
+      ],
+      "caption": "The only agent ends at the chevron near the middle of the panel."
+    }
+  },
+  "ISSUE-005": {
+    "original": [
+      {
+        "file": "ISSUE-005-original.png",
+        "source": "SCR-Chat-toolcard-expanded.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-005-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-005-closeup.png",
+        "source": "SCR-Chat-toolcard-expanded.png",
+        "box": [
+          577,
+          140,
+          520,
+          110
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-005-annotated.png",
+      "source": "R3-tool-labels.png",
+      "region": [
+        589,
+        199,
+        708,
+        224
+      ],
+      "caption": "The text spans 153 px inside a 107 px box."
+    }
+  },
+  "ISSUE-006": {
+    "original": [
+      {
+        "file": "ISSUE-006-original.png",
+        "source": "POP-composer-Model.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-006-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-006-closeup.png",
+        "source": "POP-composer-Model.png",
+        "box": [
+          1075,
+          370,
+          320,
+          170
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-006-annotated.png",
+      "source": "R3-model-menu.png",
+      "region": [
+        936,
+        174,
+        1015,
+        202
+      ],
+      "caption": "The selected model gets 67 px for 163 px of text."
+    }
+  },
+  "ISSUE-007": {
+    "original": [
+      {
+        "file": "ISSUE-007-original.png",
+        "source": "ISS-jump-pill-over-table-1024x700.png"
+      },
+      {
+        "file": "ISSUE-007-original-2.png",
+        "source": "PANE-right-sidebar-open.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-007-annotated.png",
+      "ISSUE-007-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-007-closeup.png",
+        "source": "ISS-jump-pill-over-table-1024x700.png",
+        "box": [
+          440,
+          440,
+          560,
+          90
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-007-annotated.png",
+      "source": "R3-jump-pill-table.png",
+      "region": [
+        717,
+        464,
+        843,
+        507
+      ],
+      "caption": "The jump control intersects the bottom row of the table."
+    }
+  },
+  "ISSUE-008": {
+    "original": [
+      {
+        "file": "ISSUE-008-original.png",
+        "source": "RSZ-900x800-home-no-chatlist.png"
+      },
+      {
+        "file": "ISSUE-008-original-2.png",
+        "source": "RSZ-900x800-after-click-Chats.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-008-annotated.png",
+      "ISSUE-008-annotated-2.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-008-annotated.png",
+      "source": "R3-chat-list-hidden.png",
+      "region": [
+        3,
+        89,
+        204,
+        145
+      ],
+      "caption": "Chats is selected. At 1023 px, selecting it again opens the missing chat list."
+    }
+  },
+  "ISSUE-009": {
+    "original": [
+      {
+        "file": "ISSUE-009-original.png",
+        "source": "MTX-Compact-800x600-connections.png"
+      },
+      {
+        "file": "ISSUE-009-original-2.png",
+        "source": "MTX-Compact-800x600-plugins.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-009-annotated.png",
+      "ISSUE-009-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-009-closeup.png",
+        "source": "MTX-Compact-800x600-connections.png",
+        "box": [
+          200,
+          250,
+          600,
+          320
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-009-annotated.png",
+      "source": "R3-matrix-compact-connections.png",
+      "region": [
+        236,
+        289,
+        762,
+        478
+      ],
+      "caption": "The paired app columns still truncate their descriptions."
+    }
+  },
+  "ISSUE-010": {
+    "original": [
+      {
+        "file": "ISSUE-010-original.png",
+        "source": "SEND-03-response-top.png"
+      },
+      {
+        "file": "ISSUE-010-original-2.png",
+        "source": "ISS-link-hover.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-010-annotated.png",
+      "ISSUE-010-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-010-closeup.png",
+        "source": "SEND-03-response-top.png",
+        "box": [
+          577,
+          280,
+          320,
+          70
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-010-annotated.png",
+      "source": "R3-link-appearance.png",
+      "region": [
+        758,
+        302,
+        792,
+        330
+      ],
+      "caption": "The resting link has the surrounding text color and no underline."
+    }
+  },
+  "ISSUE-011": {
+    "original": [
+      {
+        "file": "ISSUE-011-original.png",
+        "source": "ISS-settings-sticky-header-1100x620.png"
+      },
+      {
+        "file": "ISSUE-011-original-2.png",
+        "source": "SCR-Settings-Appearance-Advanced-6.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-011-annotated.png",
+      "ISSUE-011-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-011-closeup.png",
+        "source": "SCR-Settings-Appearance-Advanced-6.png",
+        "box": [
+          440,
+          100,
+          860,
+          130
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-011-annotated.png",
+      "source": "R3-appearance-header.png",
+      "region": [
+        442,
+        5,
+        1263,
+        193
+      ],
+      "caption": "The scrolling settings content begins 191 px below the top."
+    }
+  },
+  "ISSUE-012": {
+    "original": [
+      {
+        "file": "ISSUE-012-original.png",
+        "source": "SCR-Settings-Appearance-1526x820.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-012-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-012-closeup.png",
+        "source": "SCR-Settings-Appearance-1526x820.png",
+        "box": [
+          990,
+          280,
+          260,
+          340
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-012-annotated.png",
+      "source": "R3-appearance.png",
+      "region": [
+        995,
+        287,
+        1244,
+        610
+      ],
+      "caption": "Dark, Comfortable and Default each use a different selected treatment."
+    }
+  },
+  "ISSUE-013": {
+    "original": [
+      {
+        "file": "ISSUE-013-original.png",
+        "source": "ISS-dialog-new-agent.png"
+      },
+      {
+        "file": "ISSUE-013-original-2.png",
+        "source": "ISS-dialog-add-mcp.png"
+      },
+      {
+        "file": "ISSUE-013-original-3.png",
+        "source": "ISS-dialog-new-routine.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-013-annotated.png",
+      "ISSUE-013-annotated-2.png",
+      "ISSUE-013-annotated-3.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-013-annotated.png",
+      "source": "R3-new-agent.png",
+      "region": [
+        734,
+        681,
+        969,
+        746
+      ],
+      "caption": "New Agent footer. Compare the New Routine and Add MCP captures in the recheck."
+    }
+  },
+  "ISSUE-014": {
+    "original": [
+      {
+        "file": "ISSUE-014-original.png",
+        "source": "SCR-CommandPalette.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-014-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-014-annotated.png",
+      "source": "R3-palette-measured.png",
+      "region": [
+        488,
+        55,
+        1037,
+        381
+      ],
+      "caption": "The 62 options occupy 2,205 px in a 320 px list."
+    }
+  },
+  "ISSUE-015": {
+    "original": [
+      {
+        "file": "ISSUE-015-original.png",
+        "source": "SCR-CommandPalette.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-015-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-015-closeup.png",
+        "source": "SCR-CommandPalette.png",
+        "box": [
+          0,
+          90,
+          1040,
+          290
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-015-annotated.png",
+      "source": "R3-palette.png",
+      "region": [
+        500,
+        216,
+        638,
+        309
+      ],
+      "caption": "The palette uses Capabilities and Messaging for routes labeled differently in navigation."
+    }
+  },
+  "ISSUE-016": {
+    "original": [
+      {
+        "file": "ISSUE-016-original.png",
+        "source": "SCR-Settings-Appearance-Advanced-6.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-016-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-016-closeup.png",
+        "source": "SCR-Settings-Appearance-Advanced-6.png",
+        "box": [
+          460,
+          240,
+          800,
+          180
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-016-annotated.png",
+      "source": "R3-pet-section.png",
+      "region": [
+        470,
+        476,
+        1240,
+        573
+      ],
+      "caption": "The adoption explanation starts without a heading above Choose a pet."
+    }
+  },
+  "ISSUE-017": {
+    "original": [
+      {
+        "file": "ISSUE-017-original.png",
+        "source": "ISS-context-menu.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-017-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-017-closeup.png",
+        "source": "ISS-context-menu.png",
+        "box": [
+          350,
+          330,
+          270,
+          410
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-017-annotated.png",
+      "source": "R3-chat-right-click.png",
+      "region": [
+        237,
+        530,
+        498,
+        698
+      ],
+      "caption": "The submenu triggers use 12 px type in 24 px rows alongside taller actions."
+    }
+  },
+  "ISSUE-018": {
+    "original": [
+      {
+        "file": "ISSUE-018-original.png",
+        "source": "LIGHT-plugins.png"
+      },
+      {
+        "file": "ISSUE-018-original-2.png",
+        "source": "LIGHT-account.png"
+      },
+      {
+        "file": "ISSUE-018-original-3.png",
+        "source": "SCR-Plugins_skills-1526x820.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-018-annotated.png",
+      "ISSUE-018-annotated-2.png",
+      "ISSUE-018-annotated-3.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-018-closeup.png",
+        "source": "LIGHT-plugins.png",
+        "box": [
+          780,
+          200,
+          660,
+          110
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-018-annotated.png",
+      "source": "R3-mode-light-plugins-ready.png",
+      "region": [
+        793,
+        263,
+        964,
+        289
+      ],
+      "caption": "Both 12 px links measure 2.80:1 in Mono Light."
+    }
+  },
+  "ISSUE-019": {
+    "original": [
+      {
+        "file": "ISSUE-019-original.png",
+        "source": "KBD-tab-04.png"
+      },
+      {
+        "file": "ISSUE-019-original-2.png",
+        "source": "KBD-tab-01.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-019-annotated.png",
+      "ISSUE-019-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-019-closeup.png",
+        "source": "KBD-tab-04.png",
+        "box": [
+          1250,
+          360,
+          200,
+          56
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-019-annotated.png",
+      "source": "R3-agents-keyboard.png",
+      "region": [
+        6,
+        189,
+        194,
+        247
+      ],
+      "caption": "Navigation receives focus after four page actions. The keyboard trace records the order."
+    }
+  },
+  "ISSUE-020": {
+    "original": [
+      {
+        "file": "ISSUE-020-original.jpg",
+        "source": "NATIVE-menu-View.jpg"
+      },
+      {
+        "file": "ISSUE-020-original-2.jpg",
+        "source": "NATIVE-menu-Help.jpg"
+      },
+      {
+        "file": "ISSUE-020-original-3.jpg",
+        "source": "NATIVE-menu-Hermes.jpg"
+      }
+    ],
+    "annotated": [
+      "ISSUE-020-annotated.png",
+      "ISSUE-020-annotated-2.png",
+      "ISSUE-020-annotated-3.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-020-annotated.png",
+      "source": "R3-remaining-menu-palette.png",
+      "region": [
+        497,
+        85,
+        1028,
+        128
+      ],
+      "caption": "The palette advertises \u2318, for Settings. The live native Hermes menu omits Settings."
+    }
+  },
+  "ISSUE-021": {
+    "original": [
+      {
+        "file": "ISSUE-021-original.png",
+        "source": "BASE-01-full-window-1526x820.png"
+      },
+      {
+        "file": "ISSUE-021-original-2.png",
+        "source": "SCR-Connections-1526x820.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-021-annotated.png",
+      "ISSUE-021-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-021-closeup.png",
+        "source": "BASE-01-full-window-1526x820.png",
+        "box": [
+          215,
+          160,
+          320,
+          200
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-021-annotated.png",
+      "source": "R3-baseline.png",
+      "region": [
+        452,
+        158,
+        528,
+        198
+      ],
+      "caption": "The Add control beside Agents measures 18 \u00d7 18 px."
+    }
+  },
+  "ISSUE-022": {
+    "original": [
+      {
+        "file": "ISSUE-022-original.png",
+        "source": "SCR-Library-1526x820.png"
+      },
+      {
+        "file": "ISSUE-022-original-2.png",
+        "source": "SCR-Routines-1526x820.png"
+      },
+      {
+        "file": "ISSUE-022-original-3.png",
+        "source": "SCR-Agents-1526x820.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-022-annotated.png",
+      "ISSUE-022-annotated-2.png",
+      "ISSUE-022-annotated-3.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-022-annotated.png",
+      "source": "R3-library.png",
+      "region": [
+        278,
+        18,
+        1220,
+        150
+      ],
+      "caption": "Library goes directly from the title to the tabs. Compare the Plugins page header."
+    }
+  },
+  "ISSUE-023": {
+    "original": [
+      {
+        "file": "ISSUE-023-original.png",
+        "source": "ISS-quick-entry-field.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-023-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-023-closeup.png",
+        "source": "ISS-quick-entry-field.png",
+        "box": [
+          460,
+          470,
+          800,
+          90
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-023-annotated.png",
+      "source": "R3-advanced-settings.png",
+      "region": [
+        1037,
+        616,
+        1241,
+        661
+      ],
+      "caption": "The shortcut field has 191 px inside for 249 px of text."
+    }
+  },
+  "ISSUE-024": {
+    "original": [
+      {
+        "file": "ISSUE-024-original.png",
+        "source": "SCR-Settings-Appearance-Advanced-6.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-024-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-024-annotated.png",
+      "source": "R3-appearance-scrolls.png",
+      "region": [
+        468,
+        589,
+        1249,
+        813
+      ],
+      "caption": "The pet grid has 1,372 px of content in a nested 288 px scroller."
+    }
+  },
+  "ISSUE-025": {
+    "original": [
+      {
+        "file": "ISSUE-025-original.png",
+        "source": "SEND-03-response-top.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-025-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-025-annotated.png",
+      "source": "R3-conversation-top.png",
+      "region": [
+        567,
+        240,
+        985,
+        378
+      ],
+      "caption": "Rendering Check is a 16.1 px heading above the body list."
+    }
+  },
+  "ISSUE-026": {
+    "original": [
+      {
+        "file": "ISSUE-026-original.png",
+        "source": "POP-composer-Voice.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-026-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-026-closeup.png",
+        "source": "POP-composer-Voice.png",
+        "box": [
+          230,
+          430,
+          420,
+          320
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-026-annotated.png",
+      "source": "R3-voice-menu.png",
+      "region": [
+        386,
+        471,
+        796,
+        785
+      ],
+      "caption": "The voice popup extends left of the microphone and exposes configuration keys."
+    }
+  },
+  "ISSUE-027": {
+    "original": [
+      {
+        "file": "ISSUE-027-original.png",
+        "source": "SEND-04-second-response-top.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-027-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-027-closeup.png",
+        "source": "SEND-04-second-response-top.png",
+        "box": [
+          577,
+          330,
+          906,
+          50
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-027-annotated.png",
+      "source": "R3-conversation-code.png",
+      "region": [
+        573,
+        353,
+        1491,
+        408
+      ],
+      "caption": "The code line extends 1,848 px inside 882 px without a resting overflow cue."
+    }
+  },
+  "ISSUE-028": {
+    "original": [
+      {
+        "file": "ISSUE-028-original.png",
+        "source": "FS-fullscreen-connections.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-028-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-028-annotated.png",
+      "source": "R3-native-fullscreen.png",
+      "region": [
+        2,
+        1,
+        199,
+        102
+      ],
+      "caption": "In verified macOS full screen the Search control still starts at y = 59 px."
+    }
+  },
+  "ISSUE-029": {
+    "original": [
+      {
+        "file": "ISSUE-029-original.png",
+        "source": "SCR-Settings-Appearance-1526x820.png"
+      },
+      {
+        "file": "ISSUE-029-original-2.png",
+        "source": "SCR-Settings-Appearance-Advanced-2.png"
+      },
+      {
+        "file": "ISSUE-029-original-3.png",
+        "source": "SCR-Settings-Appearance-Advanced-3.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-029-annotated.png",
+      "ISSUE-029-annotated-2.png",
+      "ISSUE-029-annotated-3.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-029-annotated.png",
+      "source": "R3-appearance.png",
+      "region": [
+        1008,
+        283,
+        1244,
+        401
+      ],
+      "caption": "These appearance and spacing choices recur in the expanded controls."
+    }
+  },
+  "ISSUE-030": {
+    "original": [
+      {
+        "file": "ISSUE-030-original.png",
+        "source": "CMP-04-multiline-30.png"
+      },
+      {
+        "file": "ISSUE-030-original-2.png",
+        "source": "RSZ-composer30lines-800x600.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-030-annotated.png",
+      "ISSUE-030-annotated-2.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-030-annotated.png",
+      "source": "R3-draft-resize.png",
+      "region": [
+        234,
+        424,
+        759,
+        444
+      ],
+      "caption": "The editor ends at y = 440 px. The caret starts below it at y = 460.3 px."
+    }
+  },
+  "ISSUE-032": {
+    "original": [
+      {
+        "file": "ISSUE-032-original.png",
+        "source": "S2-messaging-tab.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-032-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-032-closeup.png",
+        "source": "S2-messaging-tab.png",
+        "box": [
+          290,
+          240,
+          220,
+          200
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-032-annotated.png",
+      "source": "R3-mode-dark-messaging-icons.png",
+      "region": [
+        296,
+        278,
+        416,
+        392
+      ],
+      "caption": "Slack measures 1.34:1 on its tile and Matrix measures 1.08:1."
+    }
+  },
+  "ISSUE-033": {
+    "original": [
+      {
+        "file": "ISSUE-033-original.png",
+        "source": "S2-messaging-iconlink-tooltip.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-033-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-033-closeup.png",
+        "source": "S2-messaging-iconlink-tooltip.png",
+        "box": [
+          1150,
+          580,
+          200,
+          100
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-033-annotated.png",
+      "source": "R3-telegram-guide-hover.png",
+      "region": [
+        1220,
+        590,
+        1320,
+        673
+      ],
+      "caption": "The BotFather link shows Open docs on hover and has an empty accessible name."
+    }
+  },
+  "ISSUE-034": {
+    "original": [
+      {
+        "file": "ISSUE-034-original.png",
+        "source": "S2-skill-detail-scrolled.png"
+      },
+      {
+        "file": "ISSUE-034-original-2.png",
+        "source": "S2-skills-tab.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-034-annotated.png",
+      "ISSUE-034-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-034-closeup.png",
+        "source": "S2-skill-detail-scrolled.png",
+        "box": [
+          790,
+          430,
+          420,
+          90
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-034-annotated.png",
+      "source": "R3-skills.png",
+      "region": [
+        786,
+        484,
+        1470,
+        729
+      ],
+      "caption": "The section headings and surrounding document paragraphs both use 14 px type."
+    }
+  },
+  "ISSUE-035": {
+    "original": [
+      {
+        "file": "ISSUE-035-original.png",
+        "source": "S2-skills-tab.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-035-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-035-annotated.png",
+      "source": "R3-mode-skills-width-1024.png",
+      "region": [
+        755,
+        141,
+        891,
+        173
+      ],
+      "caption": "The placeholder spans 185 px in a 126 px input."
+    }
+  },
+  "ISSUE-036": {
+    "original": [
+      {
+        "file": "ISSUE-036-original.png",
+        "source": "S2-attach-dropped.png"
+      },
+      {
+        "file": "ISSUE-036-original-2.png",
+        "source": "S2-attach-chip-hover.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-036-annotated.png",
+      "ISSUE-036-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-036-closeup.png",
+        "source": "S2-attach-chip-hover.png",
+        "box": [
+          640,
+          270,
+          720,
+          240
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-036-annotated.png",
+      "source": "R3-remaining-finder-hover.png",
+      "region": [
+        644,
+        253,
+        1150,
+        499
+      ],
+      "caption": "The tooltip gives the internal PNG path. Two text-file references fill five lines of the draft."
+    }
+  },
+  "ISSUE-037": {
+    "original": [
+      {
+        "file": "ISSUE-037-original.png",
+        "source": "S2-empty-search-connections.png"
+      },
+      {
+        "file": "ISSUE-037-original-2.png",
+        "source": "S2-empty-search-plugins.png"
+      },
+      {
+        "file": "ISSUE-037-original-3.png",
+        "source": "S2-empty-search-library.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-037-annotated.png",
+      "ISSUE-037-annotated-2.png",
+      "ISSUE-037-annotated-3.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-037-annotated.png",
+      "source": "R3-mode-empty-connections.png",
+      "region": [
+        276,
+        272,
+        1442,
+        442
+      ],
+      "caption": "The Connections empty state offers Clear all. Compare the other three captured routes."
+    }
+  },
+  "ISSUE-038": {
+    "original": [
+      {
+        "file": "ISSUE-038-original.png",
+        "source": "S2-tile-quarter-960x620.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-038-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-038-closeup.png",
+        "source": "NATIVE-S2-quarter-tile-960x620.jpg",
+        "box": null
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-038-annotated.png",
+      "source": "R3-quarter-tile-current.png",
+      "region": [
+        3,
+        533,
+        956,
+        616
+      ],
+      "caption": "Top Left macOS tiling produced a 620 px window, taller than half the 1080 px display."
+    }
+  },
+  "ISSUE-039": {
+    "original": [
+      {
+        "file": "ISSUE-039-original.png",
+        "source": "S2-toolcard-expanded.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-039-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-039-closeup.png",
+        "source": "S2-toolcard-expanded.png",
+        "box": [
+          577,
+          377,
+          906,
+          122
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-039-annotated.png",
+      "source": "R3-read-tool-box.png",
+      "region": [
+        578,
+        379,
+        1483,
+        467
+      ],
+      "caption": "The output has 704 px of content inside an 80 px scroller."
+    }
+  },
+  "ISSUE-040": {
+    "original": [
+      {
+        "file": "ISSUE-040-original.png",
+        "source": "S2-onboarding-t3s.png"
+      },
+      {
+        "file": "ISSUE-040-original-2.png",
+        "source": "S2-onboarding-step2.png"
+      },
+      {
+        "file": "ISSUE-040-original-3.png",
+        "source": "S2-onboarding-after-escape.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-040-annotated.png",
+      "ISSUE-040-annotated-2.png",
+      "ISSUE-040-annotated-3.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-040-annotated.png",
+      "source": "R3-remaining-onboarding-appearance.png",
+      "region": [
+        440,
+        259,
+        1085,
+        563
+      ],
+      "caption": "Escape leaves the first step open. The usage-metrics sentence has no accompanying choice."
+    }
+  },
+  "ISSUE-041": {
+    "original": [
+      {
+        "file": "ISSUE-041-original.png",
+        "source": "S2-voice-after-click.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-041-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-041-closeup.png",
+        "source": "S2-voice-after-click.png",
+        "box": [
+          236,
+          436,
+          404,
+          306
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-041-annotated.png",
+      "source": "R3-voice-roles.png",
+      "region": [
+        393,
+        582,
+        788,
+        664
+      ],
+      "caption": "The unavailable radio is followed by a non-disabled explanation menu item."
+    }
+  },
+  "ISSUE-042": {
+    "original": [
+      {
+        "file": "ISSUE-042-original.png",
+        "source": "S2-whats-new.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-042-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-042-annotated.png",
+      "source": "R3-remaining-update-overlay.png",
+      "region": [
+        1118,
+        697,
+        1504,
+        802
+      ],
+      "caption": "Update ready stays above the open dialog backdrop and receives the pointer hit."
+    }
+  },
+  "ISSUE-043": {
+    "original": [
+      {
+        "file": "ISSUE-043-original.png",
+        "source": "S2-check-updates-t4s.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-043-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-043-annotated.png",
+      "source": "R3-remaining-update-uninstall.png",
+      "region": [
+        1119,
+        699,
+        1179,
+        742
+      ],
+      "caption": "The toast covers 52 \u00d7 35 px of the uninstall button at this 1526 \u00d7 820 viewport."
+    }
+  },
+  "ISSUE-044": {
+    "original": [
+      {
+        "file": "ISSUE-044-original.png",
+        "source": "S2-classic-settings-theme.png"
+      },
+      {
+        "file": "ISSUE-044-original-2.png",
+        "source": "S2-theme-classic-hermes-settings.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-044-annotated.png",
+      "ISSUE-044-annotated-2.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-044-annotated.png",
+      "source": "R3-mode-theme-grid-classic.png",
+      "region": [
+        473,
+        307,
+        720,
+        458
+      ],
+      "caption": "Classic Hermes moved from the ninth slot to the first after selection."
+    }
+  },
+  "ISSUE-045": {
+    "original": [
+      {
+        "file": "ISSUE-045-original.png",
+        "source": "S2-theme-classic-hermes-home.png"
+      },
+      {
+        "file": "ISSUE-045-original-2.png",
+        "source": "S2-classic-settings-theme.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-045-annotated.png",
+      "ISSUE-045-annotated-2.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-045-annotated.png",
+      "source": "R3-mode-classic-theme-applied.png",
+      "region": [
+        14,
+        53,
+        49,
+        91
+      ],
+      "caption": "The logo badge stays RGB 0,0,242 after applying the gold-on-navy theme."
+    }
+  },
+  "ISSUE-046": {
+    "original": [
+      {
+        "file": "ISSUE-046-original.png",
+        "source": "S2-advanced-chat.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-046-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-046-closeup.png",
+        "source": "S2-advanced-chat.png",
+        "box": [
+          540,
+          10,
+          340,
+          44
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-046-annotated.png",
+      "source": "R3-mode-advanced-chat-wide.png",
+      "region": [
+        561,
+        17,
+        713,
+        46
+      ],
+      "caption": "The 144 px tab label clips 159.2 px of text."
+    }
+  },
+  "ISSUE-047": {
+    "original": [
+      {
+        "file": "ISSUE-047-original.png",
+        "source": "S2-send-readfile-t8s.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-047-annotated.png"
+    ],
+    "closeup": [],
+    "recheck": {
+      "file": "R3-ISSUE-047-annotated.png",
+      "source": "R3-remaining-scroll-reply.png",
+      "region": [
+        966,
+        586,
+        1094,
+        629
+      ],
+      "caption": "The pill reads 3 messages. The new message and reply start below the 820 px viewport."
+    }
+  },
+  "ISSUE-048": {
+    "original": [
+      {
+        "file": "ISSUE-048-original.png",
+        "source": "S2-classic-settings.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-048-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-048-closeup.png",
+        "source": "S2-classic-settings.png",
+        "box": [
+          60,
+          410,
+          200,
+          310
+        ]
+      }
+    ],
+    "recheck": {
+      "file": "R3-ISSUE-048-annotated.png",
+      "source": "R3-mode-classic-settings-wide.png",
+      "region": [
+        89,
+        419,
+        212,
+        448
+      ],
+      "caption": "Passwords & Logins needs 121 px in its 114 px label box."
+    }
+  },
+  "ISSUE-049": {
+    "original": [
+      {
+        "file": "ISSUE-049-original.png",
+        "source": "R3-dialog-clipping-confirmed.png"
+      },
+      {
+        "file": "ISSUE-049-original-2.png",
+        "source": "R3-add-mcp-min.png"
+      },
+      {
+        "file": "ISSUE-049-original-3.png",
+        "source": "R3-review-password-compact.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-049-annotated.png",
+      "ISSUE-049-annotated-2.png",
+      "ISSUE-049-annotated-3.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-049-closeup.png",
+        "source": "R3-dialog-clipping-confirmed.png",
+        "box": [
+          0,
+          0,
+          221,
+          341
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-003": {
-  "original": [
-   {
-    "file": "ISSUE-003-original.png",
-    "source": "PANE-right-sidebar-open.png"
-   },
-   {
-    "file": "ISSUE-003-original-2.png",
-    "source": "PANE-right-user-bubble-clicked.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-003-annotated.png",
-   "ISSUE-003-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-003-closeup.png",
-    "source": "PANE-right-user-bubble-clicked.png",
-    "box": [
-     570,
-     240,
-     540,
-     120
+  },
+  "ISSUE-050": {
+    "original": [
+      {
+        "file": "ISSUE-050-original.png",
+        "source": "R3-agents-title-overlap.png"
+      },
+      {
+        "file": "ISSUE-050-original-2.png",
+        "source": "R3-routines-title-overlap.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-050-annotated.png",
+      "ISSUE-050-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-050-closeup.png",
+        "source": "R3-agents-title-overlap.png",
+        "box": [
+          0,
+          20,
+          117,
+          142
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-004": {
-  "original": [
-   {
-    "file": "ISSUE-004-original.png",
-    "source": "ISS-agents-card-hover-right.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-004-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-004-closeup.png",
-    "source": "ISS-agents-card-hover-left.png",
-    "box": [
-     280,
-     170,
-     1160,
-     115
+  },
+  "ISSUE-051": {
+    "original": [
+      {
+        "file": "ISSUE-051-original.png",
+        "source": "R3-workspace-button-clipped.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-051-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-051-closeup.png",
+        "source": "R3-workspace-button-clipped.png",
+        "box": [
+          477,
+          494,
+          535,
+          588
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-005": {
-  "original": [
-   {
-    "file": "ISSUE-005-original.png",
-    "source": "SCR-Chat-toolcard-expanded.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-005-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-005-closeup.png",
-    "source": "SCR-Chat-toolcard-expanded.png",
-    "box": [
-     577,
-     140,
-     520,
-     110
+  },
+  "ISSUE-052": {
+    "original": [
+      {
+        "file": "ISSUE-052-original.png",
+        "source": "R3-system-log-filters.png"
+      },
+      {
+        "file": "ISSUE-052-original-2.png",
+        "source": "R3-center-system.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-052-annotated.png",
+      "ISSUE-052-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-052-closeup.png",
+        "source": "R3-system-log-filters.png",
+        "box": [
+          9,
+          252,
+          400,
+          357
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-006": {
-  "original": [
-   {
-    "file": "ISSUE-006-original.png",
-    "source": "POP-composer-Model.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-006-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-006-closeup.png",
-    "source": "POP-composer-Model.png",
-    "box": [
-     1075,
-     370,
-     320,
-     170
+  },
+  "ISSUE-053": {
+    "original": [
+      {
+        "file": "ISSUE-053-original.png",
+        "source": "R3-center-search-promise.png"
+      },
+      {
+        "file": "ISSUE-053-original-2.png",
+        "source": "R3-center-search-action.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-053-annotated.png",
+      "ISSUE-053-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-053-closeup.png",
+        "source": "R3-center-search-promise.png",
+        "box": [
+          10,
+          127,
+          392,
+          231
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-007": {
-  "original": [
-   {
-    "file": "ISSUE-007-original.png",
-    "source": "ISS-jump-pill-over-table-1024x700.png"
-   },
-   {
-    "file": "ISSUE-007-original-2.png",
-    "source": "PANE-right-sidebar-open.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-007-annotated.png",
-   "ISSUE-007-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-007-closeup.png",
-    "source": "ISS-jump-pill-over-table-1024x700.png",
-    "box": [
-     440,
-     440,
-     560,
-     90
+  },
+  "ISSUE-054": {
+    "original": [
+      {
+        "file": "ISSUE-054-original.png",
+        "source": "R3-usage-missing-day.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-054-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-054-closeup.png",
+        "source": "R3-usage-missing-day.png",
+        "box": [
+          623,
+          250,
+          1440,
+          475
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-008": {
-  "original": [
-   {
-    "file": "ISSUE-008-original.png",
-    "source": "RSZ-900x800-home-no-chatlist.png"
-   },
-   {
-    "file": "ISSUE-008-original-2.png",
-    "source": "RSZ-900x800-after-click-Chats.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-008-annotated.png",
-   "ISSUE-008-annotated-2.png"
-  ],
-  "closeup": []
- },
- "ISSUE-009": {
-  "original": [
-   {
-    "file": "ISSUE-009-original.png",
-    "source": "MTX-Compact-800x600-connections.png"
-   },
-   {
-    "file": "ISSUE-009-original-2.png",
-    "source": "MTX-Compact-800x600-plugins.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-009-annotated.png",
-   "ISSUE-009-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-009-closeup.png",
-    "source": "MTX-Compact-800x600-connections.png",
-    "box": [
-     200,
-     250,
-     600,
-     320
+  },
+  "ISSUE-055": {
+    "original": [
+      {
+        "file": "ISSUE-055-original.png",
+        "source": "R3-graph-pointer-label.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-055-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-055-closeup.png",
+        "source": "R3-graph-pointer-label.png",
+        "box": [
+          561,
+          389,
+          839,
+          597
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-010": {
-  "original": [
-   {
-    "file": "ISSUE-010-original.png",
-    "source": "SEND-03-response-top.png"
-   },
-   {
-    "file": "ISSUE-010-original-2.png",
-    "source": "ISS-link-hover.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-010-annotated.png",
-   "ISSUE-010-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-010-closeup.png",
-    "source": "SEND-03-response-top.png",
-    "box": [
-     577,
-     280,
-     320,
-     70
+  },
+  "ISSUE-056": {
+    "original": [
+      {
+        "file": "ISSUE-056-original.png",
+        "source": "R3-terminal-composer-collapse.png"
+      },
+      {
+        "file": "ISSUE-056-original-2.png",
+        "source": "R3-terminal-closed-min.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-056-annotated.png",
+      "ISSUE-056-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-056-closeup.png",
+        "source": "R3-terminal-composer-collapse.png",
+        "box": [
+          0,
+          393,
+          100,
+          620
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-011": {
-  "original": [
-   {
-    "file": "ISSUE-011-original.png",
-    "source": "ISS-settings-sticky-header-1100x620.png"
-   },
-   {
-    "file": "ISSUE-011-original-2.png",
-    "source": "SCR-Settings-Appearance-Advanced-6.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-011-annotated.png",
-   "ISSUE-011-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-011-closeup.png",
-    "source": "SCR-Settings-Appearance-Advanced-6.png",
-    "box": [
-     440,
-     100,
-     860,
-     130
+  },
+  "ISSUE-057": {
+    "original": [
+      {
+        "file": "ISSUE-057-original.png",
+        "source": "R3-mode-classic-toolbar-rest.png"
+      },
+      {
+        "file": "ISSUE-057-original-2.png",
+        "source": "R3-mode-classic-toolbar-295.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-057-annotated.png",
+      "ISSUE-057-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-057-closeup.png",
+        "source": "R3-mode-classic-toolbar-rest.png",
+        "box": [
+          204,
+          19,
+          331,
+          111
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-012": {
-  "original": [
-   {
-    "file": "ISSUE-012-original.png",
-    "source": "SCR-Settings-Appearance-1526x820.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-012-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-012-closeup.png",
-    "source": "SCR-Settings-Appearance-1526x820.png",
-    "box": [
-     990,
-     280,
-     260,
-     340
+  },
+  "ISSUE-058": {
+    "original": [
+      {
+        "file": "ISSUE-058-original.png",
+        "source": "R3-mode-classic-footer-min.png"
+      },
+      {
+        "file": "ISSUE-058-original-2.png",
+        "source": "R3-mode-classic-footer-wide.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-058-annotated.png",
+      "ISSUE-058-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-058-closeup.png",
+        "source": "R3-mode-classic-footer-min.png",
+        "box": [
+          299,
+          566,
+          400,
+          620
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-013": {
-  "original": [
-   {
-    "file": "ISSUE-013-original.png",
-    "source": "ISS-dialog-new-agent.png"
-   },
-   {
-    "file": "ISSUE-013-original-2.png",
-    "source": "ISS-dialog-add-mcp.png"
-   },
-   {
-    "file": "ISSUE-013-original-3.png",
-    "source": "ISS-dialog-new-routine.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-013-annotated.png",
-   "ISSUE-013-annotated-2.png",
-   "ISSUE-013-annotated-3.png"
-  ],
-  "closeup": []
- },
- "ISSUE-014": {
-  "original": [
-   {
-    "file": "ISSUE-014-original.png",
-    "source": "SCR-CommandPalette.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-014-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-015": {
-  "original": [
-   {
-    "file": "ISSUE-015-original.png",
-    "source": "SCR-CommandPalette.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-015-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-015-closeup.png",
-    "source": "SCR-CommandPalette.png",
-    "box": [
-     0,
-     90,
-     1040,
-     290
+  },
+  "ISSUE-059": {
+    "original": [
+      {
+        "file": "ISSUE-059-original.png",
+        "source": "R3-mode-classic-focus-escape.png"
+      },
+      {
+        "file": "ISSUE-059-original-2.png",
+        "source": "R3-mode-classic-tab-9.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-059-annotated.png",
+      "ISSUE-059-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-059-closeup.png",
+        "source": "R3-mode-classic-focus-escape.png",
+        "box": [
+          99,
+          0,
+          172,
+          64
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-016": {
-  "original": [
-   {
-    "file": "ISSUE-016-original.png",
-    "source": "SCR-Settings-Appearance-Advanced-6.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-016-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-016-closeup.png",
-    "source": "SCR-Settings-Appearance-Advanced-6.png",
-    "box": [
-     460,
-     240,
-     800,
-     180
+  },
+  "ISSUE-060": {
+    "original": [
+      {
+        "file": "ISSUE-060-original.png",
+        "source": "R3-mode-light-graph-ring-labels.png"
+      },
+      {
+        "file": "ISSUE-060-original-2.png",
+        "source": "R3-mode-dark-graph-ring-labels.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-060-annotated.png",
+      "ISSUE-060-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-060-closeup.png",
+        "source": "R3-mode-light-graph-ring-labels.png",
+        "box": [
+          803,
+          205,
+          918,
+          354
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-017": {
-  "original": [
-   {
-    "file": "ISSUE-017-original.png",
-    "source": "ISS-context-menu.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-017-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-017-closeup.png",
-    "source": "ISS-context-menu.png",
-    "box": [
-     350,
-     330,
-     270,
-     410
+  },
+  "ISSUE-061": {
+    "original": [
+      {
+        "file": "ISSUE-061-original.png",
+        "source": "R3-review-keyboard-first-tab.png"
+      },
+      {
+        "file": "ISSUE-061-original-2.png",
+        "source": "R3-review-tree-pointer.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-061-annotated.png",
+      "ISSUE-061-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-061-closeup.png",
+        "source": "R3-review-keyboard-first-tab.png",
+        "box": [
+          1123,
+          676,
+          1526,
+          777
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-018": {
-  "original": [
-   {
-    "file": "ISSUE-018-original.png",
-    "source": "LIGHT-plugins.png"
-   },
-   {
-    "file": "ISSUE-018-original-2.png",
-    "source": "LIGHT-account.png"
-   },
-   {
-    "file": "ISSUE-018-original-3.png",
-    "source": "SCR-Plugins_skills-1526x820.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-018-annotated.png",
-   "ISSUE-018-annotated-2.png",
-   "ISSUE-018-annotated-3.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-018-closeup.png",
-    "source": "LIGHT-plugins.png",
-    "box": [
-     780,
-     200,
-     660,
-     110
+  },
+  "ISSUE-062": {
+    "original": [
+      {
+        "file": "ISSUE-062-original.png",
+        "source": "R3-review-diff-color-detail.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-062-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-062-closeup.png",
+        "source": "R3-review-diff-color-detail.png",
+        "box": [
+          1168,
+          307,
+          1526,
+          446
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-019": {
-  "original": [
-   {
-    "file": "ISSUE-019-original.png",
-    "source": "KBD-tab-04.png"
-   },
-   {
-    "file": "ISSUE-019-original-2.png",
-    "source": "KBD-tab-01.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-019-annotated.png",
-   "ISSUE-019-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-019-closeup.png",
-    "source": "KBD-tab-04.png",
-    "box": [
-     1250,
-     360,
-     200,
-     56
+  },
+  "ISSUE-063": {
+    "original": [
+      {
+        "file": "ISSUE-063-original.png",
+        "source": "R3-review-ordinary-tree.png"
+      },
+      {
+        "file": "ISSUE-063-original-2.png",
+        "source": "R3-review-ordinary-individual.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-063-annotated.png",
+      "ISSUE-063-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-063-closeup.png",
+        "source": "R3-review-ordinary-tree.png",
+        "box": [
+          1118,
+          299,
+          1526,
+          527
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-020": {
-  "original": [
-   {
-    "file": "ISSUE-020-original.jpg",
-    "source": "NATIVE-menu-View.jpg"
-   },
-   {
-    "file": "ISSUE-020-original-2.jpg",
-    "source": "NATIVE-menu-Help.jpg"
-   },
-   {
-    "file": "ISSUE-020-original-3.jpg",
-    "source": "NATIVE-menu-Hermes.jpg"
-   }
-  ],
-  "annotated": [
-   "ISSUE-020-annotated.png",
-   "ISSUE-020-annotated-2.png",
-   "ISSUE-020-annotated-3.png"
-  ],
-  "closeup": []
- },
- "ISSUE-021": {
-  "original": [
-   {
-    "file": "ISSUE-021-original.png",
-    "source": "BASE-01-full-window-1526x820.png"
-   },
-   {
-    "file": "ISSUE-021-original-2.png",
-    "source": "SCR-Connections-1526x820.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-021-annotated.png",
-   "ISSUE-021-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-021-closeup.png",
-    "source": "BASE-01-full-window-1526x820.png",
-    "box": [
-     215,
-     160,
-     320,
-     200
+  },
+  "ISSUE-064": {
+    "original": [
+      {
+        "file": "ISSUE-064-original.png",
+        "source": "R3-review-two-panes-1100.png"
+      },
+      {
+        "file": "ISSUE-064-original-2.png",
+        "source": "R3-review-review-alone-1100.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-064-annotated.png",
+      "ISSUE-064-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-064-closeup.png",
+        "source": "R3-review-two-panes-1100.png",
+        "box": [
+          1047,
+          24,
+          1100,
+          687
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-022": {
-  "original": [
-   {
-    "file": "ISSUE-022-original.png",
-    "source": "SCR-Library-1526x820.png"
-   },
-   {
-    "file": "ISSUE-022-original-2.png",
-    "source": "SCR-Routines-1526x820.png"
-   },
-   {
-    "file": "ISSUE-022-original-3.png",
-    "source": "SCR-Agents-1526x820.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-022-annotated.png",
-   "ISSUE-022-annotated-2.png",
-   "ISSUE-022-annotated-3.png"
-  ],
-  "closeup": []
- },
- "ISSUE-023": {
-  "original": [
-   {
-    "file": "ISSUE-023-original.png",
-    "source": "ISS-quick-entry-field.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-023-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-023-closeup.png",
-    "source": "ISS-quick-entry-field.png",
-    "box": [
-     460,
-     470,
-     800,
-     90
+  },
+  "ISSUE-065": {
+    "original": [
+      {
+        "file": "ISSUE-065-original.png",
+        "source": "R3-review-denial-detail.png"
+      },
+      {
+        "file": "ISSUE-065-original-2.png",
+        "source": "R3-review-denied-collapsed.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-065-annotated.png",
+      "ISSUE-065-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-065-closeup.png",
+        "source": "R3-review-denial-detail.png",
+        "box": [
+          559,
+          376,
+          1126,
+          598
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-024": {
-  "original": [
-   {
-    "file": "ISSUE-024-original.png",
-    "source": "SCR-Settings-Appearance-Advanced-6.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-024-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-025": {
-  "original": [
-   {
-    "file": "ISSUE-025-original.png",
-    "source": "SEND-03-response-top.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-025-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-026": {
-  "original": [
-   {
-    "file": "ISSUE-026-original.png",
-    "source": "POP-composer-Voice.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-026-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-026-closeup.png",
-    "source": "POP-composer-Voice.png",
-    "box": [
-     230,
-     430,
-     420,
-     320
+  },
+  "ISSUE-066": {
+    "original": [
+      {
+        "file": "ISSUE-066-original.png",
+        "source": "R3-review-lastturn-after.png"
+      },
+      {
+        "file": "ISSUE-066-original-2.png",
+        "source": "R3-review-lastturn-before.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-066-annotated.png",
+      "ISSUE-066-annotated-2.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-066-closeup.png",
+        "source": "R3-review-lastturn-after.png",
+        "box": [
+          1119,
+          331,
+          1526,
+          528
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-027": {
-  "original": [
-   {
-    "file": "ISSUE-027-original.png",
-    "source": "SEND-04-second-response-top.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-027-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-027-closeup.png",
-    "source": "SEND-04-second-response-top.png",
-    "box": [
-     577,
-     330,
-     906,
-     50
+  },
+  "ISSUE-067": {
+    "original": [
+      {
+        "file": "ISSUE-067-original.png",
+        "source": "R3-review-hunks-top.png"
+      }
+    ],
+    "annotated": [
+      "ISSUE-067-annotated.png"
+    ],
+    "closeup": [
+      {
+        "file": "ISSUE-067-closeup.png",
+        "source": "R3-review-hunks-top.png",
+        "box": [
+          1168,
+          471,
+          1526,
+          607
+        ]
+      }
     ]
-   }
-  ]
- },
- "ISSUE-028": {
-  "original": [
-   {
-    "file": "ISSUE-028-original.png",
-    "source": "FS-fullscreen-connections.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-028-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-029": {
-  "original": [
-   {
-    "file": "ISSUE-029-original.png",
-    "source": "SCR-Settings-Appearance-1526x820.png"
-   },
-   {
-    "file": "ISSUE-029-original-2.png",
-    "source": "SCR-Settings-Appearance-Advanced-2.png"
-   },
-   {
-    "file": "ISSUE-029-original-3.png",
-    "source": "SCR-Settings-Appearance-Advanced-3.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-029-annotated.png",
-   "ISSUE-029-annotated-2.png",
-   "ISSUE-029-annotated-3.png"
-  ],
-  "closeup": []
- },
- "ISSUE-030": {
-  "original": [
-   {
-    "file": "ISSUE-030-original.png",
-    "source": "CMP-04-multiline-30.png"
-   },
-   {
-    "file": "ISSUE-030-original-2.png",
-    "source": "RSZ-composer30lines-800x600.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-030-annotated.png",
-   "ISSUE-030-annotated-2.png"
-  ],
-  "closeup": []
- },
- "ISSUE-032": {
-  "original": [
-   {
-    "file": "ISSUE-032-original.png",
-    "source": "S2-messaging-tab.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-032-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-032-closeup.png",
-    "source": "S2-messaging-tab.png",
-    "box": [
-     290,
-     240,
-     220,
-     200
-    ]
-   }
-  ]
- },
- "ISSUE-033": {
-  "original": [
-   {
-    "file": "ISSUE-033-original.png",
-    "source": "S2-messaging-iconlink-tooltip.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-033-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-033-closeup.png",
-    "source": "S2-messaging-iconlink-tooltip.png",
-    "box": [
-     1150,
-     580,
-     200,
-     100
-    ]
-   }
-  ]
- },
- "ISSUE-034": {
-  "original": [
-   {
-    "file": "ISSUE-034-original.png",
-    "source": "S2-skill-detail-scrolled.png"
-   },
-   {
-    "file": "ISSUE-034-original-2.png",
-    "source": "S2-skills-tab.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-034-annotated.png",
-   "ISSUE-034-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-034-closeup.png",
-    "source": "S2-skill-detail-scrolled.png",
-    "box": [
-     790,
-     430,
-     420,
-     90
-    ]
-   }
-  ]
- },
- "ISSUE-035": {
-  "original": [
-   {
-    "file": "ISSUE-035-original.png",
-    "source": "S2-skills-tab.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-035-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-036": {
-  "original": [
-   {
-    "file": "ISSUE-036-original.png",
-    "source": "S2-attach-dropped.png"
-   },
-   {
-    "file": "ISSUE-036-original-2.png",
-    "source": "S2-attach-chip-hover.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-036-annotated.png",
-   "ISSUE-036-annotated-2.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-036-closeup.png",
-    "source": "S2-attach-chip-hover.png",
-    "box": [
-     640,
-     270,
-     720,
-     240
-    ]
-   }
-  ]
- },
- "ISSUE-037": {
-  "original": [
-   {
-    "file": "ISSUE-037-original.png",
-    "source": "S2-empty-search-connections.png"
-   },
-   {
-    "file": "ISSUE-037-original-2.png",
-    "source": "S2-empty-search-plugins.png"
-   },
-   {
-    "file": "ISSUE-037-original-3.png",
-    "source": "S2-empty-search-library.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-037-annotated.png",
-   "ISSUE-037-annotated-2.png",
-   "ISSUE-037-annotated-3.png"
-  ],
-  "closeup": []
- },
- "ISSUE-038": {
-  "original": [
-   {
-    "file": "ISSUE-038-original.png",
-    "source": "S2-tile-quarter-960x620.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-038-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-038-closeup.png",
-    "source": "NATIVE-S2-quarter-tile-960x620.jpg",
-    "box": null
-   }
-  ]
- },
- "ISSUE-039": {
-  "original": [
-   {
-    "file": "ISSUE-039-original.png",
-    "source": "S2-toolcard-expanded.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-039-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-039-closeup.png",
-    "source": "S2-toolcard-expanded.png",
-    "box": [
-     577,
-     377,
-     906,
-     122
-    ]
-   }
-  ]
- },
- "ISSUE-040": {
-  "original": [
-   {
-    "file": "ISSUE-040-original.png",
-    "source": "S2-onboarding-t3s.png"
-   },
-   {
-    "file": "ISSUE-040-original-2.png",
-    "source": "S2-onboarding-step2.png"
-   },
-   {
-    "file": "ISSUE-040-original-3.png",
-    "source": "S2-onboarding-after-escape.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-040-annotated.png",
-   "ISSUE-040-annotated-2.png",
-   "ISSUE-040-annotated-3.png"
-  ],
-  "closeup": []
- },
- "ISSUE-041": {
-  "original": [
-   {
-    "file": "ISSUE-041-original.png",
-    "source": "S2-voice-after-click.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-041-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-041-closeup.png",
-    "source": "S2-voice-after-click.png",
-    "box": [
-     236,
-     436,
-     404,
-     306
-    ]
-   }
-  ]
- },
- "ISSUE-042": {
-  "original": [
-   {
-    "file": "ISSUE-042-original.png",
-    "source": "S2-whats-new.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-042-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-043": {
-  "original": [
-   {
-    "file": "ISSUE-043-original.png",
-    "source": "S2-check-updates-t4s.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-043-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-044": {
-  "original": [
-   {
-    "file": "ISSUE-044-original.png",
-    "source": "S2-classic-settings-theme.png"
-   },
-   {
-    "file": "ISSUE-044-original-2.png",
-    "source": "S2-theme-classic-hermes-settings.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-044-annotated.png",
-   "ISSUE-044-annotated-2.png"
-  ],
-  "closeup": []
- },
- "ISSUE-045": {
-  "original": [
-   {
-    "file": "ISSUE-045-original.png",
-    "source": "S2-theme-classic-hermes-home.png"
-   },
-   {
-    "file": "ISSUE-045-original-2.png",
-    "source": "S2-classic-settings-theme.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-045-annotated.png",
-   "ISSUE-045-annotated-2.png"
-  ],
-  "closeup": []
- },
- "ISSUE-046": {
-  "original": [
-   {
-    "file": "ISSUE-046-original.png",
-    "source": "S2-advanced-chat.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-046-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-046-closeup.png",
-    "source": "S2-advanced-chat.png",
-    "box": [
-     540,
-     10,
-     340,
-     44
-    ]
-   }
-  ]
- },
- "ISSUE-047": {
-  "original": [
-   {
-    "file": "ISSUE-047-original.png",
-    "source": "S2-send-readfile-t8s.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-047-annotated.png"
-  ],
-  "closeup": []
- },
- "ISSUE-048": {
-  "original": [
-   {
-    "file": "ISSUE-048-original.png",
-    "source": "S2-classic-settings.png"
-   }
-  ],
-  "annotated": [
-   "ISSUE-048-annotated.png"
-  ],
-  "closeup": [
-   {
-    "file": "ISSUE-048-closeup.png",
-    "source": "S2-classic-settings.png",
-    "box": [
-     60,
-     410,
-     200,
-     310
-    ]
-   }
-  ]
- }
+  }
 }

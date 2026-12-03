@@ -1,5 +1,13 @@
 # ISSUE-019: Inconsistent focus indicator (browser default ring on text buttons) and Tab order that visits the page before the left navigation
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Tab visited the four page actions before Search and the navigation. Open in Settings used an auto outline amid solid outlines.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-019-annotated.png) · [agents-keyboard](../evidence/screenshots/original/R3-agents-keyboard.png) · [agents-keyboard measurements](../evidence/measurements/revalidation/agents-keyboard.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

@@ -1,0 +1,281 @@
+{
+  "hash": "#/command-center?section=system",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto [scrollbar-gutter:stable]",
+        "rect": [
+          33,
+          323.5,
+          756.5,
+          295.5
+        ],
+        "height": 296,
+        "scrollHeight": 5837
+      }
+    ],
+    "headings": [
+      {
+        "title": "System",
+        "rect": [
+          32,
+          96,
+          336,
+          48
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "flex h-7 cursor-pointer items-center gap-1.5 px-1 text-[length:var(--conversation-caption-",
+        "rect": [
+          492.2,
+          286,
+          58.9,
+          28
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "flex h-7 cursor-pointer items-center gap-1.5 px-1 text-[length:var(--conversation-caption-",
+        "rect": [
+          563.1,
+          286,
+          39.3,
+          28
+        ]
+      },
+      {
+        "typ": "input",
+        "desc": "Search log lines...",
+        "cls": "h-7 min-w-0 max-w-full flex-1 bg-transparent text-xs text-foreground [field-sizing:content",
+        "rect": [
+          636.5,
+          285.5,
+          152,
+          28
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Top of log",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          707.5,
+          329.5,
+          24,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Bottom of log",
+        "cls": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 ",
+        "rect": [
+          733.5,
+          329.5,
+          24,
+          20
+        ]
+      },
+      {
+        "typ": "button",
+        "desc": "Copy",
+        "cls": "inline-flex items-center py-0.5 text-[0.75rem] text-muted-foreground hover:bg-accent hover",
+        "rect": [
+          759.5,
+          329.5,
+          20,
+          20
+        ]
+      }
+    ],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "ancestorWidths": [
+    [
+      "INPUT",
+      "h-7 min-w-0 max-w-full flex-1 bg-transparent text-xs text-foregro",
+      636,
+      152,
+      152,
+      152,
+      "clip",
+      0
+    ],
+    [
+      "DIV",
+      "inline-flex min-w-0 max-w-full items-center gap-1.5 transition-[c",
+      614,
+      176,
+      176,
+      176,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "flex flex-wrap items-center gap-x-3 gap-y-1",
+      492,
+      298,
+      298,
+      298,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "mb-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-1",
+      32,
+      758,
+      758,
+      758,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "flex min-h-0 flex-col pt-2",
+      32,
+      758,
+      758,
+      758,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "grid min-h-0 flex-1 grid-rows-[auto_minmax(0,1fr)] gap-4",
+      32,
+      336,
+      336,
+      758,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "flex min-h-0 flex-1 flex-col px-[clamp(1.25rem,4vw,4rem)]",
+      0,
+      400,
+      400,
+      790,
+      "visible",
+      0
+    ],
+    [
+      "MAIN",
+      "mx-auto flex min-h-0 w-full flex-1 flex-col overflow-hidden bg-tr",
+      0,
+      400,
+      400,
+      790,
+      "hidden",
+      0
+    ],
+    [
+      "DIV",
+      "grid h-full min-h-0 flex-1 grid-cols-[minmax(0,1fr)] min-[47.5rem",
+      0,
+      400,
+      400,
+      400,
+      "hidden",
+      0
+    ],
+    [
+      "DIV",
+      "min-h-0 flex flex-1 flex-col",
+      0,
+      400,
+      400,
+      400,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "relative flex h-full min-h-0 flex-col overflow-hidden bg-(--ui-ch",
+      0,
+      400,
+      400,
+      400,
+      "hidden",
+      0
+    ],
+    [
+      "DIV",
+      "relative h-full min-h-0",
+      0,
+      400,
+      400,
+      400,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "fixed z-50 bottom-0 start-(--global-nav-width) end-0 top-0 bg-bac",
+      0,
+      400,
+      400,
+      400,
+      "visible",
+      0
+    ],
+    [
+      "DIV",
+      "group/sidebar-wrapper flex w-full has-data-[variant=inset]:bg-sid",
+      0,
+      400,
+      400,
+      400,
+      "visible",
+      0
+    ]
+  ],
+  "controls": [
+    [
+      "gateway",
+      0,
+      0
+    ],
+    [
+      "error",
+      0,
+      0
+    ],
+    [
+      "Search log lines...",
+      636.46875,
+      152
+    ]
+  ]
+}

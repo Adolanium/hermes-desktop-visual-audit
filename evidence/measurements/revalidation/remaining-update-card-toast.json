@@ -1,0 +1,397 @@
+{
+  "hash": "#/settings?tab=about&page=updates",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "About & Updates",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Version",
+        "rect": [
+          476,
+          239.8,
+          50.9,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "detail": {
+    "nodes": [
+      [
+        "Version",
+        [
+          {
+            "tag": "H3",
+            "role": null,
+            "class": "",
+            "rect": [
+              476,
+              239.8,
+              50.9,
+              20
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "global-settings-section-head",
+            "rect": [
+              476,
+              239.8,
+              760,
+              20
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "SECTION",
+            "role": null,
+            "class": "global-settings-section",
+            "rect": [
+              476,
+              239.8,
+              760,
+              234.6
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "global-settings-overview",
+            "rect": [
+              476,
+              239.8,
+              760,
+              510.6
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+            "rect": [
+              201,
+              191,
+              1318,
+              591.4
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "SECTION",
+            "role": null,
+            "class": "min-h-0 overflow-hidden",
+            "rect": [
+              201,
+              191,
+              1318,
+              591.4
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "MAIN",
+            "role": null,
+            "class": "mx-auto flex min-h-0 w-full flex-1 flex-col overflow-hidden bg-transparent pt-[calc((var(--titlebar-",
+            "rect": [
+              201,
+              7,
+              1318,
+              806
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "grid h-full min-h-0 flex-1 grid-cols-[minmax(0,1fr)] min-[47.5rem]:has-[>[data-tour=\"overlay-nav\"]]:",
+            "rect": [
+              201,
+              7,
+              1318,
+              806
+            ],
+            "z": "auto",
+            "pos": "static"
+          }
+        ]
+      ],
+      [
+        "What’s new",
+        [
+          {
+            "tag": "BUTTON",
+            "role": null,
+            "class": "inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-[2.5px] text-xs lead",
+            "rect": [
+              1128.4,
+              312.2,
+              107.6,
+              36
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "flex items-center gap-2",
+            "rect": [
+              1008.7,
+              312.2,
+              227.3,
+              36
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "flex min-w-0 flex-wrap items-center gap-2 @2xl:justify-self-end @2xl:justify-end",
+            "rect": [
+              1008.7,
+              312.2,
+              227.3,
+              36
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "grid gap-3 py-3 @2xl:grid-cols-[minmax(0,1fr)_minmax(15rem,22rem)] @2xl:items-center",
+            "rect": [
+              476,
+              287.8,
+              760,
+              84.8
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "@container",
+            "rect": [
+              444,
+              287.8,
+              824,
+              84.8
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "global-settings-card",
+            "rect": [
+              444,
+              271.8,
+              824,
+              202.6
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "SECTION",
+            "role": null,
+            "class": "global-settings-section",
+            "rect": [
+              476,
+              239.8,
+              760,
+              234.6
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "global-settings-overview",
+            "rect": [
+              476,
+              239.8,
+              760,
+              510.6
+            ],
+            "z": "auto",
+            "pos": "static"
+          }
+        ]
+      ],
+      [
+        "Uninstall Hermes",
+        [
+          {
+            "tag": "P",
+            "role": null,
+            "class": "text-sm font-medium",
+            "rect": [
+              537,
+              621.4,
+              638,
+              20
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "flex flex-col gap-2",
+            "rect": [
+              537,
+              621.4,
+              638,
+              116
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "rounded-xl border border-destructive/30 bg-destructive/5 px-4 py-3",
+            "rect": [
+              520,
+              608.4,
+              672,
+              142
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "mx-auto w-full max-w-2xl",
+            "rect": [
+              520,
+              608.4,
+              672,
+              142
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "global-settings-overview",
+            "rect": [
+              476,
+              239.8,
+              760,
+              510.6
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "DIV",
+            "role": null,
+            "class": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+            "rect": [
+              201,
+              191,
+              1318,
+              591.4
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "SECTION",
+            "role": null,
+            "class": "min-h-0 overflow-hidden",
+            "rect": [
+              201,
+              191,
+              1318,
+              591.4
+            ],
+            "z": "auto",
+            "pos": "static"
+          },
+          {
+            "tag": "MAIN",
+            "role": null,
+            "class": "mx-auto flex min-h-0 w-full flex-1 flex-col overflow-hidden bg-transparent pt-[calc((var(--titlebar-",
+            "rect": [
+              201,
+              7,
+              1318,
+              806
+            ],
+            "z": "auto",
+            "pos": "static"
+          }
+        ]
+      ]
+    ],
+    "dialogs": [],
+    "notifications": []
+  },
+  "timeline": [
+    [
+      0,
+      [
+        "Version",
+        "What’s new",
+        "Uninstall Hermes",
+        "New update available"
+      ],
+      []
+    ]
+  ]
+}

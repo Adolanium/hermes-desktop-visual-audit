@@ -1,5 +1,13 @@
 # ISSUE-006: Model picker truncates the selected model name to 67px ("DeepSe…") while price and discount badges take the space
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The selected picker label measured 67 px for 163 px of text.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-006-annotated.png) · [model-menu](../evidence/screenshots/original/R3-model-menu.png) · [model-menu measurements](../evidence/measurements/revalidation/model-menu.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

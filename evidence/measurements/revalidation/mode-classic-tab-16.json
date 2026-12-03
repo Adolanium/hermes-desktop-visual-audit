@@ -1,0 +1,68 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          45,
+          115.3,
+          310,
+          459.7
+        ],
+        "height": 460,
+        "scrollHeight": 986
+      }
+    ],
+    "headings": [],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "inline-flex h-full items-center gap-1 rounded-none px-1.5 text-[0.6875rem] transition-colo",
+        "rect": [
+          325.6,
+          600,
+          125.3,
+          20
+        ]
+      }
+    ],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "focus": {
+    "name": "Intro Splash",
+    "inside": true,
+    "covered": false,
+    "tag": "BUTTON",
+    "rect": [
+      65,
+      438,
+      36,
+      20
+    ],
+    "outline": "none"
+  }
+}

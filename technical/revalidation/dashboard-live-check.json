@@ -1,0 +1,139 @@
+{
+  "issues": 66,
+  "decodedDetailImages": 313,
+  "errors": [],
+  "search": 1,
+  "severity": 3,
+  "slider": true,
+  "zoom": true,
+  "newCount": 19,
+  "filters": {
+    "cat": {
+      "shown": 9,
+      "expected": 9
+    },
+    "scope": {
+      "shown": 4,
+      "expected": 4
+    }
+  },
+  "coverage": {
+    "Screens": 65,
+    "Interactions": 164,
+    "Viewports": 32,
+    "Untested": 7
+  },
+  "media": [
+    {
+      "file": "ISSUE-049-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 4.935
+    },
+    {
+      "file": "ISSUE-050-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 3.768333
+    },
+    {
+      "file": "ISSUE-051-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 4.57
+    },
+    {
+      "file": "ISSUE-052-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.486667
+    },
+    {
+      "file": "ISSUE-053-reproduction.mp4#t=0.4",
+      "width": 400,
+      "duration": 3.238333
+    },
+    {
+      "file": "ISSUE-055-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 3.426667
+    },
+    {
+      "file": "ISSUE-056-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.735
+    },
+    {
+      "file": "ISSUE-057-reproduction.mp4#t=0.4",
+      "width": 400,
+      "duration": 3.943333
+    },
+    {
+      "file": "ISSUE-058-reproduction.mp4#t=0.4",
+      "width": 800,
+      "duration": 3.561667
+    },
+    {
+      "file": "ISSUE-059-reproduction.mp4#t=0.4",
+      "width": 400,
+      "duration": 3.818333
+    },
+    {
+      "file": "ISSUE-061-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.56
+    },
+    {
+      "file": "ISSUE-062-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.156667
+    },
+    {
+      "file": "ISSUE-063-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 6.005
+    },
+    {
+      "file": "ISSUE-064-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 4.575
+    },
+    {
+      "file": "ISSUE-065-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.19
+    },
+    {
+      "file": "ISSUE-066-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 3.421667
+    },
+    {
+      "file": "ISSUE-036-finder-recheck.mp4#t=0.4",
+      "width": 1526,
+      "duration": 9.676667
+    },
+    {
+      "file": "ISSUE-040-onboarding-recheck.mp4#t=0.4",
+      "width": 1526,
+      "duration": 3.748333
+    },
+    {
+      "file": "ISSUE-042-043-update-recheck.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.563333
+    },
+    {
+      "file": "ISSUE-044-mode-reproduction.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.211667
+    },
+    {
+      "file": "ISSUE-047-scroll-send-recheck.mp4#t=0.4",
+      "width": 1526,
+      "duration": 6.771667
+    },
+    {
+      "file": "ISSUE-036-file-drop-recheck.mp4#t=0.4",
+      "width": 1526,
+      "duration": 2.873333
+    }
+  ],
+  "uniqueLocalLinks": 871
+}

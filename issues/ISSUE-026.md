@@ -1,5 +1,13 @@
 # ISSUE-026: Voice menu exposes config keys ("set OPENAI_API_KEY or voice.gpt_live.api_key") and opens leftward over the sidebar while the adjacent "+" menu opens rightward
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The microphone menu opens to the left of the composer control and displays configuration keys. The adjacent Add context menu uses the other alignment.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-026-annotated.png) · [voice-menu](../evidence/screenshots/original/R3-voice-menu.png) · [voice-menu measurements](../evidence/measurements/revalidation/voice-menu.json) · [context-menu](../evidence/screenshots/original/R3-context-menu.png) · [context-menu measurements](../evidence/measurements/revalidation/context-menu.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

@@ -1,0 +1,100 @@
+{
+  "hash": "#/capabilities",
+  "outer": [
+    800,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    800,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      800,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          592,
+          606
+        ],
+        "height": 606,
+        "scrollHeight": 3621
+      }
+    ],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          233,
+          25,
+          512,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "mem0",
+        "rect": [
+          479.3,
+          242.6,
+          194.2,
+          28
+        ],
+        "font": "18px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "mt-1 line-clamp-2 text-[length:var(--conversation-caption-font-size)] leading-(--conversat",
+        "desc": "",
+        "rect": [
+          278.6,
+          390,
+          164.7,
+          32
+        ],
+        "contentWidth": 205,
+        "client": 165,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "min-w-0 flex-1 truncate",
+        "desc": "",
+        "rect": [
+          278.6,
+          458.2,
+          36.6,
+          15.6
+        ],
+        "contentWidth": 56,
+        "client": 37,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 800
+  },
+  "requested": [
+    800,
+    600
+  ]
+}

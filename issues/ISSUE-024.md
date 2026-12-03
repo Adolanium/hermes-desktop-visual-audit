@@ -1,5 +1,13 @@
 # ISSUE-024: Nested scroll areas inside the scrolling Settings page (theme gallery max-h 384px, pet picker 288px)
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The theme list measured 384/830 px and the pet list 288/1372 px for visible/content height inside the Settings scroller.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-024-annotated.png) · [appearance-scrolls](../evidence/screenshots/original/R3-appearance-scrolls.png) · [appearance-scrolls measurements](../evidence/measurements/revalidation/appearance-scrolls.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

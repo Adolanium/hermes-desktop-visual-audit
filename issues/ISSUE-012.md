@@ -1,5 +1,13 @@
 # ISSUE-012: Three segmented controls on one screen use three different visual styles
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The Light/Dark, spacing and chat text-size selectors retain visibly different selected treatments in the same settings view.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-012-annotated.png) · [appearance](../evidence/screenshots/original/R3-appearance.png) · [appearance measurements](../evidence/measurements/revalidation/appearance.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

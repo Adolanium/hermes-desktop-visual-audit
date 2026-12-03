@@ -1,0 +1,42 @@
+[
+ {
+  "page": "/profiles",
+  "events": []
+ },
+ {
+  "page": "/connections",
+  "events": []
+ },
+ {
+  "page": "/connections?tab=messaging",
+  "events": []
+ },
+ {
+  "page": "/capabilities",
+  "events": []
+ },
+ {
+  "page": "/artifacts",
+  "events": []
+ },
+ {
+  "page": "/cron",
+  "events": []
+ },
+ {
+  "page": "/command-center?section=usage",
+  "events": []
+ },
+ {
+  "page": "/starmap",
+  "events": []
+ },
+ {
+  "page": "/settings?tab=about&page=updates",
+  "events": []
+ },
+ {
+  "page": "/",
+  "events": []
+ }
+]

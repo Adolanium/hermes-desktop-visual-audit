@@ -1,5 +1,13 @@
 # ISSUE-005: Tool activity label truncated to 107px ("Reading tool deta…") although the card has ~650px of free space
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Reading tool details still overflowed a 107 px text box with 153 px of content.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-005-annotated.png) · [tool-labels](../evidence/screenshots/original/R3-tool-labels.png) · [tool-labels measurements](../evidence/measurements/revalidation/tool-labels.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

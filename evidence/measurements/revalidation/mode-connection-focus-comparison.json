@@ -1,0 +1,138 @@
+{
+  "hash": "#/connections",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "page-scroll",
+        "rect": [
+          201,
+          7,
+          1318,
+          772
+        ],
+        "height": 772,
+        "scrollHeight": 2182
+      }
+    ],
+    "headings": [
+      {
+        "title": "Connections",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Suggested for you",
+        "rect": [
+          284,
+          219.7,
+          124.4,
+          18.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Engineering",
+        "rect": [
+          284,
+          479.7,
+          82.3,
+          18.2
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Work & productivity",
+        "rect": [
+          284,
+          817.7,
+          137.4,
+          18.2
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "before": [
+    [
+      "rgb(22, 22, 22) none 3px",
+      "rgb(22, 22, 22)",
+      "none",
+      "rgba(0, 0, 0, 0)"
+    ],
+    [
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.8) none 3px",
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.26)",
+      "none",
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.02)"
+    ],
+    [
+      "rgb(22, 22, 22) none 3px",
+      "rgb(225, 225, 227)",
+      "none",
+      "rgba(0, 0, 0, 0)"
+    ],
+    [
+      "rgb(22, 22, 22) none 3px",
+      "rgb(225, 225, 227)",
+      "none",
+      "rgba(0, 0, 0, 0)"
+    ]
+  ],
+  "after": [
+    [
+      "rgb(22, 22, 22) none 3px",
+      "rgb(22, 22, 22)",
+      "none",
+      "rgba(0, 0, 0, 0)"
+    ],
+    [
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.8) none 3px",
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.26)",
+      "none",
+      "color(srgb 0.0862745 0.0862745 0.0862745 / 0.02)"
+    ],
+    [
+      "rgb(22, 22, 22) none 3px",
+      "rgb(225, 225, 227)",
+      "none",
+      "rgba(0, 0, 0, 0)"
+    ],
+    [
+      "rgb(22, 22, 22) none 3px",
+      "rgb(225, 225, 227)",
+      "none",
+      "rgba(0, 0, 0, 0)"
+    ]
+  ],
+  "focused": "Search for apps and keywords"
+}

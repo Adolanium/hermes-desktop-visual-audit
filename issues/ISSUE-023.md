@@ -1,5 +1,13 @@
 # ISSUE-023: Quick Entry shortcut field shows a raw Electron accelerator ("CommandOrControl+Shift+Space") cut off in a 193px input
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The shortcut field still shows a partial raw accelerator and measures 191 px inside for 249 px of content.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-023-annotated.png) · [advanced-settings](../evidence/screenshots/original/R3-advanced-settings.png) · [advanced-settings measurements](../evidence/measurements/revalidation/advanced-settings.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

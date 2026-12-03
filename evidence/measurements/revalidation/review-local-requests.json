@@ -1,0 +1,116 @@
+{
+  "endpoint": "127.0.0.1",
+  "requests": [
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "write_file"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "terminal"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "clarify"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "terminal"
+    },
+    {
+      "model": "mock-model",
+      "stream": false,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "delegate_task"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "delegate_task"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    },
+    {
+      "model": "mock-model",
+      "stream": true,
+      "action": "reply"
+    }
+  ],
+  "disposableFileModeAfterRejection": "0o600"
+}

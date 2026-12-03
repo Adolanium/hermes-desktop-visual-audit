@@ -1,5 +1,13 @@
 # ISSUE-004: Agent card sits in one column of a two-column grid inside a full-width panel: chevron floats mid-panel and the right half is dead space
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · One agent occupies the left grid cell. Its chevron stops near the middle of the full-width panel.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-004-annotated.png) · [agents](../evidence/screenshots/original/R3-agents.png) · [agents measurements](../evidence/measurements/revalidation/agents.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

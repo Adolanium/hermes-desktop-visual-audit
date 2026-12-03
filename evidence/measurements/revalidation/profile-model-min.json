@@ -1,0 +1,91 @@
+{
+  "hash": "#/settings?agentProfile=default&connection=local&panel=settings&tab=config%3Amodel",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "agent-page-scroll",
+        "rect": [
+          0,
+          45,
+          400,
+          575
+        ],
+        "height": 575,
+        "scrollHeight": 976
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          96,
+          117,
+          89.3,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Model",
+        "rect": [
+          24,
+          379.6,
+          352,
+          33
+        ],
+        "font": "30px"
+      },
+      {
+        "title": "Main model",
+        "rect": [
+          24,
+          489.8,
+          352,
+          21
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          200.3,
+          138.5,
+          1,
+          1
+        ],
+        "contentWidth": 82,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 400
+  }
+}

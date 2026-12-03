@@ -1,0 +1,53 @@
+{
+  "hash": "#/local-b1c64d4c5196a3b4e95840292918992f5eb05854e6ffbfd23a23bd340c05bcad",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block min-w-0 max-w-full overflow-hidden whitespace-nowrap text-[length:var(--conversation",
+        "desc": "",
+        "rect": [
+          594,
+          202.2,
+          107.3,
+          16
+        ],
+        "contentWidth": 153,
+        "client": 107,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "paragraph": [
+    {
+      "asterisks": 2,
+      "italic": 145
+    }
+  ]
+}

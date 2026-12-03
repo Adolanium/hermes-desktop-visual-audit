@@ -1,0 +1,222 @@
+{
+  "hash": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+  "outer": [
+    1024,
+    700,
+    0,
+    30
+  ],
+  "inner": [
+    1024,
+    700,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1024,
+      700
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          481,
+          51,
+          225.3,
+          624
+        ],
+        "height": 624,
+        "scrollHeight": 3511
+      }
+    ],
+    "headings": [
+      {
+        "title": "Hermes",
+        "rect": [
+          814,
+          275.9,
+          95.3,
+          42
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Routines\n›",
+        "rect": [
+          722.3,
+          366.8,
+          278.7,
+          24.3
+        ],
+        "font": "13px"
+      },
+      {
+        "title": "Items\n1\n›",
+        "rect": [
+          722.3,
+          465.1,
+          278.7,
+          25
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          154.3,
+          20
+        ],
+        "contentWidth": 162,
+        "client": 154,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          364.6,
+          147,
+          20
+        ],
+        "contentWidth": 176,
+        "client": 147,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "span",
+        "cls": "truncate",
+        "desc": "",
+        "rect": [
+          572.8,
+          531.6,
+          50,
+          16.8
+        ],
+        "contentWidth": 139,
+        "client": 50,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 1024
+  },
+  "chain": [
+    {
+      "cls": "inline-flex cursor-pointer items-center justify-center whitespace-nowrap shadow-none transition-all duration-100 focus-visible:outline-hidden focus-visible:border-ring focus-visible:ring-[0.1875rem] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:cursor-default disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-3.5 py-1.5 has-[>svg]:px-2.5 h-(--composer-control-size) min-w-0 shrink gap-1 rounded-md px-2 text-xs font-normal text-(--ui-text-tertiary) hover:bg-(--chrome-action-hover) hover:text-foreground",
+      "box": [
+        500.9921875,
+        528,
+        8,
+        24
+      ],
+      "clip": "visible",
+      "scroll": 19
+    },
+    {
+      "cls": "flex min-w-0 items-center gap-1",
+      "box": [
+        504.9921875,
+        531,
+        57.828125,
+        18
+      ],
+      "clip": "visible",
+      "scroll": 74
+    },
+    {
+      "cls": "flex min-w-0 flex-wrap items-center gap-1",
+      "box": [
+        504.9921875,
+        531,
+        177.265625,
+        18
+      ],
+      "clip": "visible",
+      "scroll": 181
+    },
+    {
+      "cls": "relative z-1 flex min-h-0 w-full flex-col gap-(--composer-row-gap) overflow-hidden rounded-[inherit] px-(--composer-surface-pad-x) py-(--composer-surface-pad-y) transition-opacity duration-200 ease-out opacity-30 group-hover/composer-dock:opacity-100 group-focus-within/composer-dock:opacity-100",
+      "box": [
+        496.9921875,
+        515,
+        193.265625,
+        146
+      ],
+      "clip": "hidden",
+      "scroll": 193
+    },
+    {
+      "cls": "group/composer-surface relative z-4 isolate grid grid-cols-[minmax(0,1fr)] grid-rows-[auto_1fr] overflow-hidden rounded-[inherit] border border-[color-mix(in_srgb,var(--dt-composer-ring)_calc(18%*var(--composer-ring-strength)),var(--dt-input))] transition-opacity duration-150 ease-out",
+      "box": [
+        496.9921875,
+        515,
+        193.265625,
+        148
+      ],
+      "clip": "hidden",
+      "scroll": 193
+    },
+    {
+      "cls": "relative w-full rounded-[inherit]",
+      "box": [
+        496.9921875,
+        515,
+        193.265625,
+        148
+      ],
+      "clip": "visible",
+      "scroll": 193
+    },
+    {
+      "cls": "group/composer relative w-full overflow-visible rounded-2xl",
+      "box": [
+        491.9921875,
+        515,
+        203.265625,
+        148
+      ],
+      "clip": "visible",
+      "scroll": 203
+    },
+    {
+      "cls": "group/composer-dock z-30 flex flex-col absolute bottom-0 left-1/2 max-w-full -translate-x-1/2",
+      "box": [
+        491.9921875,
+        499,
+        203.265625,
+        194
+      ],
+      "clip": "visible",
+      "scroll": 203
+    },
+    {
+      "cls": "",
+      "box": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "clip": "clip",
+      "scroll": 0
+    }
+  ]
+}

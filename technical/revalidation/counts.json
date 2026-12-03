@@ -1,0 +1,60 @@
+{
+  "current": 66,
+  "new": 19,
+  "currentSeverity": {
+    "P1": 3,
+    "P2": 27,
+    "P3": 36
+  },
+  "currentCategory": {
+    "Responsive": 9,
+    "Alignment": 3,
+    "Sizing": 2,
+    "Overflow": 6,
+    "Content": 7,
+    "Other": 2,
+    "Accessibility": 12,
+    "Interaction": 9,
+    "Typography": 5,
+    "Spacing": 2,
+    "Visual Consistency": 7,
+    "Truncation": 2
+  },
+  "currentScope": {
+    "SHARED": 62,
+    "MACOS": 4
+  },
+  "newSeverity": {
+    "P1": 1,
+    "P2": 16,
+    "P3": 2
+  },
+  "newCategory": {
+    "Responsive": 3,
+    "Alignment": 1,
+    "Sizing": 1,
+    "Overflow": 2,
+    "Content": 4,
+    "Other": 1,
+    "Accessibility": 6,
+    "Interaction": 1
+  },
+  "legacyStatus": {
+    "Reproduced": 47
+  },
+  "coverage": {
+    "screens": 64,
+    "states": 163,
+    "viewports": 22,
+    "orig": 407,
+    "ann": 81,
+    "cl": 19,
+    "vid": 22,
+    "meas": 410
+  },
+  "wholePackage": {
+    "orig": 694,
+    "ann": 156,
+    "vid": 33
+  }
+}

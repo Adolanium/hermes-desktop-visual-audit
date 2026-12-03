@@ -1,0 +1,136 @@
+{
+  "hash": "#/settings?tab=gateway&page=connection",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          191,
+          1318,
+          622
+        ],
+        "height": 622,
+        "scrollHeight": 677
+      }
+    ],
+    "headings": [
+      {
+        "title": "Machines",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Connection mode",
+        "rect": [
+          476,
+          239.8,
+          120.8,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Saved connections",
+        "rect": [
+          476,
+          555.8,
+          129,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "gateway-mode-card-art",
+        "desc": "",
+        "rect": [
+          460,
+          287.8,
+          159,
+          64
+        ],
+        "contentWidth": 177,
+        "client": 159,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "gateway-mode-card-art",
+        "desc": "",
+        "rect": [
+          671,
+          287.8,
+          159,
+          64
+        ],
+        "contentWidth": 177,
+        "client": 159,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "gateway-mode-card-art",
+        "desc": "",
+        "rect": [
+          882,
+          287.8,
+          159,
+          64
+        ],
+        "contentWidth": 177,
+        "client": 159,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "span",
+        "cls": "gateway-mode-card-art",
+        "desc": "",
+        "rect": [
+          1093,
+          287.8,
+          159,
+          64
+        ],
+        "contentWidth": 177,
+        "client": 159,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  }
+}

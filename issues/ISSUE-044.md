@@ -1,5 +1,13 @@
 # ISSUE-044: Selecting a theme moves it to the first slot, so the grid reorders under the pointer and the previous theme jumps away
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Selecting Classic Hermes moved it from position 9 to 1. Mono moved from position 1 to 11. Two genuine theme selections confirmed the reorder, with a recording of the transition.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-044-annotated.png) · [mode-theme-grid-mono](../evidence/screenshots/original/R3-mode-theme-grid-mono.png) · [mode-theme-grid-mono measurements](../evidence/measurements/revalidation/mode-theme-grid-mono.json) · [mode-theme-grid-classic](../evidence/screenshots/original/R3-mode-theme-grid-classic.png) · [mode-theme-grid-classic measurements](../evidence/measurements/revalidation/mode-theme-grid-classic.json) · [Current theme-switch recording](../evidence/videos/ISSUE-044-mode-reproduction.mp4) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

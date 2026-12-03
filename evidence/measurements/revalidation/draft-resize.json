@@ -1,0 +1,85 @@
+{
+  "hash": "#/",
+  "outer": [
+    800,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    800,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      800,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "min-h-(--composer-input-min-height) max-h-(--composer-input-max-height) cursor-text overfl",
+        "rect": [
+          237,
+          192,
+          520,
+          248
+        ],
+        "height": 248,
+        "scrollHeight": 784
+      }
+    ],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "textarea",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          236,
+          439,
+          1,
+          1
+        ],
+        "contentWidth": 249,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 800
+  },
+  "draftMetrics": {
+    "editor": {
+      "x": 237,
+      "y": 192,
+      "width": 520,
+      "height": 248,
+      "top": 192,
+      "right": 757,
+      "bottom": 440,
+      "left": 237
+    },
+    "caret": {
+      "x": 370.71875,
+      "y": 460.28125,
+      "width": 0,
+      "height": 19,
+      "top": 460.28125,
+      "right": 370.71875,
+      "bottom": 479.28125,
+      "left": 370.71875
+    },
+    "scroll": 494,
+    "client": 248,
+    "content": 784
+  }
+}

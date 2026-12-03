@@ -1,5 +1,13 @@
 # ISSUE-048: Classic Settings sidebar truncates its own labels ("Passwords & Log…", "Keyboard Shortc…") while the content area has room
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Classic Settings clipped Passwords & Logins (121 px) and Keyboard Shortcuts (120 px) into 114 px label boxes in a 1526 px window. At 400 px the sidebar changed into a section menu.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-048-annotated.png) · [mode-classic-settings-wide](../evidence/screenshots/original/R3-mode-classic-settings-wide.png) · [mode-classic-settings-wide measurements](../evidence/measurements/revalidation/mode-classic-settings-wide.json) · [mode-classic-settings-compact](../evidence/screenshots/original/R3-mode-classic-settings-compact.png) · [mode-classic-settings-compact measurements](../evidence/measurements/revalidation/mode-classic-settings-compact.json) · [mode-classic-sections-min](../evidence/screenshots/original/R3-mode-classic-sections-min.png) · [mode-classic-sections-min measurements](../evidence/measurements/revalidation/mode-classic-sections-min.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

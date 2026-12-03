@@ -1,5 +1,13 @@
 # ISSUE-039: Expanded tool output is an 80px box showing 4 of 38 lines, with raw "1|" line prefixes and no sign that it scrolls
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The stored Info.plist tool result showed numbered output in an 80 px scroller with 704 px of content.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-039-annotated.png) · [read-tool-box](../evidence/screenshots/original/R3-read-tool-box.png) · [read-tool-box measurements](../evidence/measurements/revalidation/read-tool-box.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

@@ -1,0 +1,200 @@
+[
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.8933333333333335,
+    "file" : "ISSUE-036-file-drop-recheck.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 9.7016666666666662,
+    "file" : "ISSUE-036-finder-recheck.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 3.7850000000000001,
+    "file" : "ISSUE-040-onboarding-recheck.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.5899999999999999,
+    "file" : "ISSUE-042-043-update-recheck.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.2400000000000002,
+    "file" : "ISSUE-044-mode-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 6.7716666666666665,
+    "file" : "ISSUE-047-scroll-send-recheck.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 4.9716666666666667,
+    "file" : "ISSUE-049-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 3.8100000000000001,
+    "file" : "ISSUE-050-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 4.5883333333333329,
+    "file" : "ISSUE-051-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.5249999999999999,
+    "file" : "ISSUE-052-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 620,
+    "decodedMidpointWidth" : 400,
+    "durationSeconds" : 3.2833333333333332,
+    "file" : "ISSUE-053-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 3.4449999999999998,
+    "file" : "ISSUE-055-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.7783333333333333,
+    "file" : "ISSUE-056-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 620,
+    "decodedMidpointWidth" : 400,
+    "durationSeconds" : 3.98,
+    "file" : "ISSUE-057-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 620,
+    "decodedMidpointWidth" : 800,
+    "durationSeconds" : 3.5983333333333332,
+    "file" : "ISSUE-058-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 620,
+    "decodedMidpointWidth" : 400,
+    "durationSeconds" : 3.855,
+    "file" : "ISSUE-059-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.5816666666666666,
+    "file" : "ISSUE-061-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.1749999999999998,
+    "file" : "ISSUE-062-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 6.0233333333333334,
+    "file" : "ISSUE-063-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 4.5933333333333337,
+    "file" : "ISSUE-064-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 2.1899999999999999,
+    "file" : "ISSUE-065-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 820,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 3.4433333333333334,
+    "file" : "ISSUE-066-reproduction.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 736,
+    "decodedMidpointWidth" : 1100,
+    "durationSeconds" : 13.5,
+    "file" : "VID-ISSUE-001-resize-sweep-nav-disappears.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 856,
+    "decodedMidpointWidth" : 1100,
+    "durationSeconds" : 6,
+    "file" : "VID-ISSUE-003-click-truncated-bubble-enters-edit.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 856,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 27.25,
+    "file" : "VID-ISSUE-007-streaming-resize-jump-pill-overlap.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 878,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 16,
+    "file" : "VID-ISSUE-040-onboarding-escape-ignored-dialog-jumps.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 878,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 12.960000000000001,
+    "file" : "VID-ISSUE-044-theme-grid-reorders-on-select.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 878,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 15,
+    "file" : "VID-ISSUE-047-send-while-scrolled-up-stays-put.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 878,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 9.9600000000000009,
+    "file" : "VID-OBS-15-composer-open-from-home.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 878,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 11.48,
+    "file" : "VID-OBS-15-composer-open-then-type.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 878,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 9.9600000000000009,
+    "file" : "VID-OBS-15-composer-switch-chats.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 856,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 27.5,
+    "file" : "VID-REF-streaming-response.mp4"
+  },
+  {
+    "decodedMidpointHeight" : 856,
+    "decodedMidpointWidth" : 1526,
+    "durationSeconds" : 3.3340000000000001,
+    "file" : "VID-REF-theme-switch-light-to-dark.mp4"
+  }
+]

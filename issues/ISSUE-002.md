@@ -1,5 +1,13 @@
 # ISSUE-002: Markdown renderer turns a lone "*" before punctuation into an unterminated <em>: a character is dropped and the rest of the paragraph is italicised
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The existing cron reply still renders two asterisks followed by 145 italic characters. The archived source comparison has three asterisks.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-002-annotated.png) · [cron-chat](../evidence/screenshots/original/R3-cron-chat.png) · [cron-chat measurements](../evidence/measurements/revalidation/cron-chat.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P1** |
@@ -35,7 +43,7 @@ It silently changes content. A user who copies the schedule gets an invalid 4-fi
 
 ## Measurements
 
-Raw: 5 asterisks. Rendered: 4 visible asterisks + <em> spanning 172 characters.
+The stored expression has five fields, including three literal asterisks. The rendered expression shows four fields, including two literal asterisks. The earlier DOM inspection recorded 172 characters of unintended emphasis.
 
 ## Technical observations
 

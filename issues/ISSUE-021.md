@@ -1,4 +1,12 @@
-# ISSUE-021: Many interactive targets are below 24×24px (18px "+" buttons, 20px chat rows, 24px "Connect" buttons)
+# ISSUE-021: Chat sidebar buttons measure 18 × 18 px and chat rows measure 20 px high
+
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The sidebar Add control measured 18 × 18 px. This is a target-size observation. Effective hit areas and spacing exceptions were not evaluated.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-021-annotated.png) · [baseline](../evidence/screenshots/original/R3-baseline.png) · [baseline measurements](../evidence/measurements/revalidation/baseline.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
 
 | Field | Value |
 |---|---|
@@ -13,7 +21,7 @@
 
 ## Description
 
-Chats sidebar "New group chat" and "New agent: This device" buttons are 18×18px; the collapse chevron is 20×20px; chat rows and the "Agents" section header are 20px tall; every "Connect" button on Connections is 24px tall; Settings "Show options" buttons are 16×36px.
+The Chats sidebar has 18 × 18 px Add buttons, a 20 × 20 px collapse chevron, and 20 px-high chat rows. Settings has 16 × 36 px Show options buttons. The comparison Connect button measures 68 × 24 px and meets the stated size threshold. The scan measured element boxes. Spacing and effective hit areas require separate assessment.
 
 ## Expected behavior
 

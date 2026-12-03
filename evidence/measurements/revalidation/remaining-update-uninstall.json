@@ -1,0 +1,105 @@
+{
+  "hash": "#/settings?tab=about&page=updates",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "About & Updates",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Version",
+        "rect": [
+          476,
+          239.8,
+          50.9,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1526
+  },
+  "proof": {
+    "toast": [
+      1123,
+      702,
+      376,
+      95.5
+    ],
+    "toastZ": [
+      [
+        "DIV",
+        "1"
+      ],
+      [
+        "DIV",
+        "200"
+      ]
+    ],
+    "versionSection": [
+      476,
+      239.8,
+      760,
+      234.6
+    ],
+    "advanced": [
+      444,
+      506.4,
+      824,
+      70
+    ],
+    "danger": [
+      520,
+      608.4,
+      672,
+      142
+    ],
+    "destructiveButton": [
+      537,
+      677.4,
+      638,
+      60
+    ],
+    "overlap": [
+      69,
+      48
+    ],
+    "buttonOverlap": [
+      52,
+      35
+    ],
+    "modal": null,
+    "overlay": null,
+    "toastPointTop": true
+  }
+}

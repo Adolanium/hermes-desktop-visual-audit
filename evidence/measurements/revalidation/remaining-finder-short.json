@@ -1,0 +1,114 @@
+{
+  "hash": "#/",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "block truncate text-[0.62rem] leading-3.5 text-muted-foreground/65",
+        "desc": "",
+        "rect": [
+          777,
+          389.6,
+          168,
+          16.8
+        ],
+        "contentWidth": 879,
+        "client": 168,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "textarea",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          729,
+          473.2,
+          1,
+          1
+        ],
+        "contentWidth": 815,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "operation": "Finder drag short-note (1578.0, 250.0) to (810.0, 481.796875)",
+  "proof": {
+    "drops": [
+      {
+        "trusted": true,
+        "names": [
+          "audit-swatch.png"
+        ]
+      },
+      {
+        "trusted": true,
+        "names": [
+          "short-note.txt"
+        ]
+      }
+    ],
+    "draft": "/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/short-note.txt",
+    "references": [
+      [
+        "file",
+        "/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/drop-fixtures/short-note.txt"
+      ]
+    ],
+    "lineTops": [
+      430,
+      453
+    ],
+    "chip": "audit-swatch_8790cf.png\n/Users/adolan/Desktop/Hermes-Desktop-Visual-Audit/technical/revalidation/.remaining-test-profile/electron/composer-images/audit-swatch_8790cf.png",
+    "chipBounds": [
+      730,
+      365.8125,
+      224,
+      47.59375
+    ],
+    "removeBounds": [
+      944,
+      361.8125,
+      14,
+      14
+    ],
+    "tooltips": [],
+    "editor": [
+      730,
+      429.40625,
+      600,
+      44.78125
+    ],
+    "screenOrigin": [
+      0,
+      30
+    ]
+  }
+}

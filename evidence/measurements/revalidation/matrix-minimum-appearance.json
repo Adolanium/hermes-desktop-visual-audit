@@ -1,0 +1,125 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          0,
+          141,
+          400,
+          479
+        ],
+        "height": 479,
+        "scrollHeight": 1082
+      }
+    ],
+    "headings": [
+      {
+        "title": "Appearance",
+        "rect": [
+          32,
+          87,
+          336,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Theme",
+        "rect": [
+          32,
+          206.6,
+          46.9,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Reading & display",
+        "rect": [
+          32,
+          507.6,
+          122.2,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          31,
+          298.1,
+          1,
+          1
+        ],
+        "contentWidth": 37,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          34,
+          356.6,
+          1,
+          1
+        ],
+        "contentWidth": 85,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          156.1,
+          425.6,
+          1,
+          1
+        ],
+        "contentWidth": 56,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 400
+  },
+  "requested": [
+    400,
+    480
+  ]
+}

@@ -1,0 +1,2 @@
+const fields=()=>ev(`(()=>{let e=document.querySelector('input'),sel=document.querySelector('select');return {placeholder:e?.placeholder,disabled:e?.disabled,targetDisabled:sel?.disabled,windowFocused:document.hasFocus(),visibility:document.visibilityState,body:document.body.innerText}})()`);
+let samples=[];await record('QUICK-066',async()=>{for(let i=0;i<4;i++){samples.push(await fields());await sleep(700)}await cap('review-quick-after-send',{samples})});return samples.at(-1);

@@ -1,0 +1,99 @@
+{
+  "hash": "#/capabilities",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Plugins & skills",
+        "rect": [
+          284,
+          25,
+          1136,
+          44
+        ],
+        "font": "40px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "input",
+        "cls": "min-w-0 max-w-full bg-transparent text-foreground placeholder:text-muted-foreground focus:",
+        "desc": "Search plugins",
+        "rect": [
+          755.4,
+          129.8,
+          142,
+          20
+        ],
+        "contentWidth": 151,
+        "client": 142,
+        "overflow": "clip",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "focus": [
+    [
+      "rgb(229, 151, 0) none 1px",
+      "none",
+      "rgb(225, 225, 227)",
+      [
+        755.40625,
+        129.796875,
+        142,
+        20
+      ]
+    ],
+    [
+      "rgb(22, 22, 22) none 3px",
+      "rgb(0, 0, 242) 0px 0px 0px 0.5px inset",
+      "rgb(0, 0, 242)",
+      [
+        718.40625,
+        121.796875,
+        224,
+        36
+      ]
+    ],
+    [
+      "rgb(22, 22, 22) none 3px",
+      "none",
+      "rgb(225, 225, 227)",
+      [
+        440.46875,
+        121.796875,
+        703.890625,
+        36
+      ]
+    ]
+  ],
+  "empty": [
+    "No matches",
+    "Try another search or clear your filters.",
+    "Clear filters"
+  ],
+  "keyboard": true
+}

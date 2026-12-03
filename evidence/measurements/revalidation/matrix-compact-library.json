@@ -1,0 +1,84 @@
+{
+  "hash": "#/artifacts",
+  "outer": [
+    800,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    800,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      800,
+      620
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Library",
+        "rect": [
+          225,
+          25,
+          528,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Links 1",
+        "rect": [
+          225,
+          212.5,
+          51.1,
+          21
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "library-chat-cell",
+        "rect": [
+          699.7,
+          307,
+          116.3,
+          41
+        ]
+      }
+    ],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "library-chat-title",
+        "desc": "",
+        "rect": [
+          699.7,
+          307,
+          116.3,
+          21
+        ],
+        "contentWidth": 156,
+        "client": 116,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      }
+    ],
+    "documentWidth": 800
+  },
+  "requested": [
+    800,
+    600
+  ]
+}

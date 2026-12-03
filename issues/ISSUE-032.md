@@ -1,5 +1,13 @@
 # ISSUE-032: Slack and Matrix brand tiles are nearly invisible on the dark list background
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · With Mono Dark active, the Slack fallback measured 1.34:1 against its rendered tile. The black Matrix glyph measured 1.08:1. The foreground colors came from the live controls and the tile backgrounds from the original PNG.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-032-annotated.png) · [mode-dark-messaging-icons](../evidence/screenshots/original/R3-mode-dark-messaging-icons.png) · [mode-dark-messaging-icons measurements](../evidence/measurements/revalidation/mode-dark-messaging-icons.json) · [mode-light-messaging](../evidence/screenshots/original/R3-mode-light-messaging.png) · [mode-light-messaging measurements](../evidence/measurements/revalidation/mode-light-messaging.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

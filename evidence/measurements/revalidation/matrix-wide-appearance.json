@@ -1,0 +1,122 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    1680,
+    960,
+    0,
+    30
+  ],
+  "inner": [
+    1680,
+    960,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1680,
+      960
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Appearance",
+        "rect": [
+          553,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Theme",
+        "rect": [
+          553,
+          239.8,
+          46.9,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Reading & display",
+        "rect": [
+          553,
+          444.8,
+          122.2,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "",
+        "rect": [
+          553,
+          900.1,
+          760,
+          23.2
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          552,
+          309.3,
+          1,
+          1
+        ],
+        "contentWidth": 37,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1191.6,
+          293.8,
+          1,
+          1
+        ],
+        "contentWidth": 85,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "legend",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          1109.1,
+          362.8,
+          1,
+          1
+        ],
+        "contentWidth": 56,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1680
+  },
+  "requested": [
+    1680,
+    1050
+  ]
+}

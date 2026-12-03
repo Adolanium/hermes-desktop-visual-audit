@@ -1,5 +1,13 @@
 # ISSUE-045: Theme previews promise their own accent (e.g. gold), but the separate accent setting overrides it, so the applied theme does not match its card
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The Classic Hermes preview used its gold-on-navy palette. After selection the chat surfaces changed to navy, but the navigation badge still used RGB 0,0,242 and the count text was RGB 133,133,255 with the separate Blue accent.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-045-annotated.png) · [mode-theme-grid-classic](../evidence/screenshots/original/R3-mode-theme-grid-classic.png) · [mode-theme-grid-classic measurements](../evidence/measurements/revalidation/mode-theme-grid-classic.json) · [mode-classic-theme-applied](../evidence/screenshots/original/R3-mode-classic-theme-applied.png) · [mode-classic-theme-applied measurements](../evidence/measurements/revalidation/mode-classic-theme-applied.json) · [mode-classic-theme-chat](../evidence/screenshots/original/R3-mode-classic-theme-chat.png) · [mode-classic-theme-chat measurements](../evidence/measurements/revalidation/mode-classic-theme-chat.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

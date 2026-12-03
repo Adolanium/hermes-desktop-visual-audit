@@ -1,0 +1,138 @@
+{
+  "hash": "#/settings",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          191,
+          1318,
+          622
+        ],
+        "height": 622,
+        "scrollHeight": 905
+      },
+      {
+        "typ": "div",
+        "cls": "overflow-y-auto overflow-x-hidden pointer-events-none dt-portal-scrollbar max-h-[min(20rem",
+        "rect": [
+          492,
+          57,
+          542,
+          320
+        ],
+        "height": 320,
+        "scrollHeight": 6301
+      }
+    ],
+    "headings": [
+      {
+        "title": "Account & Plan",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Plan & credits",
+        "rect": [
+          476,
+          379.3,
+          93.9,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Usage",
+        "rect": [
+          476,
+          801.5,
+          42.9,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "Command palette",
+        "rect": [
+          491,
+          12,
+          1,
+          1
+        ],
+        "font": "13px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "input",
+        "cls": "min-w-0 flex-1 border-0 bg-transparent p-0 text-xs leading-4 text-foreground outline-none ",
+        "desc": "Custom credit amount",
+        "rect": [
+          1132.2,
+          564.1,
+          24.8,
+          16
+        ],
+        "contentWidth": 34,
+        "client": 25,
+        "overflow": "clip",
+        "textOverflow": "clip"
+      },
+      {
+        "typ": "h2",
+        "cls": "sr-only",
+        "desc": "",
+        "rect": [
+          491,
+          12,
+          1,
+          1
+        ],
+        "contentWidth": 111,
+        "client": 1,
+        "overflow": "hidden",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "items": [
+    "Settings\n⌘\n,",
+    "Settings",
+    "Model",
+    "Chat",
+    "Appearance",
+    "Workspace",
+    "Safety",
+    "Browser"
+  ]
+}

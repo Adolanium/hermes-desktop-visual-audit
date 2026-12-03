@@ -1,5 +1,13 @@
 # ISSUE-038: Quarter tiling cannot fit on a 1080p display: the 620px minimum height makes the window overlap the next quarter
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The native Window › Move & Resize › Top Left action produced a 960 × 620 window. The earlier overlap with a second app remains an inference.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-038-annotated.png) · [quarter-tile-current](../evidence/screenshots/original/R3-quarter-tile-current.png) · [quarter-tile-current measurements](../evidence/measurements/revalidation/quarter-tile-current.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

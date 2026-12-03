@@ -1,0 +1,110 @@
+{
+  "hash": "#/settings?tab=config%3Aadvanced&page=desktop",
+  "outer": [
+    1526,
+    820,
+    0,
+    30
+  ],
+  "inner": [
+    1526,
+    820,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1526,
+      820
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "size-full overflow-x-hidden overflow-y-auto overscroll-contain",
+        "rect": [
+          541,
+          7,
+          598,
+          788
+        ],
+        "height": 788,
+        "scrollHeight": 1189
+      },
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          201,
+          217,
+          1318,
+          596
+        ],
+        "height": 596,
+        "scrollHeight": 1022
+      }
+    ],
+    "headings": [
+      {
+        "title": "Desktop & startup",
+        "rect": [
+          476,
+          137,
+          752,
+          48
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Configuration",
+        "rect": [
+          476,
+          796.7,
+          93.5,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [
+      {
+        "typ": "span",
+        "cls": "portal-session-title",
+        "desc": "",
+        "rect": [
+          252,
+          324.6,
+          205.7,
+          20
+        ],
+        "contentWidth": 337,
+        "client": 206,
+        "overflow": "hidden",
+        "textOverflow": "ellipsis"
+      },
+      {
+        "typ": "p",
+        "cls": "",
+        "desc": "",
+        "rect": [
+          200,
+          6,
+          1,
+          19.6
+        ],
+        "contentWidth": 422,
+        "client": 1,
+        "overflow": "visible",
+        "textOverflow": "clip"
+      }
+    ],
+    "documentWidth": 1526
+  },
+  "value": "Control+Alt+Shift+J",
+  "description": "ks.\nQuick Entry\nSummon a small composer from anywhere with a global shortcut and fire a prompt without opening Hermes.\nQuick Entry shortcut\nNeeds at least one modifier, e.g. CommandOrControl+Shift+Space.\nShortcut is active.\nRun onboarding again\nA few optional preferences, then your normal chat. Setup never creates a conversation.\nRun again\nConfiguration\nExport config\nDownload this agent's settings as a JSON file.\nExport\nImport config\nReplace settings with a previously exported JSON file.\nImport\nReset to defaults\nReturn every setting to Hermes defaults. This cannot be undone.\nReset…\nIn-App Update Local Changes\nWhen Hermes updates itself from the app (no terminal prompt), keep local source edits (stash) or throw them away (discard). Terminal updates always ask.\nStash"
+}

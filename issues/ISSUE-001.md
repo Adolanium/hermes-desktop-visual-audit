@@ -1,5 +1,13 @@
 # ISSUE-001: All navigation disappears below 640px window width; the window can still be resized down to 400px
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Chats has no primary navigation target at 400 × 620. Agents has a working reveal button on this build. The original scope applies to Chats.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-001-annotated.png) · [home-min-check](../evidence/screenshots/original/R3-home-min-check.png) · [home-min-check measurements](../evidence/measurements/revalidation/home-min-check.json) · [agents-recovery](../evidence/screenshots/original/R3-agents-recovery.png) · [agents-recovery measurements](../evidence/measurements/revalidation/agents-recovery.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P1** |

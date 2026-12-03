@@ -1,0 +1,66 @@
+{
+  "hash": "#/profiles",
+  "outer": [
+    1280,
+    800,
+    0,
+    30
+  ],
+  "inner": [
+    1280,
+    800,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    "dark"
+  ],
+  "shell": "portal",
+  "geometry": {
+    "viewport": [
+      1280,
+      800
+    ],
+    "scrolls": [],
+    "headings": [
+      {
+        "title": "Agents",
+        "rect": [
+          247,
+          25,
+          681.8,
+          44
+        ],
+        "font": "40px"
+      },
+      {
+        "title": "Your agents",
+        "rect": [
+          251,
+          147.8,
+          80.8,
+          20
+        ],
+        "font": "14px"
+      },
+      {
+        "title": "All agents",
+        "rect": [
+          251,
+          312.8,
+          67.1,
+          20
+        ],
+        "font": "14px"
+      }
+    ],
+    "outside": [],
+    "clipped": [],
+    "documentWidth": 1280
+  },
+  "requested": [
+    1280,
+    800
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "hash": "#/settings?tab=config%3Aappearance&page=general",
+  "outer": [
+    400,
+    620,
+    0,
+    30
+  ],
+  "inner": [
+    400,
+    620,
+    1
+  ],
+  "title": "Hermes",
+  "theme": [
+    "mono",
+    ""
+  ],
+  "geometry": {
+    "viewport": [
+      400,
+      620
+    ],
+    "scrolls": [
+      {
+        "typ": "div",
+        "cls": "h-full min-h-0 overflow-y-auto pb-20 px-[clamp(1.25rem,4vw,4rem)]",
+        "rect": [
+          45,
+          115.3,
+          310,
+          459.7
+        ],
+        "height": 460,
+        "scrollHeight": 986
+      }
+    ],
+    "headings": [],
+    "outside": [
+      {
+        "typ": "button",
+        "desc": "",
+        "cls": "inline-flex h-full items-center gap-1 rounded-none px-1.5 text-[0.6875rem] transition-colo",
+        "rect": [
+          325.6,
+          600,
+          125.3,
+          20
+        ]
+      }
+    ],
+    "clipped": [],
+    "documentWidth": 400
+  },
+  "result": {
+    "x": 239,
+    "ax": [
+      {
+        "role": "button",
+        "name": "",
+        "description": "Export config",
+        "properties": [
+          [
+            "invalid",
+            "false"
+          ],
+          [
+            "focusable",
+            true
+          ],
+          [
+            "describedby",
+            "radix-_r_10m_"
+          ]
+        ]
+      }
+    ],
+    "tip": [
+      "Export config"
+    ],
+    "btn": "<button class=\"inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 text-xs leading-4 font-medium whitespace-nowrap shadow-none transition-all duration-100 focus-visible:outline-hidden focus-visible:border-ring focus-visible:ring-[0.1875rem] focus-visible:ring-ring/50 disabled:pointer-events-none disabled:cursor-default disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-3.5 titlebar-icon-button h-(--titlebar-control-height) w-(--titlebar-contr"
+  }
+}

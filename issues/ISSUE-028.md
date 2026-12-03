@@ -1,5 +1,13 @@
 # ISSUE-028: In full screen the nav keeps its 56px top inset reserved for the (hidden) traffic lights
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · The macOS AXFullScreen attribute was true at 1920 × 1080. The renderer retained its 59 px Search-control top offset. The native About dialog also confirmed the installed build.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-028-annotated.png) · [native-fullscreen](../evidence/screenshots/original/R3-native-fullscreen.png) · [native-fullscreen measurements](../evidence/measurements/revalidation/native-fullscreen.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P3** |

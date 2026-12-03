@@ -1,5 +1,13 @@
 # ISSUE-003: Clicking a truncated user message to read it puts the message into edit mode instead of expanding it
 
+## Recheck on 0.23.6+1294
+
+**Reproduced** · Clicking the faded user bubble moved focus into a contenteditable named Edit message. Escape cancelled.
+
+[Annotated recheck](../evidence/screenshots/annotated/R3-ISSUE-003-annotated.png) · [clamped-message](../evidence/screenshots/original/R3-clamped-message.png) · [clamped-message measurements](../evidence/measurements/revalidation/clamped-message.json) · [message-click-state](../evidence/screenshots/original/R3-message-click-state.png) · [message-click-state measurements](../evidence/measurements/revalidation/message-click-state.json) · [Validation ledger](../inventory/existing-issue-validation.md)
+
+## Filed on 0.23.6+1219
+
 | Field | Value |
 |---|---|
 | Severity | **P2** |

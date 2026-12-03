@@ -17,5 +17,5 @@ P+=re.findall(r"\['((?:REPORT|SUMMARY)\.md|(?:issues|inventory|technical)/[^']+)
 for p in P:
     n+=1
     if not os.path.exists(p): bad.append(('index.html',p))
-out=f'Link check: {n} relative links checked in all .md files and index.html; {len(bad)} broken.\n{bad}\nDashboard render check: see technical/dashboard-check.txt (run separately with dashcheck.py).\n'
+out=f'Link check: {n} relative links checked in all .md files and index.html; {len(bad)} broken.\n{bad}\nDashboard render check: see technical/revalidation/dashboard-live-check.json for the current build and technical/dashboard-check.txt for the earlier audit.\n'
 open('technical/link-check.txt','w').write(out); print(out)
