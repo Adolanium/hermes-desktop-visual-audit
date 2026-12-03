@@ -1,0 +1,256 @@
+{
+ "chats-home": [
+  {
+   "x": 174,
+   "y": 72,
+   "w": 28,
+   "h": 28,
+   "aria": "Search",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search"
+  },
+  {
+   "x": 464,
+   "y": 52,
+   "w": 30,
+   "h": 30,
+   "aria": "Filters",
+   "title": null,
+   "slot": "portal-sidebar-filter-toggle",
+   "tooltip": "Filters"
+  },
+  {
+   "x": 498,
+   "y": 52,
+   "w": 30,
+   "h": 30,
+   "aria": "Search chats",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search chats"
+  },
+  {
+   "x": 508,
+   "y": 179.1875,
+   "w": 18,
+   "h": 18,
+   "aria": "New group chat",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "New group chat"
+  },
+  {
+   "x": 508,
+   "y": 223.390625,
+   "w": 18,
+   "h": 18,
+   "aria": "New agent: This device",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "New agent"
+  },
+  {
+   "x": 499,
+   "y": 278.984375,
+   "w": 20,
+   "h": 20,
+   "aria": "Collapse: Hermes",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Collapse: Hermes"
+  },
+  {
+   "x": 1491,
+   "y": 31,
+   "w": 32,
+   "h": 32,
+   "aria": "Show right sidebar",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Show right sidebar"
+  },
+  {
+   "x": 740,
+   "y": 464,
+   "w": 24,
+   "h": 24,
+   "aria": "Add context",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Add context"
+  },
+  {
+   "x": 778,
+   "y": 464,
+   "w": 24,
+   "h": 24,
+   "aria": "Voice",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Voice \u2014 click to enable"
+  }
+ ],
+ "agents": [
+  {
+   "x": 174,
+   "y": 72,
+   "w": 28,
+   "h": 28,
+   "aria": "Search",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search"
+  },
+  {
+   "x": 464,
+   "y": 52,
+   "w": 30,
+   "h": 30,
+   "aria": "Filters",
+   "title": null,
+   "slot": "portal-sidebar-filter-toggle",
+   "tooltip": ""
+  },
+  {
+   "x": 498,
+   "y": 52,
+   "w": 30,
+   "h": 30,
+   "aria": "Search chats",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": ""
+  },
+  {
+   "x": 508,
+   "y": 179.1875,
+   "w": 18,
+   "h": 18,
+   "aria": "New group chat",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": ""
+  },
+  {
+   "x": 508,
+   "y": 223.390625,
+   "w": 18,
+   "h": 18,
+   "aria": "New agent: This device",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": ""
+  },
+  {
+   "x": 499,
+   "y": 278.984375,
+   "w": 20,
+   "h": 20,
+   "aria": "Collapse: Hermes",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": ""
+  }
+ ],
+ "connections": [
+  {
+   "x": 174,
+   "y": 72,
+   "w": 28,
+   "h": 28,
+   "aria": "Search",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search"
+  }
+ ],
+ "plugins": [
+  {
+   "x": 174,
+   "y": 72,
+   "w": 28,
+   "h": 28,
+   "aria": "Search",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search"
+  },
+  {
+   "x": 1096.359375,
+   "y": 139.796875,
+   "w": 36,
+   "h": 36,
+   "aria": "Show more",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Show more"
+  },
+  {
+   "x": 1132.359375,
+   "y": 139.796875,
+   "w": 24,
+   "h": 24,
+   "aria": "Card view",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Card view"
+  }
+ ],
+ "library": [
+  {
+   "x": 174,
+   "y": 72,
+   "w": 28,
+   "h": 28,
+   "aria": "Search",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search"
+  },
+  {
+   "x": 1418,
+   "y": 145,
+   "w": 36,
+   "h": 36,
+   "aria": "Refresh",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Refresh"
+  },
+  {
+   "x": 1097.796875,
+   "y": 306.5,
+   "w": 24,
+   "h": 24,
+   "aria": "Copy URL",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Copy URL"
+  }
+ ],
+ "routines": [
+  {
+   "x": 174,
+   "y": 72,
+   "w": 28,
+   "h": 28,
+   "aria": "Search",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search"
+  }
+ ],
+ "settings": [
+  {
+   "x": 174,
+   "y": 72,
+   "w": 28,
+   "h": 28,
+   "aria": "Search",
+   "title": null,
+   "slot": "tooltip-trigger",
+   "tooltip": "Search"
+  }
+ ]
+}

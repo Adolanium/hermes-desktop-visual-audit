@@ -1,0 +1,304 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 1,
+  "small-target": 20,
+  "h-scroll": 1
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "",
+   "box": [
+    589,
+    -1065,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    589,
+    -1065,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "",
+   "box": [
+    1510,
+    -1065,
+    27,
+    14
+   ],
+   "over": 11
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Reply with a H2 heading",
+   "box": [
+    252,
+    325,
+    210,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    365,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -1894,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "https://example.com/",
+   "box": [
+    764,
+    -1783,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -1255,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    102,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    586,
+    130,
+    117,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "Dismiss",
+   "box": [
+    1448,
+    128,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Copy file",
+   "box": [
+    1446,
+    160,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    440,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    594,
+    472,
+    350,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Settings",
+   "box": [
+    476,
+    111,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Advanced",
+   "box": [
+    547,
+    111,
+    67,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Disable F12 DevTools",
+   "box": [
+    1200,
+    180,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Always open links in external browser",
+   "box": [
+    1200,
+    256,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Quick Entry",
+   "box": [
+    1200,
+    341,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "",
+   "box": [
+    589,
+    -1067,
+    882,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 882
+  }
+ ],
+ "route": "#/settings?tab=config%3Aadvanced&page=desktop",
+ "window": [
+  1526,
+  820
+ ]
+}

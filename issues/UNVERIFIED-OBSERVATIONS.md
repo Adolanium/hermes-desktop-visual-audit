@@ -14,9 +14,9 @@ Evidence: [BASE-01-full-window-1526x820.png](../evidence/screenshots/original/BA
 
 Evidence: [BASE-03-global-nav.png](../evidence/screenshots/original/BASE-03-global-nav.png)
 
-## OBS-03: Composer appeared dimmed in one capture after programmatic scroll
+## OBS-03: Composer appeared dimmed in one capture (resolved → ISSUE-031)
 
-One capture (SEND-04) shows the composer greyed; repeated captures and computed styles (opacity 1, no filter) did not reproduce it. Probably a transition caught mid-way.
+One capture (SEND-04) showed the composer greyed. Session 2 reproduced it 2/2: the composer dims for ~5s every time a chat is opened while already accepting input. Filed as ISSUE-031.
 
 Evidence: [SEND-04-second-response-top.png](../evidence/screenshots/original/SEND-04-second-response-top.png), [SEND-05-after-complete.png](../evidence/screenshots/original/SEND-05-after-complete.png)
 
@@ -37,6 +37,36 @@ Evidence: [LIGHT-settings-appearance.png](../evidence/screenshots/original/LIGHT
 "Import agent…" opened an NSOpenPanel that background automation reported at y=880/off-Space, but a full-screen capture showed it correctly centred over the window. Not a defect.
 
 Evidence: [NATIVE-import-agent-open-panel-fullscreen.jpg](../evidence/screenshots/original/NATIVE-import-agent-open-panel-fullscreen.jpg)
+
+## OBS-10: Smart approval mode ran an rm command without asking
+
+The approval-prompt test asked for "rm" of a file that did not exist. In Smart mode Hermes ran it immediately, so the approval UI never appeared. This is policy, not a visual defect. The approval prompt itself remains untested, because changing the approval mode was outside the approved changes.
+
+Evidence: [S2-send-approval-t3s.png](../evidence/screenshots/original/S2-send-approval-t3s.png), [S2-send-approval-t15s.png](../evidence/screenshots/original/S2-send-approval-t15s.png)
+
+## OBS-11: Microphone access was already granted
+
+"Start voice conversation" went straight into a live voice session ("Say stop to end the voice chat", Mute / End controls), so macOS had already granted Hermes microphone access and no permission prompt appeared. The session was ended within seconds and nothing was sent.
+
+Evidence: [S2-voice-conversation-start.png](../evidence/screenshots/original/S2-voice-conversation-start.png), [S2-voice-conversation-ended.png](../evidence/screenshots/original/S2-voice-conversation-ended.png)
+
+## OBS-12: No offline indicator (renderer-only emulation)
+
+With Network.emulateNetworkConditions offline, pages kept showing cached content and no offline banner appeared. Emulation only affects the renderer (the local gateway socket was untouched), so this is noted, not filed.
+
+Evidence: [S2-offline-chats.png](../evidence/screenshots/original/S2-offline-chats.png), [S2-offline-connections.png](../evidence/screenshots/original/S2-offline-connections.png), [S2-offline-after-10s.png](../evidence/screenshots/original/S2-offline-after-10s.png)
+
+## OBS-13: Verified non-defects
+
+Tooltips exist on every icon-only button surveyed. "New window" opens a second window cascaded by 32px. 2× device-scale emulation renders cleanly, with raster images at ≥2×. Text size Small/Large scales only chat and composer (as its label says). Compact spacing affects only the chat list.
+
+Evidence: [S2-new-window.png](../evidence/screenshots/original/S2-new-window.png), [S2-hidpi2x-home.png](../evidence/screenshots/original/S2-hidpi2x-home.png), [S2-text-large-chat.png](../evidence/screenshots/original/S2-text-large-chat.png), [S2-compact-home.png](../evidence/screenshots/original/S2-compact-home.png)
+
+## OBS-14: Chat group count still differs from visible rows
+
+Advanced and Simple modes both show "Hermes · 3 chats" with two visible rows (see OBS-01). Unchanged.
+
+Evidence: [S2-advanced-chat.png](../evidence/screenshots/original/S2-advanced-chat.png)
 
 ## OBS-07: Two settings buttons measured at 2.13:1 contrast
 

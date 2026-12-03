@@ -26,7 +26,7 @@ SCREENS=[
 ('Settings › Machines','#/settings?tab=gateway','SCR-Settings-Machines.png','Dark'),
 ('Settings › Chats & History','#/settings?tab=sessions','SCR-Settings-Chats_History.png','Dark'),
 ('Settings › Archived chats view','#/settings?tab=sessions (archive)','SCR-Settings-archive-view.png','Dark (viewed only; nothing restored or deleted)'),
-('Settings › About & Updates','#/settings?tab=about','SCR-Settings-About_Updates.png','Dark (Check for updates / Uninstall NOT clicked)'),
+('Settings › About & Updates','#/settings?tab=about','SCR-Settings-About_Updates.png','Dark. Session 2: Check for updates + What\'s new opened (Update now / Uninstall NOT clicked)'),
 ('Settings › Advanced (Desktop & startup)','#/settings?tab=config&section=advanced','SCR-Settings-Advanced.png','Dark'),
 ('Settings › System','agent settings route','SCR-Settings-System.png','Dark'),
 ]
@@ -74,21 +74,47 @@ VIEWPORTS=[
 ('Full screen','—','1920×1080','macOS native full screen','FS-*, NATIVE-fullscreen.jpg'),
 ]
 MATRIX_SCREENS=['home','chat','agents','agent-settings','connections','plugins','library','routines','settings-appearance']
+# ---- Session 2 additions (3 Dec 2026) ----
+ENV['launch']+=' Session 2: relaunched again with the same flags (approved); normal relaunch at the end.'
+ENV['theme']+=' Session 2 (approved, all restored): classic interface, Advanced interface mode, Classic Hermes theme, Violet accent, text size Small/Large, Compact spacing.'
+ENV['display']+=' 2× rendering checked via CDP device-scale emulation only (S2-hidpi2x-*), not on a physical Retina display.'
+SCREENS+=[
+('Connections › Messaging (Telegram, Email, platform list)','#/connections?tab=messaging','S2-messaging-tab.png','Dark; Email page guard-redacted (account host)'),
+('Plugins & skills › Skills + skill detail','#/capabilities?tab=skills','S2-skills-tab.png','Dark; list, detail, scrolled docs'),
+('Classic interface (Redesigned off): main, chat, messaging, inbox, settings modal','classic shell','S2-classic-main.png','Dark; toggled and restored'),
+('Advanced interface mode: chat with tab strip, right sidebar, status bar','#/…','S2-advanced-chat.png','Dark; toggled and restored to Simple'),
+('Onboarding re-run dialog (2 steps)','modal','S2-onboarding-t3s.png','Dark; stepped through, nothing changed (Finish setup)'),
+('Plugin install first screens: detail pane, Install from Git dialog, Updates filter','#/capabilities?tab=plugins','S2-install-from-git-dialog.png','Cancelled; Install buttons NOT clicked (one-click install)'),
+('Connect first screen (Notion sheet)','#/connections','S2-connect-notion-sheet.png','Closed; Connect/OAuth NOT clicked'),
+('Update check + What\'s new dialog','#/settings?tab=about&page=updates','S2-whats-new.png','Closed with ×; Update now NOT clicked'),
+]
+STATES+=[
+('Composer','Dimmed right after opening a chat','S2-composer-dimmed-after-open.png'),('Composer','Typing while dimmed','S2-composer-typing-while-dimmed.png'),
+('Composer','Attachments dropped (image chip + text paths)','S2-attach-dropped.png'),('Composer','Attachment chip hover','S2-attach-chip-hover.png'),
+('Composer','Voice menu','S2-voice-after-click.png'),('Composer','Live voice conversation (ended immediately)','S2-voice-conversation-start.png'),
+('Conversation','Tool card running (shell)','S2-send-approval-t3s.png'),('Conversation','Tool card collapsed / hover','S2-toolcard-hover.png'),
+('Conversation','Tool card expanded (file preview)','S2-toolcard-expanded.png'),('Conversation','Send while scrolled up','S2-send-readfile-t8s.png'),
+('Empty states','Search with no results (4 pages)','S2-empty-search-connections.png'),('Offline','Renderer offline emulation','S2-offline-chats.png'),
+('Tooltips','Systematic tooltip survey','S2-messaging-iconlink-tooltip.png'),('Window','New window','S2-new-window.png'),
+('Theme','Classic Hermes theme (4 screens)','S2-theme-classic-hermes-home.png'),('Theme','Violet accent (3 screens)','S2-accent-violet-home.png'),
+('Display','Text size Large / Small','S2-text-large-chat.png'),('Display','Compact spacing','S2-compact-home.png'),
+('Dialogs','Onboarding step 2','S2-onboarding-step2.png'),('Dialogs','Install plugin from Git','S2-install-from-git-dialog.png'),
+('Dialogs','What\'s new (update)','S2-whats-new.png'),('Toasts','Update ready toast','S2-check-updates-t4s.png'),
+]
+VIEWPORTS+=[
+('Left-half tile','960×960','960×960','Window › Move & Resize (below 1024 chat-list breakpoint)','S2-tile-left-half-*'),
+('Quarter tile','~960×520','960×620','Clamped by 620px minimum height (ISSUE-038)','S2-tile-quarter-960x620.png'),
+('2× emulated','1526×820 @2×','3052×1640 px','CDP deviceScaleFactor 2 (emulation, not a Retina panel)','S2-hidpi2x-*'),
+]
 UNTESTED=[
-('Connections › Messaging tab','Not opened (could start platform connection flows).'),
-('Plugins & skills › Skills tab and skill detail','Not opened in detail; only the Plugins tab was audited.'),
-('Plugin install / Connect / OAuth flows','Not triggered: they would change accounts or install software.'),
-('Memory graph, spawn tree, terminal, file browser/preview, diff/review UI','Not reached; no tool runs that change anything were allowed.'),
-('Attachments and drag-and-drop','Not tested (would need real files dropped into chats).'),
-('Voice recording / dictation / wake word','Not tested: needs microphone permission and an OpenAI key.'),
-('Tool approval prompts and tool-run error states','Not triggered; the test prompts asked for no tools.'),
-('Toasts, network-offline and error states','Not deliberately triggered.'),
-('Tooltips','Seen opportunistically, not audited systematically.'),
-('Multi-window ("New window") and Quick Entry window','Not opened; Quick Entry is a global-shortcut window.'),
-('Interface "Advanced"/Simple mode, classic interface, other themes and accents, text size Small/Large, Compact spacing','Not toggled: these are persistent settings and only Light/Dark was approved.'),
-('Retina / HiDPI rendering','The only display is 1×; hairlines and icon crispness at 2× not verified.'),
-('Second monitor, Stage Manager, Split View','Not available or not tested.'),
-('Account & Plan purchase flows, Uninstall, Check for updates','Deliberately not clicked (paid / destructive).'),
-('Onboarding ("Run onboarding again")','Not run (would change state).'),
+('Tool approval prompt UI','Smart mode auto-ran the harmless test command (OBS-10); changing the approval mode was not approved.'),
+('Plugin "Install" button, Connect/OAuth beyond the first sheet, Update now','First screens only, per approval. Plugin Install appears to be one-click, so it was not pressed.'),
+('Purchase flows and Uninstall','Deliberately not clicked (paid / destructive).'),
+('Microphone permission prompt','Access was already granted, so no prompt appeared (OBS-11).'),
+('Quick Entry window','Needs a global shortcut (⌘⇧Space); the system-key permission request timed out.'),
+('Memory graph, spawn tree, terminal pane, file browser, diff/review UI','Not reached; only read-only tool runs were allowed.'),
+('Real drag-over feedback for attachments','Drops were synthesised via CDP; the native drag-over highlight is not verified.'),
+('Network-offline at OS level and gateway error states','Only renderer offline emulation was used.'),
+('Physical Retina / HiDPI display, second monitor, Stage Manager, Split View','Not available. 2× was emulated only.'),
 ('Windows and Linux','Not run. No visual verification on those platforms is claimed.'),
 ]

@@ -4,19 +4,13 @@ These areas were **not** inspected, or only partly. Nothing here is claimed as v
 
 | Area | Reason |
 |---|---|
-| Connections › Messaging tab | Not opened (could start platform connection flows). |
-| Plugins & skills › Skills tab and skill detail | Not opened in detail; only the Plugins tab was audited. |
-| Plugin install / Connect / OAuth flows | Not triggered: they would change accounts or install software. |
-| Memory graph, spawn tree, terminal, file browser/preview, diff/review UI | Not reached; no tool runs that change anything were allowed. |
-| Attachments and drag-and-drop | Not tested (would need real files dropped into chats). |
-| Voice recording / dictation / wake word | Not tested: needs microphone permission and an OpenAI key. |
-| Tool approval prompts and tool-run error states | Not triggered; the test prompts asked for no tools. |
-| Toasts, network-offline and error states | Not deliberately triggered. |
-| Tooltips | Seen opportunistically, not audited systematically. |
-| Multi-window ("New window") and Quick Entry window | Not opened; Quick Entry is a global-shortcut window. |
-| Interface "Advanced"/Simple mode, classic interface, other themes and accents, text size Small/Large, Compact spacing | Not toggled: these are persistent settings and only Light/Dark was approved. |
-| Retina / HiDPI rendering | The only display is 1×; hairlines and icon crispness at 2× not verified. |
-| Second monitor, Stage Manager, Split View | Not available or not tested. |
-| Account & Plan purchase flows, Uninstall, Check for updates | Deliberately not clicked (paid / destructive). |
-| Onboarding ("Run onboarding again") | Not run (would change state). |
+| Tool approval prompt UI | Smart mode auto-ran the harmless test command (OBS-10); changing the approval mode was not approved. |
+| Plugin "Install" button, Connect/OAuth beyond the first sheet, Update now | First screens only, per approval. Plugin Install appears to be one-click, so it was not pressed. |
+| Purchase flows and Uninstall | Deliberately not clicked (paid / destructive). |
+| Microphone permission prompt | Access was already granted, so no prompt appeared (OBS-11). |
+| Quick Entry window | Needs a global shortcut (⌘⇧Space); the system-key permission request timed out. |
+| Memory graph, spawn tree, terminal pane, file browser, diff/review UI | Not reached; only read-only tool runs were allowed. |
+| Real drag-over feedback for attachments | Drops were synthesised via CDP; the native drag-over highlight is not verified. |
+| Network-offline at OS level and gateway error states | Only renderer offline emulation was used. |
+| Physical Retina / HiDPI display, second monitor, Stage Manager, Split View | Not available. 2× was emulated only. |
 | Windows and Linux | Not run. No visual verification on those platforms is claimed. |

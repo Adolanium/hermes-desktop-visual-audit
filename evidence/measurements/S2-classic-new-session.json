@@ -1,0 +1,269 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 3,
+  "small-target": 10,
+  "low-contrast": 1,
+  "tiny-text": 7
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "button[data-slot=context-menu-trigger]",
+   "label": "context-menu-trigger",
+   "box": [
+    10,
+    97,
+    240,
+    28
+   ],
+   "scrollH": 30,
+   "clientH": 26
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "button[data-slot=context-menu-trigger]",
+   "label": "context-menu-trigger",
+   "box": [
+    10,
+    126,
+    240,
+    28
+   ],
+   "scrollH": 30,
+   "clientH": 26
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "button[data-slot=context-menu-trigger]",
+   "label": "context-menu-trigger",
+   "box": [
+    10,
+    155,
+    240,
+    28
+   ],
+   "scrollH": 30,
+   "clientH": 26
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "PINNED",
+   "box": [
+    10,
+    234,
+    90,
+    12
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "SESSIONS",
+   "box": [
+    10,
+    306,
+    106,
+    12
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "span",
+   "label": "Reorder Reply with a H2 heading",
+   "box": [
+    18,
+    334,
+    14,
+    14
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    38,
+    332,
+    168,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button#radix-_r_15s_[data-slot=dropdown-menu-trigger]",
+   "label": "Session actions",
+   "box": [
+    214,
+    331,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Hide Yesterday sessions",
+   "box": [
+    18,
+    364,
+    192,
+    15
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "span",
+   "label": "Reorder Stop cron jobs for AI briefs",
+   "box": [
+    18,
+    388,
+    14,
+    14
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    38,
+    386,
+    168,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button#radix-_r_16d_[data-slot=dropdown-menu-trigger]",
+   "label": "Session actions",
+   "box": [
+    214,
+    385,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button#radix-_r_1en_[data-slot=tooltip-trigger]",
+   "label": "Voice chat engine",
+   "box": [
+    1481,
+    777,
+    20,
+    24
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Yesterday",
+   "ratio": 2.89,
+   "fontSize": 10.24,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.36)",
+   "box": [
+    18,
+    364,
+    73,
+    15
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "kbd[data-slot=kbd]",
+   "label": "kbd",
+   "fontSize": 10,
+   "box": [
+    201,
+    73,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "kbd[data-slot=kbd]",
+   "label": "kbd",
+   "fontSize": 10,
+   "box": [
+    223,
+    73,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "PINNED",
+   "fontSize": 10.24,
+   "box": [
+    34,
+    235,
+    50,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "SESSIONS",
+   "fontSize": 10.24,
+   "box": [
+    34,
+    307,
+    66,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "time[data-slot=tooltip-trigger]",
+   "label": "1h, Today, 10:55 AM",
+   "fontSize": 10,
+   "box": [
+    223,
+    336,
+    11,
+    12
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "YESTERDAY",
+   "fontSize": 10.24,
+   "box": [
+    18,
+    364,
+    73,
+    15
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "time[data-slot=tooltip-trigger]",
+   "label": "17h, Yesterday, 7:40 PM",
+   "fontSize": 10,
+   "box": [
+    217,
+    390,
+    17,
+    12
+   ]
+  }
+ ],
+ "route": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+ "window": [
+  1526,
+  820
+ ]
+}

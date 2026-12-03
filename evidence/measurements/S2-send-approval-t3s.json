@@ -1,0 +1,620 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 19,
+  "small-target": 20,
+  "h-scroll": 1,
+  "low-contrast": 4,
+  "tiny-text": 2
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    -1010,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    -1010,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "-n1",
+   "box": [
+    1510,
+    -1010,
+    27,
+    14
+   ],
+   "over": 11
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2800 \u2802 \u280c \u2851 \u2895 \u289d \u28eb \u28df \u28ff \u28df \u28eb \u289d \u2895 \u2851 \u280c \u2802 \u2800",
+   "box": [
+    596,
+    527,
+    11,
+    15
+   ],
+   "scrollH": 258,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2800",
+   "box": [
+    596,
+    330,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2802",
+   "box": [
+    596,
+    345,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u280c",
+   "box": [
+    596,
+    360,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2851",
+   "box": [
+    596,
+    375,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2895",
+   "box": [
+    596,
+    391,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u289d",
+   "box": [
+    596,
+    406,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u28eb",
+   "box": [
+    596,
+    421,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u28df",
+   "box": [
+    596,
+    436,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u28ff",
+   "box": [
+    596,
+    451,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u28df",
+   "box": [
+    596,
+    466,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u28eb",
+   "box": [
+    596,
+    482,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u289d",
+   "box": [
+    596,
+    497,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2895",
+   "box": [
+    596,
+    512,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2851",
+   "box": [
+    596,
+    527,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u280c",
+   "box": [
+    596,
+    542,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2802",
+   "box": [
+    596,
+    558,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "\u2800",
+   "box": [
+    596,
+    573,
+    11,
+    15
+   ],
+   "scrollH": 18,
+   "clientH": 15
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Reply with a H2 heading, Working",
+   "box": [
+    252,
+    325,
+    181,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    365,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -1839,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "link",
+   "box": [
+    764,
+    -1728,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -1200,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    157,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    586,
+    185,
+    117,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "Dismiss",
+   "box": [
+    1448,
+    183,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Copy file",
+   "box": [
+    1446,
+    215,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Stop",
+   "box": [
+    915,
+    439,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    495,
+    102,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    594,
+    527,
+    375,
+    16
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "UI rendering test. Do not use any tools. Reply wit",
+   "box": [
+    1465,
+    418,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Second rendering test, no tools. Reply with: a mar",
+   "box": [
+    1465,
+    425,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Use your file read tool (no shell) to read /Applic",
+   "box": [
+    1465,
+    432,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Run exactly this one shell command with your termi",
+   "box": [
+    1465,
+    439,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "find /srv/www -type f \\( -name",
+   "box": [
+    589,
+    -1012,
+    882,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 882
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "rm /private/tmp/hermes-audit-nonexistent",
+   "ratio": 3.85,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.44)",
+   "box": [
+    614,
+    527,
+    337,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Running",
+   "ratio": 3.85,
+   "fontSize": 12,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.44)",
+   "box": [
+    614,
+    526,
+    48,
+    17
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "1",
+   "ratio": 3.85,
+   "fontSize": 10,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.44)",
+   "box": [
+    975,
+    527,
+    6,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "s",
+   "ratio": 3.85,
+   "fontSize": 10,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.44)",
+   "box": [
+    981,
+    527,
+    6,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "1",
+   "fontSize": 10,
+   "box": [
+    975,
+    527,
+    6,
+    16
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "s",
+   "fontSize": 10,
+   "box": [
+    981,
+    527,
+    6,
+    16
+   ]
+  }
+ ],
+ "route": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+ "window": [
+  1526,
+  820
+ ]
+}

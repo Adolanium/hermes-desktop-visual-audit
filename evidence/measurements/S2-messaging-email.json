@@ -1,0 +1,171 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 1,
+  "truncated-ellipsis": 1,
+  "small-target": 2,
+  "low-contrast": 2,
+  "tiny-text": 6
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "truncated-ellipsis",
+   "el": "span",
+   "label": "Microsoft Graph Webhook",
+   "box": [
+    332,
+    925,
+    146,
+    20
+   ],
+   "scrollW": 160,
+   "clientW": 146
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Search messaging...",
+   "box": [
+    1177,
+    130,
+    238,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=switch]",
+   "label": "Enable Email",
+   "box": [
+    636,
+    1439,
+    28,
+    16
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "S",
+   "ratio": 1.34,
+   "fontSize": 12,
+   "color": "rgb(74, 21, 75)",
+   "box": [
+    300,
+    283,
+    24,
+    24
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "button[data-slot=button]",
+   "label": "Save changes",
+   "ratio": 1.97,
+   "fontSize": 12,
+   "color": "rgb(242, 242, 242)",
+   "box": [
+    1192,
+    1435,
+    116,
+    24
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Official",
+   "fontSize": 10.88,
+   "box": [
+    439,
+    1233,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Official",
+   "fontSize": 10.88,
+   "box": [
+    439,
+    1273,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Official",
+   "fontSize": 10.88,
+   "box": [
+    439,
+    1313,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Verified",
+   "fontSize": 10.88,
+   "box": [
+    437,
+    1353,
+    55,
+    20
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Official",
+   "fontSize": 10.88,
+   "box": [
+    439,
+    1393,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Official",
+   "fontSize": 10.88,
+   "box": [
+    439,
+    1433,
+    53,
+    20
+   ]
+  }
+ ],
+ "route": "#/connections?tab=messaging&platform=email",
+ "window": [
+  1526,
+  820
+ ]
+}

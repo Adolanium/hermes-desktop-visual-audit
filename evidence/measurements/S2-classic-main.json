@@ -1,0 +1,2582 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "clipped-vertical": 3,
+  "small-target": 217,
+  "low-contrast": 1,
+  "tiny-text": 10
+ },
+ "findings": [
+  {
+   "type": "clipped-vertical",
+   "el": "button[data-slot=context-menu-trigger]",
+   "label": "context-menu-trigger",
+   "box": [
+    10,
+    97,
+    240,
+    28
+   ],
+   "scrollH": 30,
+   "clientH": 26
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "button[data-slot=context-menu-trigger]",
+   "label": "context-menu-trigger",
+   "box": [
+    10,
+    126,
+    240,
+    28
+   ],
+   "scrollH": 30,
+   "clientH": 26
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "button[data-slot=context-menu-trigger]",
+   "label": "context-menu-trigger",
+   "box": [
+    10,
+    155,
+    240,
+    28
+   ],
+   "scrollH": 30,
+   "clientH": 26
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "PINNED",
+   "box": [
+    10,
+    234,
+    90,
+    12
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "SESSIONS",
+   "box": [
+    10,
+    306,
+    106,
+    12
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "span",
+   "label": "Reorder Reply with a H2 heading",
+   "box": [
+    18,
+    334,
+    14,
+    14
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    38,
+    332,
+    168,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button#radix-_r_15s_[data-slot=dropdown-menu-trigger]",
+   "label": "Session actions",
+   "box": [
+    214,
+    331,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Hide Yesterday sessions",
+   "box": [
+    18,
+    364,
+    192,
+    15
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "span",
+   "label": "Reorder Stop cron jobs for AI briefs",
+   "box": [
+    18,
+    388,
+    14,
+    14
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    38,
+    386,
+    168,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button#radix-_r_16d_[data-slot=dropdown-menu-trigger]",
+   "label": "Session actions",
+   "box": [
+    214,
+    385,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "input",
+   "label": "Search 103 apps",
+   "box": [
+    413,
+    124,
+    958,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1379,
+    124,
+    89,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Adobe Marketing Agent \u2014 Open Adobe Marketing Agent",
+   "box": [
+    364,
+    270,
+    149,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    289,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Ahrefs \u2014 Open Ahrefs",
+   "box": [
+    956,
+    270,
+    42,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    289,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Airtable \u2014 Open Airtable",
+   "box": [
+    364,
+    349,
+    50,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    368,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Algolia \u2014 Open Algolia",
+   "box": [
+    956,
+    349,
+    43,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    368,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Alltrails \u2014 Open Alltrails",
+   "box": [
+    364,
+    427,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    446,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Amplitude \u2014 Open Amplitude",
+   "box": [
+    956,
+    427,
+    65,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    446,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Amplitude \u2014 Open Amplitude",
+   "box": [
+    364,
+    506,
+    65,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    525,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Apollo \u2014 Open Apollo",
+   "box": [
+    956,
+    506,
+    40,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    525,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Asana \u2014 Open Asana",
+   "box": [
+    364,
+    584,
+    39,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    603,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Ashby \u2014 Open Ashby",
+   "box": [
+    956,
+    584,
+    40,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    603,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Attio \u2014 Open Attio",
+   "box": [
+    364,
+    663,
+    30,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    682,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Aws Knowledge \u2014 Open Aws Knowledge",
+   "box": [
+    956,
+    663,
+    99,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    682,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Better Stack \u2014 Open Better Stack",
+   "box": [
+    364,
+    741,
+    79,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    760,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Box \u2014 Open Box",
+   "box": [
+    956,
+    741,
+    24,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    760,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Buildkite \u2014 Open Buildkite",
+   "box": [
+    364,
+    820,
+    56,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    839,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Calendly \u2014 Open Calendly",
+   "box": [
+    956,
+    820,
+    55,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    839,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Canva \u2014 Open Canva",
+   "box": [
+    364,
+    898,
+    39,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    917,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Cashfree Payments \u2014 Open Cashfree Payments",
+   "box": [
+    956,
+    898,
+    123,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    917,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Circleback \u2014 Open Circleback",
+   "box": [
+    364,
+    977,
+    67,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    996,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Circleci \u2014 Open Circleci",
+   "box": [
+    956,
+    977,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    996,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "ClickHouse \u2014 Open ClickHouse",
+   "box": [
+    364,
+    1055,
+    72,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    1074,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Clickup \u2014 Open Clickup",
+   "box": [
+    956,
+    1055,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    1074,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Clickup \u2014 Open Clickup",
+   "box": [
+    364,
+    1134,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1153,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Close \u2014 Open Close",
+   "box": [
+    956,
+    1134,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    1153,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Cloudflare \u2014 Open Cloudflare",
+   "box": [
+    364,
+    1212,
+    66,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    1231,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Cloudinary \u2014 Open Cloudinary",
+   "box": [
+    956,
+    1212,
+    69,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    1231,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Coinbase Agents \u2014 Open Coinbase Agents",
+   "box": [
+    364,
+    1291,
+    107,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    1310,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Coinbase Wallet \u2014 Open Coinbase Wallet",
+   "box": [
+    956,
+    1291,
+    102,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    1310,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Comfy Cloud \u2014 Open Comfy Cloud",
+   "box": [
+    364,
+    1369,
+    82,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1388,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Confluence \u2014 Open Confluence",
+   "box": [
+    956,
+    1369,
+    72,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    1388,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Context7 \u2014 Open Context7",
+   "box": [
+    364,
+    1448,
+    57,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1467,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Craft \u2014 Open Craft",
+   "box": [
+    956,
+    1448,
+    32,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    1467,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Customer.io \u2014 Open Customer.io",
+   "box": [
+    364,
+    1526,
+    77,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    1545,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Datadog \u2014 Open Datadog",
+   "box": [
+    956,
+    1526,
+    54,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    1545,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Deepwiki \u2014 Open Deepwiki",
+   "box": [
+    364,
+    1605,
+    58,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1624,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Discord Bot \u2014 Open Discord Bot",
+   "box": [
+    956,
+    1605,
+    74,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    1624,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Dropbox \u2014 Open Dropbox",
+   "box": [
+    364,
+    1690,
+    54,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1708,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Figma \u2014 Open Figma",
+   "box": [
+    956,
+    1682,
+    38,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    1708,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Fireflies \u2014 Open Fireflies",
+   "box": [
+    364,
+    1774,
+    51,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1793,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Gamma \u2014 Open Gamma",
+   "box": [
+    956,
+    1774,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    1793,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Gitlab \u2014 Open Gitlab",
+   "box": [
+    364,
+    1853,
+    38,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1872,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Globalping \u2014 Open Globalping",
+   "box": [
+    956,
+    1853,
+    68,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    1872,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Grafana \u2014 Open Grafana",
+   "box": [
+    364,
+    1930,
+    50,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    1957,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Granola \u2014 Open Granola",
+   "box": [
+    956,
+    1938,
+    49,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    1957,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Greptile \u2014 Open Greptile",
+   "box": [
+    364,
+    2023,
+    50,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2041,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Higgsfield \u2014 Open Higgsfield",
+   "box": [
+    956,
+    2023,
+    65,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    2041,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Hugging Face \u2014 Open Hugging Face",
+   "box": [
+    364,
+    2101,
+    87,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    2120,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Indeed \u2014 Open Indeed",
+   "box": [
+    956,
+    2101,
+    43,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2120,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Intercom \u2014 Open Intercom",
+   "box": [
+    364,
+    2180,
+    57,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2198,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Jira \u2014 Open Jira",
+   "box": [
+    956,
+    2180,
+    24,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    2198,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Kiwi \u2014 Open Kiwi",
+   "box": [
+    364,
+    2258,
+    27,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    2277,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Klaviyo \u2014 Open Klaviyo",
+   "box": [
+    956,
+    2258,
+    46,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2277,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Linear \u2014 Open Linear",
+   "box": [
+    364,
+    2337,
+    39,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2355,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Memelord \u2014 Open Memelord",
+   "box": [
+    956,
+    2337,
+    63,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    2355,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Metabase \u2014 Open Metabase",
+   "box": [
+    364,
+    2415,
+    62,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2434,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Microsoft Learn \u2014 Open Microsoft Learn",
+   "box": [
+    956,
+    2415,
+    100,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2434,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Mintlify \u2014 Open Mintlify",
+   "box": [
+    364,
+    2494,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2512,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Miro \u2014 Open Miro",
+   "box": [
+    956,
+    2494,
+    28,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2512,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Mixpanel \u2014 Open Mixpanel",
+   "box": [
+    364,
+    2572,
+    57,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    2591,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Monday \u2014 Open Monday",
+   "box": [
+    956,
+    2572,
+    50,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2591,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Motherduck \u2014 Open Motherduck",
+   "box": [
+    364,
+    2657,
+    76,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    2676,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "N8n Official \u2014 Open N8n Official",
+   "box": [
+    956,
+    2649,
+    75,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2676,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Neon \u2014 Open Neon",
+   "box": [
+    364,
+    2742,
+    33,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2761,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Netlify \u2014 Open Netlify",
+   "box": [
+    956,
+    2742,
+    42,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2761,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Notion \u2014 Open Notion",
+   "box": [
+    364,
+    2820,
+    42,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2839,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "PandaDoc \u2014 Open PandaDoc",
+   "box": [
+    956,
+    2820,
+    64,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    2839,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Paypal \u2014 Open Paypal",
+   "box": [
+    364,
+    2899,
+    42,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    2918,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "People Data Labs \u2014 Open People Data Labs",
+   "box": [
+    956,
+    2899,
+    110,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    2918,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Plaid \u2014 Open Plaid",
+   "box": [
+    364,
+    2977,
+    31,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    2996,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Plaid \u2014 Open Plaid",
+   "box": [
+    956,
+    2977,
+    31,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    2996,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Plain \u2014 Open Plain",
+   "box": [
+    364,
+    3056,
+    31,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    3075,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "PostHog \u2014 Open PostHog",
+   "box": [
+    956,
+    3056,
+    54,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3075,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Postman \u2014 Open Postman",
+   "box": [
+    364,
+    3134,
+    55,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    3153,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Prisma Postgres \u2014 Open Prisma Postgres",
+   "box": [
+    956,
+    3134,
+    103,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    3153,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Pylon \u2014 Open Pylon",
+   "box": [
+    364,
+    3213,
+    35,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    3232,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Railway \u2014 Open Railway",
+   "box": [
+    956,
+    3213,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3232,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Ramp \u2014 Open Ramp",
+   "box": [
+    364,
+    3291,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    3310,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Rentahuman \u2014 Open Rentahuman",
+   "box": [
+    956,
+    3291,
+    80,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    3310,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Resend \u2014 Open Resend",
+   "box": [
+    364,
+    3370,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    3389,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Robinhood \u2014 Open Robinhood",
+   "box": [
+    956,
+    3370,
+    68,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    3389,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Semgrep \u2014 Open Semgrep",
+   "box": [
+    364,
+    3448,
+    57,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    3467,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Semrush \u2014 Open Semrush",
+   "box": [
+    956,
+    3448,
+    56,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3467,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "SendGrid \u2014 Open SendGrid",
+   "box": [
+    364,
+    3527,
+    59,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    3546,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Sentry \u2014 Open Sentry",
+   "box": [
+    956,
+    3527,
+    42,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3546,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Shopify \u2014 Open Shopify",
+   "box": [
+    364,
+    3605,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    3624,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Slack \u2014 Open Slack",
+   "box": [
+    956,
+    3605,
+    34,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3624,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Square \u2014 Open Square",
+   "box": [
+    364,
+    3684,
+    45,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    3703,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Statsig \u2014 Open Statsig",
+   "box": [
+    956,
+    3684,
+    45,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3703,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Strava \u2014 Open Strava",
+   "box": [
+    364,
+    3762,
+    41,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    3781,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Stripe \u2014 Open Stripe",
+   "box": [
+    956,
+    3762,
+    38,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3781,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Supabase \u2014 Open Supabase",
+   "box": [
+    364,
+    3841,
+    62,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    3860,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Todoist \u2014 Open Todoist",
+   "box": [
+    956,
+    3841,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1401,
+    3860,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Todoist \u2014 Open Todoist",
+   "box": [
+    364,
+    3919,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    3938,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Trivago \u2014 Open Trivago",
+   "box": [
+    956,
+    3919,
+    47,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    3938,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Turso \u2014 Open Turso",
+   "box": [
+    364,
+    3998,
+    36,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    4017,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Twelve Data \u2014 Open Twelve Data",
+   "box": [
+    956,
+    3998,
+    77,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    4017,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Twilio Docs \u2014 Open Twilio Docs",
+   "box": [
+    364,
+    4076,
+    72,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    4095,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Unreal Engine \u2014 Open Unreal Engine",
+   "box": [
+    956,
+    4076,
+    88,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    4095,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Vercel \u2014 Open Vercel",
+   "box": [
+    364,
+    4155,
+    40,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    4174,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Webflow \u2014 Open Webflow",
+   "box": [
+    956,
+    4155,
+    55,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    4174,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Wispr Flow \u2014 Open Wispr Flow",
+   "box": [
+    364,
+    4233,
+    70,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    809,
+    4252,
+    61,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Wolfram \u2014 Open Wolfram",
+   "box": [
+    956,
+    4233,
+    53,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    1414,
+    4252,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button",
+   "label": "Wordpress Com \u2014 Open Wordpress Com",
+   "box": [
+    364,
+    4312,
+    101,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=button]",
+   "label": "button",
+   "box": [
+    822,
+    4331,
+    48,
+    20
+   ]
+  },
+  {
+   "type": "low-contrast",
+   "el": "span",
+   "label": "Yesterday",
+   "ratio": 2.89,
+   "fontSize": 10.24,
+   "color": "color(srgb 0.917647 0.917647 0.917647 / 0.36)",
+   "box": [
+    18,
+    364,
+    73,
+    15
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "kbd[data-slot=kbd]",
+   "label": "kbd",
+   "fontSize": 10,
+   "box": [
+    201,
+    73,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "kbd[data-slot=kbd]",
+   "label": "kbd",
+   "fontSize": 10,
+   "box": [
+    223,
+    73,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "PINNED",
+   "fontSize": 10.24,
+   "box": [
+    34,
+    235,
+    50,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "SESSIONS",
+   "fontSize": 10.24,
+   "box": [
+    34,
+    307,
+    66,
+    10
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "time[data-slot=tooltip-trigger]",
+   "label": "1h, Today, 10:55 AM",
+   "fontSize": 10,
+   "box": [
+    223,
+    336,
+    11,
+    12
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "YESTERDAY",
+   "fontSize": 10.24,
+   "box": [
+    18,
+    364,
+    73,
+    15
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "time[data-slot=tooltip-trigger]",
+   "label": "17h, Yesterday, 7:40 PM",
+   "fontSize": 10,
+   "box": [
+    217,
+    390,
+    17,
+    12
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "49",
+   "fontSize": 8.64,
+   "box": [
+    385,
+    66,
+    11,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "23",
+   "fontSize": 8.64,
+   "box": [
+    534,
+    66,
+    11,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span[data-slot=badge]",
+   "label": "badge",
+   "fontSize": 9.6,
+   "box": [
+    342,
+    126,
+    63,
+    16
+   ]
+  }
+ ],
+ "route": "#/capabilities?tab=connectors",
+ "window": [
+  1526,
+  820
+ ]
+}

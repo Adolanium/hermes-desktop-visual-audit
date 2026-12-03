@@ -1,6 +1,6 @@
 # Interaction coverage
 
-50 distinct interaction states were exercised and captured.
+72 distinct interaction states were exercised and captured.
 
 | # | Area | State | Evidence |
 |---|---|---|---|
@@ -54,5 +54,27 @@
 | 48 | Window | macOS full screen | [FS-fullscreen-connections.png](../evidence/screenshots/original/FS-fullscreen-connections.png) |
 | 49 | Window | Minimum window 400×620 | [RSZ-minimum-window-home.png](../evidence/screenshots/original/RSZ-minimum-window-home.png) |
 | 50 | Native | Menu bar menus (Hermes, View, Help + File/Edit/Window listed) | [NATIVE-menu-View.jpg](../evidence/screenshots/original/NATIVE-menu-View.jpg) |
+| 51 | Composer | Dimmed right after opening a chat | [S2-composer-dimmed-after-open.png](../evidence/screenshots/original/S2-composer-dimmed-after-open.png) |
+| 52 | Composer | Typing while dimmed | [S2-composer-typing-while-dimmed.png](../evidence/screenshots/original/S2-composer-typing-while-dimmed.png) |
+| 53 | Composer | Attachments dropped (image chip + text paths) | [S2-attach-dropped.png](../evidence/screenshots/original/S2-attach-dropped.png) |
+| 54 | Composer | Attachment chip hover | [S2-attach-chip-hover.png](../evidence/screenshots/original/S2-attach-chip-hover.png) |
+| 55 | Composer | Voice menu | [S2-voice-after-click.png](../evidence/screenshots/original/S2-voice-after-click.png) |
+| 56 | Composer | Live voice conversation (ended immediately) | [S2-voice-conversation-start.png](../evidence/screenshots/original/S2-voice-conversation-start.png) |
+| 57 | Conversation | Tool card running (shell) | [S2-send-approval-t3s.png](../evidence/screenshots/original/S2-send-approval-t3s.png) |
+| 58 | Conversation | Tool card collapsed / hover | [S2-toolcard-hover.png](../evidence/screenshots/original/S2-toolcard-hover.png) |
+| 59 | Conversation | Tool card expanded (file preview) | [S2-toolcard-expanded.png](../evidence/screenshots/original/S2-toolcard-expanded.png) |
+| 60 | Conversation | Send while scrolled up | [S2-send-readfile-t8s.png](../evidence/screenshots/original/S2-send-readfile-t8s.png) |
+| 61 | Empty states | Search with no results (4 pages) | [S2-empty-search-connections.png](../evidence/screenshots/original/S2-empty-search-connections.png) |
+| 62 | Offline | Renderer offline emulation | [S2-offline-chats.png](../evidence/screenshots/original/S2-offline-chats.png) |
+| 63 | Tooltips | Systematic tooltip survey | [S2-messaging-iconlink-tooltip.png](../evidence/screenshots/original/S2-messaging-iconlink-tooltip.png) |
+| 64 | Window | New window | [S2-new-window.png](../evidence/screenshots/original/S2-new-window.png) |
+| 65 | Theme | Classic Hermes theme (4 screens) | [S2-theme-classic-hermes-home.png](../evidence/screenshots/original/S2-theme-classic-hermes-home.png) |
+| 66 | Theme | Violet accent (3 screens) | [S2-accent-violet-home.png](../evidence/screenshots/original/S2-accent-violet-home.png) |
+| 67 | Display | Text size Large / Small | [S2-text-large-chat.png](../evidence/screenshots/original/S2-text-large-chat.png) |
+| 68 | Display | Compact spacing | [S2-compact-home.png](../evidence/screenshots/original/S2-compact-home.png) |
+| 69 | Dialogs | Onboarding step 2 | [S2-onboarding-step2.png](../evidence/screenshots/original/S2-onboarding-step2.png) |
+| 70 | Dialogs | Install plugin from Git | [S2-install-from-git-dialog.png](../evidence/screenshots/original/S2-install-from-git-dialog.png) |
+| 71 | Dialogs | What's new (update) | [S2-whats-new.png](../evidence/screenshots/original/S2-whats-new.png) |
+| 72 | Toasts | Update ready toast | [S2-check-updates-t4s.png](../evidence/screenshots/original/S2-check-updates-t4s.png) |
 
 Safety: no chat was deleted, archived, renamed or restored. No connector, plugin or account action was taken. Only two test prompts were sent (approved), with no tools. Edit mode was cancelled with Escape (message count verified unchanged in state.db). The native open panel was cancelled.

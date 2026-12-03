@@ -1,0 +1,252 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 1,
+  "clipped-no-ellipsis": 1,
+  "small-target": 14,
+  "h-scroll": 1
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    611,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    611,
+    1848,
+    14
+   ],
+   "over": 911
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "-n1",
+   "box": [
+    1510,
+    611,
+    27,
+    14
+   ],
+   "over": 11
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "clipped-no-ellipsis",
+   "el": "span",
+   "label": "Reply with a H2 heading",
+   "box": [
+    565,
+    21,
+    144,
+    21
+   ],
+   "scrollW": 159,
+   "clientW": 144
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Reply with a H2 heading",
+   "box": [
+    252,
+    325,
+    214,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    365,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -218,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "link",
+   "box": [
+    764,
+    -107,
+    23,
+    19
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    421,
+    66,
+    17
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "UI rendering test. Do not use any tools. Reply wit",
+   "box": [
+    1465,
+    410,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Second rendering test, no tools. Reply with: a mar",
+   "box": [
+    1465,
+    417,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button#radix-_r_1tk_[data-slot=tooltip-trigger]",
+   "label": "tooltip-trigger",
+   "box": [
+    1236,
+    788,
+    71,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button#radix-_r_1pt_[data-slot=tooltip-trigger]",
+   "label": "tooltip-trigger",
+   "box": [
+    1425,
+    788,
+    66,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=portal-status-bar-toggle]",
+   "label": "Collapse status bar",
+   "box": [
+    1500,
+    788,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "find /srv/www -type f \\( -name",
+   "box": [
+    589,
+    609,
+    882,
+    26
+   ],
+   "scrollW": 1848,
+   "clientW": 882
+  }
+ ],
+ "route": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+ "window": [
+  1526,
+  820
+ ]
+}

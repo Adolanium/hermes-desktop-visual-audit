@@ -1,17 +1,19 @@
 # Hermes Agent Desktop: Visual & UX Audit Report
 
 - App version: **0.23.6+1219**, Electron 44.10.2 / Chromium 152.0.7977.169
-- Platform: macOS 27.2.1 (build 26B131), Apple Silicon (arm64); Single display 1920×1080 at 120 Hz, scale factor 1× (no Retina/HiDPI available)
-- Method: the real installed app driven through Chrome DevTools Protocol plus native macOS automation (computer use). No source, binary or setting was changed (apart from the approved, restored Light-mode test).
-- Date: 2026-12-03
+- Platform: macOS 27.2.1 (build 26B131), Apple Silicon (arm64); Single display 1920×1080 at 120 Hz, scale factor 1× (no Retina/HiDPI available) 2× rendering checked via CDP device-scale emulation only (S2-hidpi2x-*), not on a physical Retina display.
+- Method: the real installed app driven through Chrome DevTools Protocol plus native macOS automation (computer use). No source or binary was changed. Settings were changed only where the user approved it, and each was restored (Light mode; in session 2: classic interface, Advanced mode, theme, accent, text size and spacing).
+- Date: 2026-12-03 (two passes: the initial audit, then a second pass on the previously untested areas)
 
 ## Executive summary
 
-I found **30 confirmed issues**: 0 P0, 2 P1, 11 P2, 17 P3. There are also 9 unverified observations. Everything is backed by real screenshots of the running app (172 captures), 50 annotated images, 20 close-ups, 5 videos and 150 measurement files.
+I found **48 confirmed issues**: 0 P0, 2 P1, 12 P2, 34 P3. There are also 14 unverified observations. Everything is backed by real screenshots of the running app (287 captures), 78 annotated images, 30 close-ups, 5 videos and 246 measurement files.
 
 The most serious problems are about responsiveness and trust in content. Below 640px wide the app removes every navigation control, even though the window can shrink to 400px. Below 1024px the chat list disappears behind a hidden affordance. The markdown renderer also changes assistant text: a lone `*` becomes an unclosed italic and the character is dropped, which corrupts cron expressions.
 
 The conversation view has several interaction defects. Clicking a truncated message enters edit mode, the jump pill covers content, tool labels are truncated at a fixed tiny width, and the model picker hides the model name.
+
+The second pass (ISSUE-031 to ISSUE-048) found a composer that looks disabled for ~5 s after every chat opens (P2). It also found inconsistent attachment handling, four different empty-state designs, developer-facing text in the Voice menu and the update changelog, onboarding copy that contradicts Settings, and a theme grid that reorders when you pick a theme.
 
 The rest is mostly consistency polish: three segmented-control styles, three dialog and button scales, inconsistent page headers, focus rings, menu sizes and naming. It also includes accessibility gaps (links indistinguishable from text, contrast failures in light mode, 10px text, sub-24px targets) and macOS menu-bar conventions.
 
@@ -23,21 +25,23 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 |---|---|
 | P0 | 0 |
 | P1 | 2 |
-| P2 | 11 |
-| P3 | 17 |
+| P2 | 12 |
+| P3 | 34 |
 
 ### By category
 
 | Key | Count |
 |---|---|
-| Responsive | 5 |
-| Visual Consistency | 5 |
-| Typography | 4 |
+| Interaction | 8 |
+| Visual Consistency | 7 |
+| Responsive | 6 |
+| Accessibility | 6 |
+| Typography | 5 |
 | Overflow | 4 |
-| Accessibility | 4 |
-| Interaction | 3 |
+| Content | 4 |
+| Alignment | 2 |
 | Spacing | 2 |
-| Alignment | 1 |
+| Truncation | 2 |
 | Sizing | 1 |
 | Other | 1 |
 
@@ -45,19 +49,19 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 
 | Key | Count |
 |---|---|
-| SHARED | 27 |
-| MACOS | 3 |
+| SHARED | 44 |
+| MACOS | 4 |
 | WINDOWS | 0 |
 | LINUX | 0 |
 | UNKNOWN | 0 |
 
 ## Coverage
 
-- Screens inspected: **18** ([inventory](inventory/screen-inventory.md))
-- Interaction states: **50** ([coverage](inventory/interaction-coverage.md))
-- Viewport configurations: **13** + a 54-frame width sweep ([matrix](inventory/viewport-matrix.md))
-- Original screenshots: **172** captures (+50 renamed per-issue copies `ISSUE-XXX-original*`)
-- Annotated screenshots: **50**; close-ups: **20**; videos: **5**; measurement files: **150**
+- Screens inspected: **26** ([inventory](inventory/screen-inventory.md))
+- Interaction states: **72** ([coverage](inventory/interaction-coverage.md))
+- Viewport configurations: **16** + a 54-frame width sweep ([matrix](inventory/viewport-matrix.md))
+- Original screenshots: **287** captures (+78 renamed per-issue copies `ISSUE-XXX-original*`)
+- Annotated screenshots: **78**; close-ups: **30**; videos: **5**; measurement files: **246**
 
 ## Five most serious findings
 
@@ -101,6 +105,24 @@ The rest is mostly consistency polish: three segmented-control styles, three dia
 | [ISSUE-028](issues/ISSUE-028.md) | P3 | Spacing | MACOS | In full screen the nav keeps its 56px top inset reserved for the (hidden) traffic lights |
 | [ISSUE-029](issues/ISSUE-029.md) | P3 | Visual Consistency | SHARED | Spacing and Light/Dark are duplicated between the basic and Advanced sections, with different options |
 | [ISSUE-030](issues/ISSUE-030.md) | P3 | Responsive | SHARED | Shrinking the window with a long draft leaves the caret out of view (composer shows lines 12–22 while the caret is on line 30) |
+| [ISSUE-031](issues/ISSUE-031.md) | P2 | Interaction | SHARED | Composer looks disabled for about 5 seconds after a chat opens, although it already accepts input |
+| [ISSUE-032](issues/ISSUE-032.md) | P3 | Accessibility | SHARED | Slack and Matrix brand tiles are nearly invisible on the dark list background |
+| [ISSUE-033](issues/ISSUE-033.md) | P3 | Accessibility | SHARED | Icon-only external-link buttons next to setup fields have no accessible name, and the tooltip "Open docs" does not match where they go |
+| [ISSUE-034](issues/ISSUE-034.md) | P3 | Typography | SHARED | Skill documentation headings collapse to body size: H2/H3 are 14px, the same as paragraphs, while H1 is 40px |
+| [ISSUE-035](issues/ISSUE-035.md) | P3 | Content | SHARED | Skill detail repeats its intro paragraph, and the skills search placeholder is cut off |
+| [ISSUE-036](issues/ISSUE-036.md) | P3 | Interaction | SHARED | Attachments behave inconsistently: images become a chip showing an internal storage path, text files are pasted as raw absolute paths |
+| [ISSUE-037](issues/ISSUE-037.md) | P3 | Visual Consistency | SHARED | Four different "no results" designs, and the Connections search field shows no focus ring |
+| [ISSUE-038](issues/ISSUE-038.md) | P3 | Responsive | MACOS | Quarter tiling cannot fit on a 1080p display: the 620px minimum height makes the window overlap the next quarter |
+| [ISSUE-039](issues/ISSUE-039.md) | P3 | Interaction | SHARED | Expanded tool output is an 80px box showing 4 of 38 lines, with raw "1|" line prefixes and no sign that it scrolls |
+| [ISSUE-040](issues/ISSUE-040.md) | P3 | Content | SHARED | Onboarding re-run: copy contradicts itself, a sentence has no control, Escape does nothing, and the dialog jumps between steps |
+| [ISSUE-041](issues/ISSUE-041.md) | P3 | Content | SHARED | Voice menu exposes developer configuration text and puts the disabled-reason line in its own clickable menu item |
+| [ISSUE-042](issues/ISSUE-042.md) | P3 | Content | SHARED | "What's new" lists raw commit messages (chore/refactor/perf prefixes, internal plan IDs), and the update toast floats above the modal backdrop |
+| [ISSUE-043](issues/ISSUE-043.md) | P3 | Alignment | SHARED | "Uninstall Hermes" card is narrower and offset from the other cards, and the update toast covers it |
+| [ISSUE-044](issues/ISSUE-044.md) | P3 | Interaction | SHARED | Selecting a theme moves it to the first slot, so the grid reorders under the pointer and the previous theme jumps away |
+| [ISSUE-045](issues/ISSUE-045.md) | P3 | Visual Consistency | SHARED | Theme previews promise their own accent (e.g. gold), but the separate accent setting overrides it, so the applied theme does not match its card |
+| [ISSUE-046](issues/ISSUE-046.md) | P3 | Truncation | SHARED | Chat tab titles are clipped mid-letter with no ellipsis ("Reply with a H2 headi") |
+| [ISSUE-047](issues/ISSUE-047.md) | P3 | Interaction | SHARED | Reopened chat restores an old scroll position, and sending a message does not scroll to it: your own message and the reply stay off-screen behind a "3 messages" pill |
+| [ISSUE-048](issues/ISSUE-048.md) | P3 | Truncation | SHARED | Classic Settings sidebar truncates its own labels ("Passwords & Log…", "Keyboard Shortc…") while the content area has room |
 
 See also [unverified observations](issues/UNVERIFIED-OBSERVATIONS.md).
 
@@ -120,16 +142,17 @@ See also [unverified observations](issues/UNVERIFIED-OBSERVATIONS.md).
 - [CDP observations & methodology](technical/cdp-observations.md)
 - [Design-system observations](technical/design-system-observations.md)
 - [Platform scope](technical/platform-scope.md)
-- Console log captured during the session: [console-log.jsonl](technical/console-log.jsonl). It contains 102 font-preload warnings (Oswald and Mona Sans preloaded without a matching `crossorigin`, so they load twice), 1 aria-hidden/focus warning, and no JS exceptions or failed requests.
+- Console log captured during the session: [console-log.jsonl](technical/console-log.jsonl). It contains 102 font-preload warnings (Oswald and Mona Sans preloaded without a matching `crossorigin`, so they load twice), 1 aria-hidden/focus warning, and no JS exceptions or failed requests. Session 2 log: [console-log-session2.jsonl](technical/console-log-session2.jsonl).
+- Privacy guard: every session-2 capture went through a redaction guard. Email addresses and the account owner's name are found via DOM rects and on-device OCR and blacked out before saving, and logs are text-scrubbed. See [redaction-log.txt](technical/redaction-log.txt). The guard deliberately over-redacts (e.g. a generic mail-provider host hint on the Email connector page).
 
 ## Untested areas
 
-See [untested-areas.md](inventory/untested-areas.md). In short: Messaging and Skills tabs, install/connect/OAuth flows, memory graph, terminal and file preview, attachments, voice, approval prompts, error and offline states, multi-window and Quick Entry, persistent interface modes and themes, Retina, and Windows/Linux.
+See [untested-areas.md](inventory/untested-areas.md). After the second pass, what is still untested: the approval prompt UI, actual install / OAuth / update / purchase / uninstall actions, the microphone permission prompt (already granted), Quick Entry, memory graph / terminal / file browser / diff UI, OS-level offline, physical Retina and multi-monitor, and Windows/Linux.
 
 ## Remaining uncertainty
 
 - SHARED issues are inferred to affect Windows and Linux but were verified on macOS only.
-- No Retina display was available, so 1px hairline and icon-sharpness issues at 2× are unknown.
+- No physical Retina display was available. 2× was checked only through CDP device-scale emulation (clean), not on real hardware.
 - Wide, Ultrawide and Tall heights were clamped to 960px by the display. Behaviour at true 1050–1200px heights is extrapolated.
 - Some measurements come from automated detectors (contrast, truncation, target size). Each filed instance was checked visually, but detector totals include below-the-fold content.
 - Content-dependent issues (ISSUE-002, ISSUE-007) depend on specific message content. They were reproduced with real messages, not synthetic DOM.

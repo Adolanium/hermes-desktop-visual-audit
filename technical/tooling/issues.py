@@ -355,8 +355,12 @@ close=None,video=[]),
 OBS=[
 dict(id='OBS-01',title='Agent group count does not match visible chat rows',detail='The chat list shows "Hermes · 2 chats" with one visible chat, later "3 chats" with two visible. Three chats are archived, so the count may include archived/background sessions. Expected behaviour is unclear, so it is not filed as a defect.',evidence=['BASE-01-full-window-1526x820.png','SEND-03-response-top.png','SCR-Settings-archive-view.png']),
 dict(id='OBS-02',title='Brand wordmark text box is 3px shorter than its content',detail='"Hermes Agent" (Oswald 20px, line-height 24px, overflow hidden) has scrollHeight 27px vs 24px. The descender of "g" looks intact at 4× zoom, so there is no visible impact.',evidence=['BASE-03-global-nav.png']),
-dict(id='OBS-03',title='Composer appeared dimmed in one capture after programmatic scroll',detail='One capture (SEND-04) shows the composer greyed; repeated captures and computed styles (opacity 1, no filter) did not reproduce it. Probably a transition caught mid-way.',evidence=['SEND-04-second-response-top.png','SEND-05-after-complete.png']),
+dict(id='OBS-03',title='Composer appeared dimmed in one capture (resolved → ISSUE-031)',detail='One capture (SEND-04) showed the composer greyed. Session 2 reproduced it 2/2: the composer dims for ~5s every time a chat is opened while already accepting input. Filed as ISSUE-031.',evidence=['SEND-04-second-response-top.png','SEND-05-after-complete.png']),
 dict(id='OBS-04',title='Jump-pill counter decreases while new content streams',detail='During one streamed response the pill read "3 messages", then "2 messages", then "1 message" as more content arrived. Could be intentional (counting unread blocks), so it is not filed.',evidence=['VID-ISSUE-007-streaming-resize-jump-pill-overlap.mp4']),
 dict(id='OBS-05',title='First Light-mode capture reported near-white text in off-screen Settings rows',detail='The detector flagged 112 low-contrast items about 1.8s after switching to Light, all in off-screen content-visibility regions; a settled capture showed 3. Not visible, not filed.',evidence=['LIGHT-settings-appearance.png','LIGHT-settings-appearance-settled.png']),
 dict(id='OBS-06',title='Native open panel reported off-Space by the window server',detail='"Import agent…" opened an NSOpenPanel that background automation reported at y=880/off-Space, but a full-screen capture showed it correctly centred over the window. Not a defect.',evidence=['NATIVE-import-agent-open-panel-fullscreen.jpg']),
 ]
+
+from issues_s2 import S2_ISSUES,S2_OBS
+ISSUES+=S2_ISSUES
+OBS+=S2_OBS

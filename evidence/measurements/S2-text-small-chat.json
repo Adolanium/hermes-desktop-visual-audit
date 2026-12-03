@@ -1,0 +1,1154 @@
+{
+ "doc": {
+  "vw": 1526,
+  "vh": 820,
+  "docScrollW": 1526,
+  "docScrollH": 820,
+  "bodyScrollW": 1526
+ },
+ "counts": {
+  "beyond-viewport-x": 3,
+  "clipped-vertical": 1,
+  "small-target": 11,
+  "h-scroll": 1,
+  "tiny-text": 79
+ },
+ "findings": [
+  {
+   "type": "beyond-viewport-x",
+   "el": "code",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    726,
+    1680,
+    13
+   ],
+   "over": 743
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "find /srv/www -type f \\( -name '*.html' -o -name '",
+   "box": [
+    589,
+    726,
+    1680,
+    13
+   ],
+   "over": 743
+  },
+  {
+   "type": "beyond-viewport-x",
+   "el": "span",
+   "label": "'gzip -9 -k \"$1\" && echo \"compressed $1\"'",
+   "box": [
+    1487,
+    726,
+    257,
+    13
+   ],
+   "over": 218
+  },
+  {
+   "type": "clipped-vertical",
+   "el": "span",
+   "label": "Hermes Agent",
+   "box": [
+    46,
+    60,
+    106,
+    24
+   ],
+   "scrollH": 27,
+   "clientH": 24
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "row-button",
+   "box": [
+    233,
+    169,
+    262,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New group chat",
+   "box": [
+    499,
+    170,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "New agent: This device",
+   "box": [
+    499,
+    214,
+    18,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Collapse: Hermes",
+   "box": [
+    489,
+    269,
+    20,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Reply with a H2 heading",
+   "box": [
+    252,
+    325,
+    214,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=row-button]",
+   "label": "Stop cron jobs for AI briefs",
+   "box": [
+    252,
+    365,
+    207,
+    20
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    -59,
+    61,
+    15
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "a",
+   "label": "link",
+   "box": [
+    748,
+    46,
+    21,
+    18
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=disclosure-row-toggle]",
+   "label": "disclosure-row-toggle",
+   "box": [
+    577,
+    546,
+    61,
+    15
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "UI rendering test. Do not use any tools. Reply wit",
+   "box": [
+    1465,
+    425,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "small-target",
+   "el": "button[data-slot=tooltip-trigger]",
+   "label": "Second rendering test, no tools. Reply with: a mar",
+   "box": [
+    1465,
+    432,
+    48,
+    7
+   ]
+  },
+  {
+   "type": "h-scroll",
+   "el": "pre",
+   "label": "find /srv/www -type f \\( -name",
+   "box": [
+    589,
+    725,
+    882,
+    25
+   ],
+   "scrollW": 1680,
+   "clientW": 882
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Thought",
+   "fontSize": 10.9091,
+   "box": [
+    577,
+    -59,
+    43,
+    15
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Name",
+   "fontSize": 10.9091,
+   "box": [
+    588,
+    103,
+    237,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Type",
+   "fontSize": 10.9091,
+   "box": [
+    845,
+    103,
+    211,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Size",
+   "fontSize": 10.9091,
+   "box": [
+    1075,
+    103,
+    137,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Status",
+   "fontSize": 10.9091,
+   "box": [
+    1232,
+    103,
+    240,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "def",
+   "fontSize": 10.1818,
+   "box": [
+    589,
+    241,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "greet",
+   "fontSize": 10.1818,
+   "box": [
+    607,
+    241,
+    37,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "(name:",
+   "fontSize": 10.1818,
+   "box": [
+    644,
+    241,
+    43,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "str",
+   "fontSize": 10.1818,
+   "box": [
+    687,
+    241,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": ") ->",
+   "fontSize": 10.1818,
+   "box": [
+    705,
+    241,
+    31,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "str",
+   "fontSize": 10.1818,
+   "box": [
+    736,
+    241,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": ":",
+   "fontSize": 10.1818,
+   "box": [
+    754,
+    241,
+    6,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "return",
+   "fontSize": 10.1818,
+   "box": [
+    589,
+    258,
+    61,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "f",
+   "fontSize": 10.1818,
+   "box": [
+    650,
+    258,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "\"Hello,",
+   "fontSize": 10.1818,
+   "box": [
+    662,
+    258,
+    49,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "{",
+   "fontSize": 10.1818,
+   "box": [
+    711,
+    258,
+    6,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "name",
+   "fontSize": 10.1818,
+   "box": [
+    717,
+    258,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "}",
+   "fontSize": 10.1818,
+   "box": [
+    742,
+    258,
+    6,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "!\"",
+   "fontSize": 10.1818,
+   "box": [
+    748,
+    258,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "Thought",
+   "fontSize": 10.9091,
+   "box": [
+    577,
+    546,
+    43,
+    15
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c01",
+   "fontSize": 10.9091,
+   "box": [
+    588,
+    588,
+    53,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c02",
+   "fontSize": 10.9091,
+   "box": [
+    661,
+    588,
+    57,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c03",
+   "fontSize": 10.9091,
+   "box": [
+    738,
+    588,
+    57,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c04",
+   "fontSize": 10.9091,
+   "box": [
+    815,
+    588,
+    59,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c05",
+   "fontSize": 10.9091,
+   "box": [
+    893,
+    588,
+    58,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c06",
+   "fontSize": 10.9091,
+   "box": [
+    971,
+    588,
+    58,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c07",
+   "fontSize": 10.9091,
+   "box": [
+    1049,
+    588,
+    57,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c08",
+   "fontSize": 10.9091,
+   "box": [
+    1126,
+    588,
+    58,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c09",
+   "fontSize": 10.9091,
+   "box": [
+    1204,
+    588,
+    58,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c10",
+   "fontSize": 10.9091,
+   "box": [
+    1282,
+    588,
+    52,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c11",
+   "fontSize": 10.9091,
+   "box": [
+    1354,
+    588,
+    47,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "c12",
+   "fontSize": 10.9091,
+   "box": [
+    1421,
+    588,
+    51,
+    19
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "find",
+   "fontSize": 10.1818,
+   "box": [
+    589,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "/srv/www",
+   "fontSize": 10.1818,
+   "box": [
+    613,
+    726,
+    55,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-type",
+   "fontSize": 10.1818,
+   "box": [
+    668,
+    726,
+    37,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "f",
+   "fontSize": 10.1818,
+   "box": [
+    705,
+    726,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "\\(",
+   "fontSize": 10.1818,
+   "box": [
+    717,
+    726,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-name",
+   "fontSize": 10.1818,
+   "box": [
+    736,
+    726,
+    37,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "'*.html'",
+   "fontSize": 10.1818,
+   "box": [
+    772,
+    726,
+    55,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-o",
+   "fontSize": 10.1818,
+   "box": [
+    827,
+    726,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-name",
+   "fontSize": 10.1818,
+   "box": [
+    846,
+    726,
+    37,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "'*.css'",
+   "fontSize": 10.1818,
+   "box": [
+    882,
+    726,
+    49,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-o",
+   "fontSize": 10.1818,
+   "box": [
+    931,
+    726,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-name",
+   "fontSize": 10.1818,
+   "box": [
+    949,
+    726,
+    37,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "'*.js'",
+   "fontSize": 10.1818,
+   "box": [
+    986,
+    726,
+    43,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "\\)",
+   "fontSize": 10.1818,
+   "box": [
+    1029,
+    726,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-mtime",
+   "fontSize": 10.1818,
+   "box": [
+    1047,
+    726,
+    43,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-30",
+   "fontSize": 10.1818,
+   "box": [
+    1090,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-printf",
+   "fontSize": 10.1818,
+   "box": [
+    1114,
+    726,
+    49,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "'%s %p\\n'",
+   "fontSize": 10.1818,
+   "box": [
+    1163,
+    726,
+    61,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "|",
+   "fontSize": 10.1818,
+   "box": [
+    1224,
+    726,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "sort",
+   "fontSize": 10.1818,
+   "box": [
+    1237,
+    726,
+    31,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-rn",
+   "fontSize": 10.1818,
+   "box": [
+    1267,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "|",
+   "fontSize": 10.1818,
+   "box": [
+    1292,
+    726,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "head",
+   "fontSize": 10.1818,
+   "box": [
+    1304,
+    726,
+    31,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-50",
+   "fontSize": 10.1818,
+   "box": [
+    1334,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "|",
+   "fontSize": 10.1818,
+   "box": [
+    1359,
+    726,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "xargs",
+   "fontSize": 10.1818,
+   "box": [
+    1371,
+    726,
+    37,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-r",
+   "fontSize": 10.1818,
+   "box": [
+    1408,
+    726,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-n1",
+   "fontSize": 10.1818,
+   "box": [
+    1426,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "sh",
+   "fontSize": 10.1818,
+   "box": [
+    1450,
+    726,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "-c",
+   "fontSize": 10.1818,
+   "box": [
+    1469,
+    726,
+    18,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "'gzip -9 -k \"$1\" && echo \"compressed $1\"'",
+   "fontSize": 10.1818,
+   "box": [
+    1487,
+    726,
+    257,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "_",
+   "fontSize": 10.1818,
+   "box": [
+    1744,
+    726,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "|",
+   "fontSize": 10.1818,
+   "box": [
+    1756,
+    726,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "tee",
+   "fontSize": 10.1818,
+   "box": [
+    1768,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "/tmp/compress_",
+   "fontSize": 10.1818,
+   "box": [
+    1793,
+    726,
+    92,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "$(",
+   "fontSize": 10.1818,
+   "box": [
+    1884,
+    726,
+    12,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "date",
+   "fontSize": 10.1818,
+   "box": [
+    1896,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "+%F",
+   "fontSize": 10.1818,
+   "box": [
+    1921,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": ")",
+   "fontSize": 10.1818,
+   "box": [
+    1945,
+    726,
+    6,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": ".log",
+   "fontSize": 10.1818,
+   "box": [
+    1951,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "&&",
+   "fontSize": 10.1818,
+   "box": [
+    1976,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "echo",
+   "fontSize": 10.1818,
+   "box": [
+    2000,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "\"job done at $(",
+   "fontSize": 10.1818,
+   "box": [
+    2025,
+    726,
+    98,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "date",
+   "fontSize": 10.1818,
+   "box": [
+    2122,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "+%H:%M:%S)\"",
+   "fontSize": 10.1818,
+   "box": [
+    2147,
+    726,
+    73,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "&&",
+   "fontSize": 10.1818,
+   "box": [
+    2220,
+    726,
+    24,
+    13
+   ]
+  },
+  {
+   "type": "tiny-text",
+   "el": "span",
+   "label": "sync",
+   "fontSize": 10.1818,
+   "box": [
+    2245,
+    726,
+    24,
+    13
+   ]
+  }
+ ],
+ "route": "#/local-baac1b0ef73eabeacb8ab6c7d1807d65e908bb55fb0e9af9ecd5b940d0fba97c",
+ "window": [
+  1526,
+  820
+ ]
+}

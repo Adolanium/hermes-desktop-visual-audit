@@ -673,5 +673,376 @@
    "ISSUE-030-annotated-2.png"
   ],
   "closeup": []
+ },
+ "ISSUE-031": {
+  "original": [
+   {
+    "file": "ISSUE-031-original.png",
+    "source": "S2-composer-dimmed-after-open.png"
+   },
+   {
+    "file": "ISSUE-031-original-2.png",
+    "source": "S2-composer-after-8s.png"
+   },
+   {
+    "file": "ISSUE-031-original-3.png",
+    "source": "S2-composer-typing-while-dimmed.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-031-annotated.png",
+   "ISSUE-031-annotated-2.png",
+   "ISSUE-031-annotated-3.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-031-closeup.png",
+    "source": "S2-composer-dimmed-after-open.png",
+    "box": [
+     550,
+     630,
+     960,
+     160
+    ]
+   }
+  ]
+ },
+ "ISSUE-032": {
+  "original": [
+   {
+    "file": "ISSUE-032-original.png",
+    "source": "S2-messaging-tab.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-032-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-032-closeup.png",
+    "source": "S2-messaging-tab.png",
+    "box": [
+     290,
+     240,
+     220,
+     200
+    ]
+   }
+  ]
+ },
+ "ISSUE-033": {
+  "original": [
+   {
+    "file": "ISSUE-033-original.png",
+    "source": "S2-messaging-iconlink-tooltip.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-033-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-033-closeup.png",
+    "source": "S2-messaging-iconlink-tooltip.png",
+    "box": [
+     1150,
+     580,
+     200,
+     100
+    ]
+   }
+  ]
+ },
+ "ISSUE-034": {
+  "original": [
+   {
+    "file": "ISSUE-034-original.png",
+    "source": "S2-skill-detail-scrolled.png"
+   },
+   {
+    "file": "ISSUE-034-original-2.png",
+    "source": "S2-skills-tab.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-034-annotated.png",
+   "ISSUE-034-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-034-closeup.png",
+    "source": "S2-skill-detail-scrolled.png",
+    "box": [
+     790,
+     430,
+     420,
+     90
+    ]
+   }
+  ]
+ },
+ "ISSUE-035": {
+  "original": [
+   {
+    "file": "ISSUE-035-original.png",
+    "source": "S2-skills-tab.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-035-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-036": {
+  "original": [
+   {
+    "file": "ISSUE-036-original.png",
+    "source": "S2-attach-dropped.png"
+   },
+   {
+    "file": "ISSUE-036-original-2.png",
+    "source": "S2-attach-chip-hover.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-036-annotated.png",
+   "ISSUE-036-annotated-2.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-036-closeup.png",
+    "source": "S2-attach-chip-hover.png",
+    "box": [
+     640,
+     270,
+     720,
+     240
+    ]
+   }
+  ]
+ },
+ "ISSUE-037": {
+  "original": [
+   {
+    "file": "ISSUE-037-original.png",
+    "source": "S2-empty-search-connections.png"
+   },
+   {
+    "file": "ISSUE-037-original-2.png",
+    "source": "S2-empty-search-plugins.png"
+   },
+   {
+    "file": "ISSUE-037-original-3.png",
+    "source": "S2-empty-search-library.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-037-annotated.png",
+   "ISSUE-037-annotated-2.png",
+   "ISSUE-037-annotated-3.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-038": {
+  "original": [
+   {
+    "file": "ISSUE-038-original.png",
+    "source": "S2-tile-quarter-960x620.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-038-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-038-closeup.png",
+    "source": "NATIVE-S2-quarter-tile-960x620.jpg",
+    "box": null
+   }
+  ]
+ },
+ "ISSUE-039": {
+  "original": [
+   {
+    "file": "ISSUE-039-original.png",
+    "source": "S2-toolcard-expanded.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-039-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-039-closeup.png",
+    "source": "S2-toolcard-expanded.png",
+    "box": [
+     577,
+     377,
+     906,
+     122
+    ]
+   }
+  ]
+ },
+ "ISSUE-040": {
+  "original": [
+   {
+    "file": "ISSUE-040-original.png",
+    "source": "S2-onboarding-t3s.png"
+   },
+   {
+    "file": "ISSUE-040-original-2.png",
+    "source": "S2-onboarding-step2.png"
+   },
+   {
+    "file": "ISSUE-040-original-3.png",
+    "source": "S2-onboarding-rerun-row.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-040-annotated.png",
+   "ISSUE-040-annotated-2.png",
+   "ISSUE-040-annotated-3.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-041": {
+  "original": [
+   {
+    "file": "ISSUE-041-original.png",
+    "source": "S2-voice-after-click.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-041-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-041-closeup.png",
+    "source": "S2-voice-after-click.png",
+    "box": [
+     236,
+     436,
+     404,
+     306
+    ]
+   }
+  ]
+ },
+ "ISSUE-042": {
+  "original": [
+   {
+    "file": "ISSUE-042-original.png",
+    "source": "S2-whats-new.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-042-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-043": {
+  "original": [
+   {
+    "file": "ISSUE-043-original.png",
+    "source": "S2-check-updates-t4s.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-043-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-044": {
+  "original": [
+   {
+    "file": "ISSUE-044-original.png",
+    "source": "S2-classic-settings-theme.png"
+   },
+   {
+    "file": "ISSUE-044-original-2.png",
+    "source": "S2-theme-classic-hermes-settings.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-044-annotated.png",
+   "ISSUE-044-annotated-2.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-045": {
+  "original": [
+   {
+    "file": "ISSUE-045-original.png",
+    "source": "S2-theme-classic-hermes-home.png"
+   },
+   {
+    "file": "ISSUE-045-original-2.png",
+    "source": "S2-classic-settings-theme.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-045-annotated.png",
+   "ISSUE-045-annotated-2.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-046": {
+  "original": [
+   {
+    "file": "ISSUE-046-original.png",
+    "source": "S2-advanced-chat.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-046-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-046-closeup.png",
+    "source": "S2-advanced-chat.png",
+    "box": [
+     540,
+     10,
+     340,
+     44
+    ]
+   }
+  ]
+ },
+ "ISSUE-047": {
+  "original": [
+   {
+    "file": "ISSUE-047-original.png",
+    "source": "S2-send-readfile-t8s.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-047-annotated.png"
+  ],
+  "closeup": []
+ },
+ "ISSUE-048": {
+  "original": [
+   {
+    "file": "ISSUE-048-original.png",
+    "source": "S2-classic-settings.png"
+   }
+  ],
+  "annotated": [
+   "ISSUE-048-annotated.png"
+  ],
+  "closeup": [
+   {
+    "file": "ISSUE-048-closeup.png",
+    "source": "S2-classic-settings.png",
+    "box": [
+     60,
+     410,
+     200,
+     310
+    ]
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 # Viewport matrix
 
-13 viewport configurations were tested, plus a 54-frame width sweep from 1526px down to 400px (video VID-ISSUE-001).
+16 viewport configurations were tested, plus a 54-frame width sweep from 1526px down to 400px (video VID-ISSUE-001).
 
 | Profile | Requested | Actual (renderer) | Note | Evidence |
 |---|---|---|---|---|
@@ -17,6 +17,9 @@
 | Settings tall | 1100×820 | 1100×820 | Fixed header share | ISS-settings-sticky-header-1100x820.png |
 | Settings short | 1100×620 | 1100×620 | Fixed header share | ISS-settings-sticky-header-1100x620.png |
 | Full screen | — | 1920×1080 | macOS native full screen | FS-*, NATIVE-fullscreen.jpg |
+| Left-half tile | 960×960 | 960×960 | Window › Move & Resize (below 1024 chat-list breakpoint) | S2-tile-left-half-* |
+| Quarter tile | ~960×520 | 960×620 | Clamped by 620px minimum height (ISSUE-038) | S2-tile-quarter-960x620.png |
+| 2× emulated | 1526×820 @2× | 3052×1640 px | CDP deviceScaleFactor 2 (emulation, not a Retina panel) | S2-hidpi2x-* |
 
 ## Matrix results (automated detector counts per screen)
 

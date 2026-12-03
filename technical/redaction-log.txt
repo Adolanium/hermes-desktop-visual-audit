@@ -1,0 +1,4 @@
+evidence/screenshots/original/S2-messaging-email.png	[('dom', 8)]
+evidence/screenshots/original/S2-skills-tab.png	[('dom', 2)]
+evidence/screenshots/original/S2-skill-detail-scrolled.png	[('dom', 2)]
+evidence/screenshots/original/S2-skill-detail-scrolled.png	[('dom', 2)]
